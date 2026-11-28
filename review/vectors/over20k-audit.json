@@ -1,0 +1,25 @@
+{
+  "completion": true,
+  "originalScope": 75,
+  "reviewedRebuilds": 75,
+  "drafts": [],
+  "beforeBytes": 8715532,
+  "afterBytes": 421102,
+  "reductionPercent": 95.17,
+  "all75AuthoringOutputsReproduced": true,
+  "all75ReportsMatchCurrentSvg": true,
+  "originalPngsAndDefinitionsPreserved": true,
+  "unrelatedSvgPreserved": 88,
+  "existingBrandMastersPreserved": true,
+  "fullNativeAndChromeChecks": "npm run verify:vectors passed for all 163 SVGs",
+  "packageTests": 7,
+  "archiveEntries": 163,
+  "archiveSha256": "c6736a2ffe2987cec4c9d4dc5699abc8308de55ded76b1fc3d1b20f72ce33592",
+  "chromeDownloadVerified": true,
+  "remaining": [],
+  "photographicLimit": {
+    "slug": "jumping-spider",
+    "bytes": 77536,
+    "note": "Native interpretation with bounded reference-fitted fur curves and material fields; fine fibres and eye-scene reflections remain approximate."
+  }
+}

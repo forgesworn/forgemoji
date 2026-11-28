@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "peace-tone4",
+  "svgSha256": "3cf88c7a42fbf101d19ad9aeefc344a64a5c479cb8cf404aea19a9f358c92a9a",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 412,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1564,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 13644,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 96155,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 1024,
+      "visible": 383519,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    }
+  ],
+  "errors": []
+}

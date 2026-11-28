@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "coffee",
+  "svgSha256": "d1a6b867cc3c04c9fc5a23e4b76c6be82ee570d068c7eec1564125c1a1ab5727",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 473,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1825,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 16054,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 113351,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 1024,
+      "visible": 452536,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    }
+  ],
+  "errors": []
+}

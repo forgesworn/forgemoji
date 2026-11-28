@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "duck",
+  "svgSha256": "94b5af677a73ec418c1dd30a82b085a399933848363525ea7662fcea16a726de",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 498,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1936,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 16973,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 119821,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 1024,
+      "visible": 478185,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    }
+  ],
+  "errors": []
+}

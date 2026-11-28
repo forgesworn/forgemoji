@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "thanks-tone1",
+  "svgSha256": "632df22136e4be1ccc8863bcdd3303778d4b9c010c92f16e4d9ebcdebc7de012",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 396,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1493,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 12991,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 91135,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 1024,
+      "visible": 363479,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    }
+  ],
+  "errors": []
+}

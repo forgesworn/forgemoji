@@ -1,13 +1,16 @@
 {
   "name": "@forgesworn/forgemoji",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Original familiar Unicode emoji artwork by TheCryptoDonkey for ForgeSworn. Bundle locally, without a graphics service.",
   "type": "module",
   "license": "MIT",
   "author": "TheCryptoDonkey",
   "repository": "github:forgesworn/forgemoji",
   "exports": {
-    ".": "./index.mjs",
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    },
     "./manifest.json": "./manifest.json",
     "./png/*": "./png/*",
     "./svg/*": "./svg/*"
@@ -24,9 +27,11 @@
   "scripts": {
     "build": "node scripts/build.mjs && node scripts/build-vectors.mjs && node scripts/build-gallery.mjs && node scripts/build-vector-review.mjs",
     "build:svg": "node scripts/build-vectors.mjs && node scripts/build-gallery.mjs && node scripts/build-vector-review.mjs",
+    "build:archive": "python3 scripts/vector_archive.py && node scripts/build-vector-review.mjs",
     "rebuild:vectors": "python3 scripts/reconstruct-vectors.py && node scripts/optimize-vector-masters.mjs && npm run build:svg",
     "optimize:vectors": "node scripts/optimize-vector-masters.mjs && npm run build:svg",
     "verify:vectors": "node scripts/verify-vectors.mjs",
+    "verify:archive": "python3 scripts/vector_archive.py --check",
     "test": "node --test",
     "preview": "python3 -m http.server 8765 --bind 127.0.0.1"
   },

@@ -43,7 +43,9 @@ const simplifyRamps = {
 
 let before = 0, after = 0, count = 0;
 for (const art of manifest.artwork) {
-  if (custom.has(art.slug) || art.slug === 'happy' || (selected && !selected.includes(art.slug))) continue;
+  const record = provenance.artwork.find(item => item.slug === art.slug);
+  const existingBrand = custom.has(art.slug) && !record.strategy.startsWith('component-authored');
+  if (existingBrand || art.slug === 'happy' || (selected && !selected.includes(art.slug))) continue;
   const source = new URL(`sources/vectors/${art.slug}.svg`, root);
   const input = await readFile(source, 'utf8');
   const result = optimize(input, {
@@ -56,7 +58,6 @@ for (const art of manifest.artwork) {
   // Some densely fitted ramps are already shorter than SVGO's normalisation.
   // Keep that smaller master, without blocking optimisation of other artwork.
   await writeFile(source, output);
-  const record = provenance.artwork.find(item => item.slug === art.slug);
   record.bytes = Buffer.byteLength(output);
   record.optimisation = 'SVGO 4.1.0; three-decimal geometry; colour/alpha ramp error bounded at 0.8/255';
   before += Buffer.byteLength(input); after += record.bytes; count++;

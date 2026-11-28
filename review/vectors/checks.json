@@ -6,11 +6,11 @@
     },
     {
       "slug": "tears-of-joy",
-      "visiblePixels": 19518
+      "visiblePixels": 19984
     },
     {
       "slug": "heart-eyes",
-      "visiblePixels": 22747
+      "visiblePixels": 22741
     },
     {
       "slug": "cool",
@@ -54,11 +54,11 @@
     },
     {
       "slug": "rolling-laughter",
-      "visiblePixels": 21225
+      "visiblePixels": 21257
     },
     {
       "slug": "love",
-      "visiblePixels": 22377
+      "visiblePixels": 22361
     },
     {
       "slug": "shocked",
@@ -98,27 +98,27 @@
     },
     {
       "slug": "thumbs-up",
-      "visiblePixels": 15994
+      "visiblePixels": 15751
     },
     {
       "slug": "thumbs-down",
-      "visiblePixels": 17885
+      "visiblePixels": 16540
     },
     {
       "slug": "wave",
-      "visiblePixels": 18016
+      "visiblePixels": 18104
     },
     {
       "slug": "clap",
-      "visiblePixels": 16602
+      "visiblePixels": 17150
     },
     {
       "slug": "thanks",
-      "visiblePixels": 13902
+      "visiblePixels": 13019
     },
     {
       "slug": "peace",
-      "visiblePixels": 13754
+      "visiblePixels": 13667
     },
     {
       "slug": "grinning",
@@ -198,7 +198,7 @@
     },
     {
       "slug": "pleading",
-      "visiblePixels": 22557
+      "visiblePixels": 22643
     },
     {
       "slug": "huff",
@@ -274,7 +274,7 @@
     },
     {
       "slug": "koala",
-      "visiblePixels": 16378
+      "visiblePixels": 17536
     },
     {
       "slug": "tiger",
@@ -286,7 +286,7 @@
     },
     {
       "slug": "cow",
-      "visiblePixels": 15632
+      "visiblePixels": 15801
     },
     {
       "slug": "pig",
@@ -298,11 +298,11 @@
     },
     {
       "slug": "monkey",
-      "visiblePixels": 15118
+      "visiblePixels": 15566
     },
     {
       "slug": "chicken",
-      "visiblePixels": 16769
+      "visiblePixels": 16908
     },
     {
       "slug": "penguin",
@@ -310,7 +310,7 @@
     },
     {
       "slug": "duck",
-      "visiblePixels": 17183
+      "visiblePixels": 17008
     },
     {
       "slug": "owl",
@@ -322,27 +322,27 @@
     },
     {
       "slug": "bee",
-      "visiblePixels": 16471
+      "visiblePixels": 15514
     },
     {
       "slug": "turtle",
-      "visiblePixels": 15565
+      "visiblePixels": 15866
     },
     {
       "slug": "octopus",
-      "visiblePixels": 19097
+      "visiblePixels": 18552
     },
     {
       "slug": "whale",
-      "visiblePixels": 15909
+      "visiblePixels": 16111
     },
     {
       "slug": "sunflower",
-      "visiblePixels": 13504
+      "visiblePixels": 16254
     },
     {
       "slug": "rose",
-      "visiblePixels": 17061
+      "visiblePixels": 17125
     },
     {
       "slug": "rainbow",
@@ -358,43 +358,43 @@
     },
     {
       "slug": "star",
-      "visiblePixels": 15205
+      "visiblePixels": 14879
     },
     {
       "slug": "apple",
-      "visiblePixels": 20809
+      "visiblePixels": 20625
     },
     {
       "slug": "banana",
-      "visiblePixels": 15448
+      "visiblePixels": 13623
     },
     {
       "slug": "strawberry",
-      "visiblePixels": 18588
+      "visiblePixels": 18244
     },
     {
       "slug": "watermelon",
-      "visiblePixels": 15076
+      "visiblePixels": 16829
     },
     {
       "slug": "lemon",
-      "visiblePixels": 21344
+      "visiblePixels": 21426
     },
     {
       "slug": "avocado",
-      "visiblePixels": 20222
+      "visiblePixels": 20096
     },
     {
       "slug": "pizza",
-      "visiblePixels": 15208
+      "visiblePixels": 14931
     },
     {
       "slug": "burger",
-      "visiblePixels": 22662
+      "visiblePixels": 23400
     },
     {
       "slug": "fries",
-      "visiblePixels": 20886
+      "visiblePixels": 19823
     },
     {
       "slug": "taco",
@@ -402,35 +402,35 @@
     },
     {
       "slug": "popcorn",
-      "visiblePixels": 19529
+      "visiblePixels": 20284
     },
     {
       "slug": "cake",
-      "visiblePixels": 21329
+      "visiblePixels": 21324
     },
     {
       "slug": "doughnut",
-      "visiblePixels": 21808
+      "visiblePixels": 22491
     },
     {
       "slug": "cookie",
-      "visiblePixels": 22339
+      "visiblePixels": 23040
     },
     {
       "slug": "ice-cream",
-      "visiblePixels": 10389
+      "visiblePixels": 10264
     },
     {
       "slug": "coffee",
-      "visiblePixels": 15711
+      "visiblePixels": 15993
     },
     {
       "slug": "beer",
-      "visiblePixels": 19019
+      "visiblePixels": 20123
     },
     {
       "slug": "cheers",
-      "visiblePixels": 9319
+      "visiblePixels": 9445
     },
     {
       "slug": "gift",
@@ -442,7 +442,7 @@
     },
     {
       "slug": "key",
-      "visiblePixels": 12074
+      "visiblePixels": 11917
     },
     {
       "slug": "lock",
@@ -450,7 +450,7 @@
     },
     {
       "slug": "rocket",
-      "visiblePixels": 15730
+      "visiblePixels": 15336
     },
     {
       "slug": "laptop",
@@ -462,19 +462,19 @@
     },
     {
       "slug": "camera",
-      "visiblePixels": 21716
+      "visiblePixels": 21379
     },
     {
       "slug": "gamepad",
-      "visiblePixels": 14335
+      "visiblePixels": 14900
     },
     {
       "slug": "football",
-      "visiblePixels": 22969
+      "visiblePixels": 23995
     },
     {
       "slug": "trophy",
-      "visiblePixels": 16539
+      "visiblePixels": 16547
     },
     {
       "slug": "poop",
@@ -482,127 +482,127 @@
     },
     {
       "slug": "crypto-donkey",
-      "visiblePixels": 12295
+      "visiblePixels": 12084
     },
     {
       "slug": "thumbs-up-tone1",
-      "visiblePixels": 14890
+      "visiblePixels": 15751
     },
     {
       "slug": "thumbs-down-tone1",
-      "visiblePixels": 18157
+      "visiblePixels": 16540
     },
     {
       "slug": "wave-tone1",
-      "visiblePixels": 17728
+      "visiblePixels": 18104
     },
     {
       "slug": "clap-tone1",
-      "visiblePixels": 17146
+      "visiblePixels": 18278
     },
     {
       "slug": "thanks-tone1",
-      "visiblePixels": 14053
+      "visiblePixels": 13019
     },
     {
       "slug": "peace-tone1",
-      "visiblePixels": 13884
+      "visiblePixels": 13667
     },
     {
       "slug": "thumbs-up-tone2",
-      "visiblePixels": 14758
+      "visiblePixels": 15751
     },
     {
       "slug": "thumbs-down-tone2",
-      "visiblePixels": 18207
+      "visiblePixels": 16540
     },
     {
       "slug": "wave-tone2",
-      "visiblePixels": 18010
+      "visiblePixels": 18104
     },
     {
       "slug": "clap-tone2",
-      "visiblePixels": 16077
+      "visiblePixels": 17802
     },
     {
       "slug": "thanks-tone2",
-      "visiblePixels": 14034
+      "visiblePixels": 13019
     },
     {
       "slug": "peace-tone2",
-      "visiblePixels": 13732
+      "visiblePixels": 13667
     },
     {
       "slug": "thumbs-up-tone3",
-      "visiblePixels": 14923
+      "visiblePixels": 15751
     },
     {
       "slug": "thumbs-down-tone3",
-      "visiblePixels": 18212
+      "visiblePixels": 16540
     },
     {
       "slug": "wave-tone3",
-      "visiblePixels": 18146
+      "visiblePixels": 18104
     },
     {
       "slug": "clap-tone3",
-      "visiblePixels": 15499
+      "visiblePixels": 17754
     },
     {
       "slug": "thanks-tone3",
-      "visiblePixels": 14129
+      "visiblePixels": 13019
     },
     {
       "slug": "peace-tone3",
-      "visiblePixels": 13748
+      "visiblePixels": 13667
     },
     {
       "slug": "thumbs-up-tone4",
-      "visiblePixels": 14820
+      "visiblePixels": 15751
     },
     {
       "slug": "thumbs-down-tone4",
-      "visiblePixels": 18020
+      "visiblePixels": 16540
     },
     {
       "slug": "wave-tone4",
-      "visiblePixels": 18061
+      "visiblePixels": 18104
     },
     {
       "slug": "clap-tone4",
-      "visiblePixels": 15758
+      "visiblePixels": 17789
     },
     {
       "slug": "thanks-tone4",
-      "visiblePixels": 14015
+      "visiblePixels": 13019
     },
     {
       "slug": "peace-tone4",
-      "visiblePixels": 13535
+      "visiblePixels": 13667
     },
     {
       "slug": "thumbs-up-tone5",
-      "visiblePixels": 14695
+      "visiblePixels": 15751
     },
     {
       "slug": "thumbs-down-tone5",
-      "visiblePixels": 17965
+      "visiblePixels": 16540
     },
     {
       "slug": "wave-tone5",
-      "visiblePixels": 18002
+      "visiblePixels": 17955
     },
     {
       "slug": "clap-tone5",
-      "visiblePixels": 18480
+      "visiblePixels": 17399
     },
     {
       "slug": "thanks-tone5",
-      "visiblePixels": 13884
+      "visiblePixels": 13019
     },
     {
       "slug": "peace-tone5",
-      "visiblePixels": 13796
+      "visiblePixels": 13667
     },
     {
       "slug": "sacred-stone",
@@ -610,7 +610,7 @@
     },
     {
       "slug": "jumping-spider",
-      "visiblePixels": 13111
+      "visiblePixels": 12558
     },
     {
       "slug": "bitcoin",
@@ -618,7 +618,7 @@
     },
     {
       "slug": "fs-forgesworn",
-      "visiblePixels": 9043
+      "visiblePixels": 8519
     },
     {
       "slug": "fs-kindred",
@@ -682,15 +682,15 @@
       "slug": "thumbs-down",
       "pixels": [
         [
-          249,
-          195,
-          63,
+          253,
+          222,
+          100,
           255
         ],
         [
-          252,
-          210,
-          78,
+          253,
+          211,
+          86,
           255
         ]
       ]
@@ -699,15 +699,15 @@
       "slug": "thumbs-down-tone1",
       "pixels": [
         [
-          250,
-          207,
-          166,
+          253,
+          228,
+          199,
           255
         ],
         [
-          250,
-          207,
-          165,
+          254,
+          220,
+          186,
           255
         ]
       ]
@@ -716,15 +716,15 @@
       "slug": "thumbs-down-tone2",
       "pixels": [
         [
-          232,
-          167,
-          112,
+          249,
+          201,
+          151,
           255
         ],
         [
-          236,
-          177,
-          120,
+          243,
+          189,
+          137,
           255
         ]
       ]
@@ -733,15 +733,15 @@
       "slug": "thumbs-down-tone3",
       "pixels": [
         [
-          177,
+          206,
+          152,
           117,
-          80,
           255
         ],
         [
-          184,
-          125,
-          87,
+          196,
+          140,
+          104,
           255
         ]
       ]
@@ -750,15 +750,15 @@
       "slug": "thumbs-down-tone4",
       "pixels": [
         [
-          133,
-          81,
-          56,
+          166,
+          117,
+          93,
           255
         ],
         [
-          155,
-          104,
-          76,
+          154,
+          106,
+          81,
           255
         ]
       ]
@@ -767,15 +767,15 @@
       "slug": "thumbs-down-tone5",
       "pixels": [
         [
+          143,
           103,
-          64,
-          46,
+          85,
           255
         ],
         [
-          124,
-          82,
-          64,
+          131,
+          92,
+          74,
           255
         ]
       ]
@@ -784,15 +784,15 @@
       "slug": "thanks",
       "pixels": [
         [
-          252,
-          204,
-          71,
+          251,
+          210,
+          79,
           255
         ],
         [
-          251,
-          201,
-          69,
+          252,
+          207,
+          77,
           255
         ]
       ]
@@ -802,14 +802,14 @@
       "pixels": [
         [
           253,
-          224,
-          184,
+          222,
+          181,
           255
         ],
         [
           253,
-          217,
-          174,
+          220,
+          179,
           255
         ]
       ]
@@ -818,15 +818,15 @@
       "slug": "thanks-tone2",
       "pixels": [
         [
-          252,
-          201,
-          143,
+          251,
+          198,
+          140,
           255
         ],
         [
-          252,
-          194,
-          134,
+          249,
+          196,
+          137,
           255
         ]
       ]
@@ -835,15 +835,15 @@
       "slug": "thanks-tone3",
       "pixels": [
         [
-          217,
-          153,
+          215,
+          151,
           102,
           255
         ],
         [
           213,
           148,
-          97,
+          99,
           255
         ]
       ]
@@ -852,15 +852,15 @@
       "slug": "thanks-tone4",
       "pixels": [
         [
-          177,
-          119,
+          174,
+          117,
           85,
           255
         ],
         [
           173,
-          112,
-          78,
+          114,
+          82,
           255
         ]
       ]
@@ -869,15 +869,15 @@
       "slug": "thanks-tone5",
       "pixels": [
         [
-          148,
-          98,
-          70,
+          143,
+          96,
+          73,
           255
         ],
         [
-          144,
-          93,
-          66,
+          141,
+          94,
+          71,
           255
         ]
       ]
@@ -885,26 +885,15 @@
   ],
   "browser": "Installed Google Chrome",
   "mobileWidth": 390,
-  "finalStoneCheck": {
-    "svgSha256": "bc8ee61ebd019950738914e47018501ff6f9ae9768a716f7c503d60bc8d0b7ad",
-    "renderedSizes": [
-      32,
-      64,
-      192,
-      512,
-      1024
+  "pickerActions": {
+    "pastedTone": 5,
+    "localOpen": true,
+    "downloads": [
+      "png",
+      "svg"
     ],
-    "browserReport": "review/vectors/sacred-stone-browser-checks.json",
-    "diagnosticReport": "review/vectors/sacred-stone-quality.json",
-    "glyphs": 12,
-    "counters": 12,
-    "inscription": [
-      "600",
-      "000",
-      "000",
-      "000"
-    ],
-    "originalPngsPreserved": 163,
-    "otherDistributedSvgsPreserved": 162
+    "copiedEmoji": "✌🏿",
+    "copiedShortcode": ":fs_kithmoot:",
+    "clipboardFallback": true
   }
 }

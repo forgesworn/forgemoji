@@ -16,4 +16,5 @@ jobs:
       - name: Check generated assets are current
         run: git diff --exit-code -- svg manifest.json index.html vector-review.html review/vectors/tiger-review.html review/vectors/lion-review.html review/vectors/sacred-stone-review.html
       - run: npm test
+      - run: npm run verify:archive
       - run: npm pack --dry-run

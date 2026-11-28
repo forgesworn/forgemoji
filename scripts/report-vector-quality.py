@@ -11,16 +11,17 @@ import io
 import json
 import statistics
 import subprocess
-import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
+from vector_archive import build_archive
 
 ROOT = Path(__file__).resolve().parent.parent
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--baseline', required=True, type=Path)
 parser.add_argument('--unoptimised', required=True, type=Path)
+parser.add_argument('--scope-progress', type=Path, help='Recorded oversized redraw scope and draft status')
 args = parser.parse_args()
 output = ROOT / 'review/vectors'
 output.mkdir(parents=True, exist_ok=True)
@@ -28,7 +29,14 @@ manifest = json.loads((ROOT / 'manifest.json').read_text())
 baseline = json.loads((args.baseline / 'manifest.json').read_text())
 definitions = {d['emoji']: d for d in manifest['definitions']}
 assets = manifest['vectorArtwork']
-optimised = [a for a in assets if definitions[a['baseEmoji']].get('kind') != 'custom' and a['slug'] != 'happy']
+progress = json.loads(args.scope_progress.read_text()) if args.scope_progress else None
+selected = {a['slug'] for a in progress['baselineAssets']} if progress else set()
+if progress:
+    assert selected == {a['slug'] for a in progress['rebuilt'] + progress['remaining']}
+    assert selected == {a['slug'] for a in baseline['vectorArtwork']
+                        if (args.baseline / a['file']).stat().st_size > progress['thresholdBytes']}
+optimised = [a for a in assets if a['slug'] in selected or
+             (definitions[a['baseEmoji']].get('kind') != 'custom' and a['slug'] != 'happy')]
 
 
 def render(path, size=192):
@@ -59,7 +67,8 @@ print(f'Compaction raster comparison: worst mean channel error {maximum}/255.', 
 for art in baseline['artwork']:
     assert hashlib.sha256((ROOT / art['file']).read_bytes()).hexdigest() == art['sha256'], f'Original PNG changed: {art["slug"]}'
 for art in assets:
-    if definitions[art['baseEmoji']].get('kind') == 'custom':
+    if ((progress and art['slug'] not in selected) or
+        (definitions[art['baseEmoji']].get('kind') == 'custom' and art['slug'] not in selected)):
         assert (ROOT / art['file']).read_bytes() == (args.baseline / art['file']).read_bytes(), f'Brand SVG changed: {art["slug"]}'
 
 rows = []
@@ -80,6 +89,14 @@ report = {
     'originalPngsPreserved': len(baseline['artwork']), 'brandVectorsPreserved': 9,
     'categories': {}, 'compactionRenderComparison192px': compaction, 'assets': rows,
 }
+if progress:
+    report['scope'] = 'All SVGs originally larger than 20,000 bytes; component redraws with focused native and Chrome comparisons. Photographic limits and review status are recorded separately.'
+    report['selectedSlugs'] = sorted(selected)
+    report['reviewedRebuilds'] = len(progress['rebuilt'])
+    report['drafts'] = progress['remaining']
+    report['unrelatedVectorsPreserved'] = len(assets) - len(selected)
+    report['brandVectorsPreserved'] = sum(definitions[a['baseEmoji']].get('kind') == 'custom' and a['slug'] not in selected for a in assets)
+    report['unoptimisedEvidence'] = 'Selected redraws use saved pre-SVGO masters; unchanged artwork uses its identical baseline distribution as the pre-pass control.'
 for category in sorted({r['category'] for r in rows}):
     group = [r for r in rows if r['category'] == category]
     report['categories'][category] = {'count': len(group), 'beforeBytes': sum(r['beforeBytes'] for r in group),
@@ -121,15 +138,7 @@ report['referenceComparisonSummary']={
     'beforeMeanAbsoluteChannelError':round(statistics.mean(r['beforeMeanAbsoluteChannelError'] for r in reference_comparisons),4),
     'afterMeanAbsoluteChannelError':round(statistics.mean(r['afterMeanAbsoluteChannelError'] for r in reference_comparisons),4),
     'note':'Two background whole-image channel comparison at 192px; not a claim of aesthetic acceptance or unlimited source detail.'}
-archive=output/'forgemoji-svg.zip'
-with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as bundle:
-    for art in assets:bundle.write(ROOT/art['file'],art['file'])
-with zipfile.ZipFile(archive) as bundle:
-    assert len(bundle.namelist())==163
-    assert bundle.testzip() is None
-    for art in assets:assert bundle.read(art['file'])==(ROOT/art['file']).read_bytes()
-report['svgArchive']={'file':'review/vectors/forgemoji-svg.zip','bytes':archive.stat().st_size,'entries':163,
-    'sha256':hashlib.sha256(archive.read_bytes()).hexdigest()}
+report['svgArchive']=build_archive(assets)
 (output / 'quality-pass.json').write_text(json.dumps(report, indent=2) + '\n')
 
 slugs = ['tiger','lion','cow','chicken','monkey','duck','whale','octopus','turtle','bee','rose','star','banana','apple','strawberry','watermelon','lemon','avocado','burger','fries','pizza','popcorn','cake','doughnut','cookie','cheers','coffee','ice-cream','key','camera','rocket','gamepad','football','trophy','sacred-stone','jumping-spider','thumbs-up','thumbs-down','wave','clap','thanks','peace','thumbs-up-tone5','peace-tone1']

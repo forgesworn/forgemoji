@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "doughnut",
+  "svgSha256": "aeb0074e2896f4292bb96025f1701a70252bb6d670f2673356fa4827472bc5cd",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 650,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 2533,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.0003662109375
+    },
+    {
+      "size": 192,
+      "visible": 22431,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.0006239149305555555
+    },
+    {
+      "size": 512,
+      "visible": 158702,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00038623809814453125
+    },
+    {
+      "size": 1024,
+      "visible": 633840,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00041985511779785156
+    }
+  ],
+  "errors": []
+}

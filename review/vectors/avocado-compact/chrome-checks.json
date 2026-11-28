@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "avocado",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 578,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 2265,
+      "maximumChannelError": 1,
+      "meanChannelError": 6.103515625e-05
+    },
+    {
+      "size": 192,
+      "visible": 20075,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 142018,
+      "maximumChannelError": 1,
+      "meanChannelError": 3.814697265625e-06
+    },
+    {
+      "size": 1024,
+      "visible": 567225,
+      "maximumChannelError": 1,
+      "meanChannelError": 3.337860107421875e-06
+    }
+  ],
+  "errors": [],
+  "svgSha256": "a927f695f49d4606f77d4320c2c6e42bf58d53c3fab2506354b084fcc81e41fe"
+}

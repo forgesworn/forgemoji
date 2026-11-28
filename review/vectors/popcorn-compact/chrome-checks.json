@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "popcorn",
+  "svgSha256": "224236e91885e2112f368738c6a97fac1e0a172ae0fe9603ca1d65ff8fd8f874",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 590,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 2304,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 20285,
+      "maximumChannelError": 28,
+      "meanChannelError": 0.0009426540798611111
+    },
+    {
+      "size": 512,
+      "visible": 143246,
+      "maximumChannelError": 11,
+      "meanChannelError": 0.00017452239990234375
+    },
+    {
+      "size": 1024,
+      "visible": 571750,
+      "maximumChannelError": 255,
+      "meanChannelError": 0.0008578300476074219
+    }
+  ],
+  "errors": []
+}

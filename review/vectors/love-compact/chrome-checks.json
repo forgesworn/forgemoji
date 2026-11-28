@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "love",
+  "svgSha256": "e42713561dd172aa44b19d1f0ffd993800d3592b9ce02876ee210eeff78c509f",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 660,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 2562,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00006103515625
+    },
+    {
+      "size": 192,
+      "visible": 22419,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.000013563368055555555
+    },
+    {
+      "size": 512,
+      "visible": 158199,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 1024,
+      "visible": 631207,
+      "maximumChannelError": 255,
+      "meanChannelError": 0.0003058910369873047
+    }
+  ],
+  "errors": []
+}

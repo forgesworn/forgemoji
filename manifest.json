@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "creator": "TheCryptoDonkey",
   "model": "gpt-image-2.5-sunburst",
   "license": "MIT",
@@ -3092,8 +3092,8 @@
       "slug": "tears-of-joy",
       "tone": 0,
       "file": "svg/tears-of-joy.svg",
-      "bytes": 22562,
-      "sha256": "a4bed79824d08da4d297d566a29fa149de4a0f8469f19d5f39fdcdab994e5187"
+      "bytes": 4198,
+      "sha256": "dc72d5715d389a7d13d85a5865ac3c9eb5c5d1be1e5ddc9d1d47f7379a214ba0"
     },
     {
       "emoji": "😍",
@@ -3101,8 +3101,8 @@
       "slug": "heart-eyes",
       "tone": 0,
       "file": "svg/heart-eyes.svg",
-      "bytes": 13878,
-      "sha256": "a645e746a6dc113356e8887625fd1353a885b9ece4d5033f1c01818e5ea638f9"
+      "bytes": 6491,
+      "sha256": "716e880e186f7f65a855341fdbfe9a8618ff9b7bf6b58f00ad3e6d4f3e7a8d44"
     },
     {
       "emoji": "😎",
@@ -3200,8 +3200,8 @@
       "slug": "rolling-laughter",
       "tone": 0,
       "file": "svg/rolling-laughter.svg",
-      "bytes": 22207,
-      "sha256": "c3b3229affb22da5c0a993dc6a2c1fa78551726053dc008566f11e1e44098ede"
+      "bytes": 4006,
+      "sha256": "c776e5c3c4a9366459fc85ff76d8172b857bb6606715babc012774a3fe3152e7"
     },
     {
       "emoji": "🥰",
@@ -3209,8 +3209,8 @@
       "slug": "love",
       "tone": 0,
       "file": "svg/love.svg",
-      "bytes": 20815,
-      "sha256": "5b608c31be6b3edeec68d03fa8b87c091036a570725e1bded180afe3406302b9"
+      "bytes": 4392,
+      "sha256": "e42713561dd172aa44b19d1f0ffd993800d3592b9ce02876ee210eeff78c509f"
     },
     {
       "emoji": "😱",
@@ -3299,8 +3299,8 @@
       "slug": "thumbs-up",
       "tone": 0,
       "file": "svg/thumbs-up.svg",
-      "bytes": 85622,
-      "sha256": "ba731fb17658e7b899f1267aa4f57091eff0352b38f8ea380d166db5d4ac4c90"
+      "bytes": 2939,
+      "sha256": "c920f4296bb0de2c71a98c4520007e9dd67d517af851d0eb50567f3fc13a04e8"
     },
     {
       "emoji": "👎",
@@ -3308,8 +3308,8 @@
       "slug": "thumbs-down",
       "tone": 0,
       "file": "svg/thumbs-down.svg",
-      "bytes": 83976,
-      "sha256": "983893aa8c04988c88574dd0416e9b8a5f3e9145ddbb7121e47598e422d36b56"
+      "bytes": 2994,
+      "sha256": "c86c6c7620085736f5e7e08e5abe1b445cec24d8c96965445e19253fd646906e"
     },
     {
       "emoji": "👋",
@@ -3317,8 +3317,8 @@
       "slug": "wave",
       "tone": 0,
       "file": "svg/wave.svg",
-      "bytes": 115227,
-      "sha256": "89a7ebb9a09f139c557a543eafaf944e52a1dc0de035af67948ff8e6eb162029"
+      "bytes": 4494,
+      "sha256": "6585abc8827ff76be45eae6e8377932f1c5d1fdbbe81d88dc064e7b9f89f9b1e"
     },
     {
       "emoji": "👏",
@@ -3326,8 +3326,8 @@
       "slug": "clap",
       "tone": 0,
       "file": "svg/clap.svg",
-      "bytes": 114744,
-      "sha256": "1e45cdab321c2940b9491e87a69840a26ba73b525eb517f1eb35fde66574bfba"
+      "bytes": 3979,
+      "sha256": "499ee1852c9cff926a42bbee62f932c816bf4150b1061b26730f6d957ccd9619"
     },
     {
       "emoji": "🙏",
@@ -3335,8 +3335,8 @@
       "slug": "thanks",
       "tone": 0,
       "file": "svg/thanks.svg",
-      "bytes": 107973,
-      "sha256": "d2e54f5dea472419a3473757d69362bc227750d20f9fcc84e91873687e6e930e"
+      "bytes": 3843,
+      "sha256": "360955fffa37ed2527ce9b00b95b50ae8219271243bb02b4a8303cdf61d1be9d"
     },
     {
       "emoji": "✌️",
@@ -3344,8 +3344,8 @@
       "slug": "peace",
       "tone": 0,
       "file": "svg/peace.svg",
-      "bytes": 97974,
-      "sha256": "4b33da74335f80e81ce57a15daf4b7015a2316c5a44f242d9a8f8400c28cbbce"
+      "bytes": 3107,
+      "sha256": "bc34afbfc85399a28986a692a4ca5b03cce5755bbbcc67148f85c00ef3148426"
     },
     {
       "emoji": "😀",
@@ -3524,8 +3524,8 @@
       "slug": "pleading",
       "tone": 0,
       "file": "svg/pleading.svg",
-      "bytes": 22102,
-      "sha256": "4c7810fecb26410a23d2b6ed0475e12c426531ddc2ea802fe05f81587e43b1a5"
+      "bytes": 3412,
+      "sha256": "681edb293144e5e0753bfbdadfd34c28dbca1866a9bf047ea9d9c3e06f402a06"
     },
     {
       "emoji": "😤",
@@ -3695,8 +3695,8 @@
       "slug": "koala",
       "tone": 0,
       "file": "svg/koala.svg",
-      "bytes": 4538,
-      "sha256": "aa48df31c6eb50f765f8aaa019ddfa468d94869794c7df74c9711a2f87979918"
+      "bytes": 5585,
+      "sha256": "d66a86711ed60ccda8b5e334116b5736104b1deec2f75f10534f13951311dcdc"
     },
     {
       "emoji": "🐯",
@@ -3722,8 +3722,8 @@
       "slug": "cow",
       "tone": 0,
       "file": "svg/cow.svg",
-      "bytes": 100049,
-      "sha256": "7f0cc316b15a9ca3d17f4ba06efa390a0e507a97d86dfb5fb23aa1a93e10e93a"
+      "bytes": 4263,
+      "sha256": "f5277a8d43b1555d20e19b35658c5e564e9a453698c53549cf5b903765fe8559"
     },
     {
       "emoji": "🐷",
@@ -3758,8 +3758,8 @@
       "slug": "chicken",
       "tone": 0,
       "file": "svg/chicken.svg",
-      "bytes": 111260,
-      "sha256": "30a223fe4166070364138b119500523336b75079eeef0e7a8205d8bdaf65a566"
+      "bytes": 3738,
+      "sha256": "2c28c73138c6a8144c432228d7736b060da254ce1007c6234e0ffbf3acde011f"
     },
     {
       "emoji": "🐧",
@@ -3776,8 +3776,8 @@
       "slug": "duck",
       "tone": 0,
       "file": "svg/duck.svg",
-      "bytes": 99236,
-      "sha256": "b061cc9752bc4d210c30ac1d331afc490fcd526ff7624f0041cff4f1c3242f40"
+      "bytes": 4748,
+      "sha256": "94b5af677a73ec418c1dd30a82b085a399933848363525ea7662fcea16a726de"
     },
     {
       "emoji": "🦉",
@@ -3803,8 +3803,8 @@
       "slug": "bee",
       "tone": 0,
       "file": "svg/bee.svg",
-      "bytes": 123483,
-      "sha256": "d5d9a15654cde9e4392b49ea34c896fb875f01c13a27e87e64cb8c909b63c8b8"
+      "bytes": 4340,
+      "sha256": "04aeab5c7eb205ef5ceb57a381642aa346c871d7d446d2b1ac59a86c2c30338b"
     },
     {
       "emoji": "🐢",
@@ -3812,8 +3812,8 @@
       "slug": "turtle",
       "tone": 0,
       "file": "svg/turtle.svg",
-      "bytes": 104862,
-      "sha256": "7e19b0a765b69ed6a1338c26355148282367f3e1fad26381004840ece649d4d8"
+      "bytes": 4254,
+      "sha256": "64de22a995eae694648dc774febd874cc3ba5ba802f3f3ff9dbf5d5969b66d8f"
     },
     {
       "emoji": "🐙",
@@ -3821,8 +3821,8 @@
       "slug": "octopus",
       "tone": 0,
       "file": "svg/octopus.svg",
-      "bytes": 111838,
-      "sha256": "822bf9feeb36b9559936ab44d73be29959d1b669dd5e6c0ab763fe44fe1000f1"
+      "bytes": 3414,
+      "sha256": "ec4a465b5b22df0f5b6491de1e78e96235e49a37ba0de310693dc228903f8435"
     },
     {
       "emoji": "🐳",
@@ -3830,8 +3830,8 @@
       "slug": "whale",
       "tone": 0,
       "file": "svg/whale.svg",
-      "bytes": 102449,
-      "sha256": "1379d3347637c0a26790f60d3b252da3c8caf61a9a268ab3e99741777eb62e0e"
+      "bytes": 3772,
+      "sha256": "f52247b23576603bebfe1102413833d01168d0515c74a6ff955967a35b8df250"
     },
     {
       "emoji": "🌻",
@@ -3839,8 +3839,8 @@
       "slug": "sunflower",
       "tone": 0,
       "file": "svg/sunflower.svg",
-      "bytes": 41806,
-      "sha256": "27e5eb43f5bf9a17e33ac596f47af86b5c472414a049e03e9626727efac2bba5"
+      "bytes": 13560,
+      "sha256": "d117072059e64ff4dcafecf883ba556e1c15ca6fb249d11a109a1b23679dc210"
     },
     {
       "emoji": "🌹",
@@ -3848,8 +3848,8 @@
       "slug": "rose",
       "tone": 0,
       "file": "svg/rose.svg",
-      "bytes": 179066,
-      "sha256": "500a4dd5d5613e00029bd798fabedbb7f3cee0797f3448b135f4cdbf0dd8f098"
+      "bytes": 4035,
+      "sha256": "2a53a7db3809adb6f30dea3e79c4ddfc651faa04ddeee125adb71e711e170b0f"
     },
     {
       "emoji": "🌈",
@@ -3884,8 +3884,8 @@
       "slug": "star",
       "tone": 0,
       "file": "svg/star.svg",
-      "bytes": 81269,
-      "sha256": "70d3733b27d2f018d325777fcb1514261616986275feb0ac4f2b6f7105dd45b3"
+      "bytes": 1792,
+      "sha256": "ffcc368b0cae5d8bbb1b0e8a96c502e738fd222f340577221b8d2b61f0175d6d"
     },
     {
       "emoji": "🍎",
@@ -3893,8 +3893,8 @@
       "slug": "apple",
       "tone": 0,
       "file": "svg/apple.svg",
-      "bytes": 88049,
-      "sha256": "99132e8b2c0596d557478aa69feed690f2f5171c6c63772831f01c978ce1af4d"
+      "bytes": 3835,
+      "sha256": "2ef3c974843f17e140865c61825a8607e6ec102dd52d8c32c274891de3fc9c18"
     },
     {
       "emoji": "🍌",
@@ -3902,8 +3902,8 @@
       "slug": "banana",
       "tone": 0,
       "file": "svg/banana.svg",
-      "bytes": 109891,
-      "sha256": "a6c5a42f2e0172314374ab4061e81f942283b5ef957494aba2c139458ab15c6f"
+      "bytes": 2838,
+      "sha256": "1fb274a381d611c5b9b7c2b20603e2ebe2089d21b104c375311be60b41a8a6b0"
     },
     {
       "emoji": "🍓",
@@ -3911,8 +3911,8 @@
       "slug": "strawberry",
       "tone": 0,
       "file": "svg/strawberry.svg",
-      "bytes": 200177,
-      "sha256": "235b231c06dbb106efcfb94ebb7e8bf087058ddea4502a212a42d736952c6ad4"
+      "bytes": 8650,
+      "sha256": "0b0242651b1d2223fc263c84453d614a91193f49122a6fd3e443bd7c29ecfe4a"
     },
     {
       "emoji": "🍉",
@@ -3920,8 +3920,8 @@
       "slug": "watermelon",
       "tone": 0,
       "file": "svg/watermelon.svg",
-      "bytes": 102515,
-      "sha256": "1ec24fe8411c6490d83ab1b184077f194a41ddd8dbe20752e7840c8884a53858"
+      "bytes": 4633,
+      "sha256": "a7155c912bc0b4188a412f8592bce506a954dd4bc386ac72c278f3bcb7d9c6b2"
     },
     {
       "emoji": "🍋",
@@ -3929,8 +3929,8 @@
       "slug": "lemon",
       "tone": 0,
       "file": "svg/lemon.svg",
-      "bytes": 142802,
-      "sha256": "4546f5824cc165ea2902fb879e87d08dd054946cfd2d5bf1132719311312d649"
+      "bytes": 4773,
+      "sha256": "af2a75bc5c8fead32430179f741f9c66ae732913e42ac2a120e852b8a56497ee"
     },
     {
       "emoji": "🥑",
@@ -3938,8 +3938,8 @@
       "slug": "avocado",
       "tone": 0,
       "file": "svg/avocado.svg",
-      "bytes": 128251,
-      "sha256": "1b5d22485c5d7684ae90133621714e9b3f2a1edeb9537dc3ed5ec33bfb96ccc0"
+      "bytes": 3615,
+      "sha256": "a927f695f49d4606f77d4320c2c6e42bf58d53c3fab2506354b084fcc81e41fe"
     },
     {
       "emoji": "🍕",
@@ -3947,8 +3947,8 @@
       "slug": "pizza",
       "tone": 0,
       "file": "svg/pizza.svg",
-      "bytes": 197456,
-      "sha256": "3a80cec00dfee1f3f5c283b18c1ce6e572d0e3cdee84fd2d4c1960452f672c68"
+      "bytes": 11271,
+      "sha256": "b75d7f668640714534d9e489f6c7a0c6b51e146f7631e2a97ebb3df2c3e15fb6"
     },
     {
       "emoji": "🍔",
@@ -3956,8 +3956,8 @@
       "slug": "burger",
       "tone": 0,
       "file": "svg/burger.svg",
-      "bytes": 132034,
-      "sha256": "52f3fb7d96c7dc66cf3245d5938f300abda4174543e2ecfc6ff6f6ba19e2b8d3"
+      "bytes": 10491,
+      "sha256": "28465e35512ad013b389b65aba9f58a709d25d24ceff7a19042fd193bd70635f"
     },
     {
       "emoji": "🍟",
@@ -3965,8 +3965,8 @@
       "slug": "fries",
       "tone": 0,
       "file": "svg/fries.svg",
-      "bytes": 151058,
-      "sha256": "c2391956a37a9cad8b9f135769eafcf22580ceac0f25bcf090cbd50c1e18d786"
+      "bytes": 5594,
+      "sha256": "d95a25b5028f82a2a1853e94f3f332e7edb755858465f9007def6cac50337be7"
     },
     {
       "emoji": "🌮",
@@ -3983,8 +3983,8 @@
       "slug": "popcorn",
       "tone": 0,
       "file": "svg/popcorn.svg",
-      "bytes": 230784,
-      "sha256": "a514c9c6d1530c735349d63cf3e723c230cfc7c727a37f994972631404601af7"
+      "bytes": 6326,
+      "sha256": "224236e91885e2112f368738c6a97fac1e0a172ae0fe9603ca1d65ff8fd8f874"
     },
     {
       "emoji": "🍰",
@@ -3992,8 +3992,8 @@
       "slug": "cake",
       "tone": 0,
       "file": "svg/cake.svg",
-      "bytes": 188475,
-      "sha256": "e46e1807bfe5b39656dc15ee2de5ef1926abfc9752b78771ab8a1d681878a9e3"
+      "bytes": 15163,
+      "sha256": "16ec0197e319dc764ed16a22a26293261188f4dfe0dd2f4c9a972dd8a8d837bd"
     },
     {
       "emoji": "🍩",
@@ -4001,8 +4001,8 @@
       "slug": "doughnut",
       "tone": 0,
       "file": "svg/doughnut.svg",
-      "bytes": 149612,
-      "sha256": "9dc1d69b8f9c45d85462f1fc175965bc6f13f4c970213f6876d8105b2e46ccff"
+      "bytes": 8587,
+      "sha256": "aeb0074e2896f4292bb96025f1701a70252bb6d670f2673356fa4827472bc5cd"
     },
     {
       "emoji": "🍪",
@@ -4010,8 +4010,8 @@
       "slug": "cookie",
       "tone": 0,
       "file": "svg/cookie.svg",
-      "bytes": 234007,
-      "sha256": "d4a2a6d649de6e59fa0e0c0cbdd8571581b3e6bb295aa947c71ad123979a7421"
+      "bytes": 11976,
+      "sha256": "55c35ec8b118933f42c8407cff54654861919636c5c1338057356845ea0168c5"
     },
     {
       "emoji": "🍦",
@@ -4019,8 +4019,8 @@
       "slug": "ice-cream",
       "tone": 0,
       "file": "svg/ice-cream.svg",
-      "bytes": 112716,
-      "sha256": "d09e09b5a39ae609ef41983aa84a4a7c364817579bba8d80be278a69b5561ae7"
+      "bytes": 6677,
+      "sha256": "4c440f9245d4db909116355c86b2c084edf70aa95912fc313673e661f2612e8e"
     },
     {
       "emoji": "☕",
@@ -4028,8 +4028,8 @@
       "slug": "coffee",
       "tone": 0,
       "file": "svg/coffee.svg",
-      "bytes": 91303,
-      "sha256": "db5d6b9da779077451ac6a7748dace3b28141500699e1d086d540f68307cce93"
+      "bytes": 3322,
+      "sha256": "d1a6b867cc3c04c9fc5a23e4b76c6be82ee570d068c7eec1564125c1a1ab5727"
     },
     {
       "emoji": "🍺",
@@ -4037,8 +4037,8 @@
       "slug": "beer",
       "tone": 0,
       "file": "svg/beer.svg",
-      "bytes": 26312,
-      "sha256": "dd638dfe1d15d0293781c896fb33642305895363d4df9189a82ea3b468a2d88b"
+      "bytes": 8858,
+      "sha256": "66400d4f90585bfea70d19c4f5b6c6bf658f0977052171fe226ec2a232bd13ae"
     },
     {
       "emoji": "🥂",
@@ -4046,8 +4046,8 @@
       "slug": "cheers",
       "tone": 0,
       "file": "svg/cheers.svg",
-      "bytes": 114663,
-      "sha256": "b96522132b313ec4be2b044053496f47ec2ac84b6bc47cd6f1db78f0f014f397"
+      "bytes": 7452,
+      "sha256": "6b3ab92ce6dfaa970909b6626688bf8a33024b2f4cd7cc6708b89743ed429b05"
     },
     {
       "emoji": "🎁",
@@ -4073,8 +4073,8 @@
       "slug": "key",
       "tone": 0,
       "file": "svg/key.svg",
-      "bytes": 97057,
-      "sha256": "008b7e91ac70444bcb1e16ed7cf21dec61d4680f5cdd66493726784cebed06b4"
+      "bytes": 2763,
+      "sha256": "b4a3317db4b93f3f59a773c81fc57dbf57144f0f6e727118e63b809c2e169312"
     },
     {
       "emoji": "🔒",
@@ -4091,8 +4091,8 @@
       "slug": "rocket",
       "tone": 0,
       "file": "svg/rocket.svg",
-      "bytes": 128282,
-      "sha256": "2c40efbb33e89d2f10de6a1f13cf0d7cafbe2743db4b66d2f627e76e87cd7a72"
+      "bytes": 5020,
+      "sha256": "ee98857470e525451bb506cb23e8ea87036c6917aed5053d0d99c7688d31c8a9"
     },
     {
       "emoji": "💻",
@@ -4118,8 +4118,8 @@
       "slug": "camera",
       "tone": 0,
       "file": "svg/camera.svg",
-      "bytes": 125757,
-      "sha256": "d0cf3915e9c74cf3303c21358c946d19713ec5b552079a9abde6f05619f32d8a"
+      "bytes": 4557,
+      "sha256": "b3e7ae2b0b1d34643e4acded15305942f7a31b50ff222f2e2f476ac2981b8104"
     },
     {
       "emoji": "🎮",
@@ -4127,8 +4127,8 @@
       "slug": "gamepad",
       "tone": 0,
       "file": "svg/gamepad.svg",
-      "bytes": 88930,
-      "sha256": "20bd6b1e551bb60ff866ae74fbbb6c63e73d693ab0502b858a52ca02117f0edf"
+      "bytes": 4652,
+      "sha256": "3e839b71221155175d0f31d89c15f963e5c4d60224bda2cf06b19d13305f0a65"
     },
     {
       "emoji": "⚽",
@@ -4136,8 +4136,8 @@
       "slug": "football",
       "tone": 0,
       "file": "svg/football.svg",
-      "bytes": 124502,
-      "sha256": "1931a6e8bfe25fe1200f6c27ce654153bf6adef24c002c026f3a5a34cebf1a4b"
+      "bytes": 3857,
+      "sha256": "2a9f970719f78aba7b46808fbf99d61b41f54feaa0911da5e900abaa1b134f35"
     },
     {
       "emoji": "🏆",
@@ -4145,8 +4145,8 @@
       "slug": "trophy",
       "tone": 0,
       "file": "svg/trophy.svg",
-      "bytes": 122225,
-      "sha256": "50526dc1933990f78eae5fd7b1398a797aeaa9a1382ac1fb2a64fd930006fa45"
+      "bytes": 4328,
+      "sha256": "2bc544df5065d27805aa41476c15bbbd9de2ce14daf07af4d79540069107dd45"
     },
     {
       "emoji": "💩",
@@ -4163,8 +4163,8 @@
       "slug": "crypto-donkey",
       "tone": 0,
       "file": "svg/crypto-donkey.svg",
-      "bytes": 7978,
-      "sha256": "ba53c5d190548999945d457afc34df785987828864f2a2ca367b8232c31916e3"
+      "bytes": 8412,
+      "sha256": "7a02d1a60aca7f71f5a796957cb133937ae34332368d9006334ae359aee18af0"
     },
     {
       "emoji": "👍🏻",
@@ -4172,8 +4172,8 @@
       "slug": "thumbs-up-tone1",
       "tone": 1,
       "file": "svg/thumbs-up-tone1.svg",
-      "bytes": 82232,
-      "sha256": "79f3629d978342c4d539682ca52125dc02567ca849c493e701ccbecc490aa2c1"
+      "bytes": 2954,
+      "sha256": "d2d3ee3117b7dec41838415cad8ea8b1cea62fd0c0922542cdd6cd207288f544"
     },
     {
       "emoji": "👎🏻",
@@ -4181,8 +4181,8 @@
       "slug": "thumbs-down-tone1",
       "tone": 1,
       "file": "svg/thumbs-down-tone1.svg",
-      "bytes": 83989,
-      "sha256": "f8f942409f9db22e87ad97b8905ecdf69bf9504043c15ba7012350ce0ada05a9"
+      "bytes": 3009,
+      "sha256": "5101a92aa695bf5602e60be2231d70ca88fa959c2b7f4b3c1e91f827f7714575"
     },
     {
       "emoji": "👋🏻",
@@ -4190,8 +4190,8 @@
       "slug": "wave-tone1",
       "tone": 1,
       "file": "svg/wave-tone1.svg",
-      "bytes": 115757,
-      "sha256": "6dd1eefab429669a59c7b0674559c30aa0189cd7bc72c49a68a17de69a41262d"
+      "bytes": 4509,
+      "sha256": "9166acf30e9646b42dd2ac4ca167a779b8393a1faf8f17f08f77ca8bab2d5614"
     },
     {
       "emoji": "👏🏻",
@@ -4199,8 +4199,8 @@
       "slug": "clap-tone1",
       "tone": 1,
       "file": "svg/clap-tone1.svg",
-      "bytes": 121302,
-      "sha256": "b0fdf260888bc903554f51a1525c5f3174e2f44f7e165304806b2571ccac65c5"
+      "bytes": 4526,
+      "sha256": "07302199d7bcf3a9f870b6ed8ba98f84b04c298af190f1736a95a528b978d1cd"
     },
     {
       "emoji": "🙏🏻",
@@ -4208,8 +4208,8 @@
       "slug": "thanks-tone1",
       "tone": 1,
       "file": "svg/thanks-tone1.svg",
-      "bytes": 108571,
-      "sha256": "4bbfeedce6a65ba4580f2d1bc6a372c08a6740abe0622b0e8edf246346b13963"
+      "bytes": 3858,
+      "sha256": "632df22136e4be1ccc8863bcdd3303778d4b9c010c92f16e4d9ebcdebc7de012"
     },
     {
       "emoji": "✌🏻",
@@ -4217,8 +4217,8 @@
       "slug": "peace-tone1",
       "tone": 1,
       "file": "svg/peace-tone1.svg",
-      "bytes": 97719,
-      "sha256": "22c1f73c2f9d8b39d21e32d44060fd3be747a7fcfc7b49fec110edcc4b9d21dd"
+      "bytes": 3122,
+      "sha256": "f7be54d78c449dd4f7de108d89ddf6f03556827fca90a42c6762993bbdbe426c"
     },
     {
       "emoji": "👍🏼",
@@ -4226,8 +4226,8 @@
       "slug": "thumbs-up-tone2",
       "tone": 2,
       "file": "svg/thumbs-up-tone2.svg",
-      "bytes": 81329,
-      "sha256": "cd240edb7e4b7017748a1c4fcb83c52c77f751bb9acfcb141b826732033fe59f"
+      "bytes": 2954,
+      "sha256": "bfedb7adb6a6da3786f25168da9f0a29cd1e7714f16a9c2d8f5e0886edc56608"
     },
     {
       "emoji": "👎🏼",
@@ -4235,8 +4235,8 @@
       "slug": "thumbs-down-tone2",
       "tone": 2,
       "file": "svg/thumbs-down-tone2.svg",
-      "bytes": 82693,
-      "sha256": "ceaeab5a181276f46a8136a98153bc78fe194ed546cd8f2dd805839500cd3c70"
+      "bytes": 3009,
+      "sha256": "eb0546e1c6d6175108adaf81742ab71bc29d2e307ea4ee5697ac240a3a629323"
     },
     {
       "emoji": "👋🏼",
@@ -4244,8 +4244,8 @@
       "slug": "wave-tone2",
       "tone": 2,
       "file": "svg/wave-tone2.svg",
-      "bytes": 115444,
-      "sha256": "59fe08633aa142579238bd957394dd945728bddf5849167889cdc91e28b94df3"
+      "bytes": 4509,
+      "sha256": "44e39233a3afb16dedecf336376aa6f9679ec29c089cb381c697df353b0e08c4"
     },
     {
       "emoji": "👏🏼",
@@ -4253,8 +4253,8 @@
       "slug": "clap-tone2",
       "tone": 2,
       "file": "svg/clap-tone2.svg",
-      "bytes": 112403,
-      "sha256": "4a500212fa03b60c9fd06741935eb410b553e7cdc5864ac90d42c192a39ed100"
+      "bytes": 4242,
+      "sha256": "9ba02802cd0fd71dfa7b320bdba7bd29c5a2bf4cca433e3719a8ef39e0eb732f"
     },
     {
       "emoji": "🙏🏼",
@@ -4262,8 +4262,8 @@
       "slug": "thanks-tone2",
       "tone": 2,
       "file": "svg/thanks-tone2.svg",
-      "bytes": 108892,
-      "sha256": "9c2ea59623cd656a628d377f4bb65cae9584b14cff4400d3dbc71788ad796367"
+      "bytes": 3858,
+      "sha256": "f46796af94e15e727abc02c2d0b43d8dfd2207cd88d899818a326146eeff3b35"
     },
     {
       "emoji": "✌🏼",
@@ -4271,8 +4271,8 @@
       "slug": "peace-tone2",
       "tone": 2,
       "file": "svg/peace-tone2.svg",
-      "bytes": 93119,
-      "sha256": "1edebca6c31ac3a0c927f398fa44605b0a60764f6e34c1bfd4ed56bb41bbc0c8"
+      "bytes": 3122,
+      "sha256": "ad139eafe7237cdbeadc58b9ce3fe5e9273f0fc5e2cd773234bd19d3df8302fe"
     },
     {
       "emoji": "👍🏽",
@@ -4280,8 +4280,8 @@
       "slug": "thumbs-up-tone3",
       "tone": 3,
       "file": "svg/thumbs-up-tone3.svg",
-      "bytes": 77325,
-      "sha256": "d5ed4cd0db273734d109bc584ede8a25937a729475824d60838450d45bdd00c3"
+      "bytes": 2954,
+      "sha256": "05d2f98d2ff4346aee9c51e5130ab6a202c263cf7084fdb3ebd6a51d52685537"
     },
     {
       "emoji": "👎🏽",
@@ -4289,8 +4289,8 @@
       "slug": "thumbs-down-tone3",
       "tone": 3,
       "file": "svg/thumbs-down-tone3.svg",
-      "bytes": 79263,
-      "sha256": "5df53f11b3ec7c1c193bce10fa0ca98a0650dc800240954184905d11ab1dbddf"
+      "bytes": 3009,
+      "sha256": "e7f27217cdf4b8e7d1757b29a028033784fba4b1f87cf6981ccda19a29accef2"
     },
     {
       "emoji": "👋🏽",
@@ -4298,8 +4298,8 @@
       "slug": "wave-tone3",
       "tone": 3,
       "file": "svg/wave-tone3.svg",
-      "bytes": 115864,
-      "sha256": "3e69ba7c064389078ead9f4016cec808659f31b9890235293d9445b17b85faa1"
+      "bytes": 4509,
+      "sha256": "0df72ed3cd2527384230d8cf27ae3b7e8848bf90b193afaffeefdf1c89e27066"
     },
     {
       "emoji": "👏🏽",
@@ -4307,8 +4307,8 @@
       "slug": "clap-tone3",
       "tone": 3,
       "file": "svg/clap-tone3.svg",
-      "bytes": 107905,
-      "sha256": "375768662a23f946dc70b8bf6e17799eff29c293fed37aec7f6ed8662ee2e693"
+      "bytes": 4260,
+      "sha256": "6b8abf37ba26ad36ded93811e2d8494d68ba1af36f88d645390411ff92a4ead1"
     },
     {
       "emoji": "🙏🏽",
@@ -4316,8 +4316,8 @@
       "slug": "thanks-tone3",
       "tone": 3,
       "file": "svg/thanks-tone3.svg",
-      "bytes": 107975,
-      "sha256": "cb571d378ea0b96e3bb1eb8487aca8ac48e87c991fe44b5735809722dd6574f7"
+      "bytes": 3858,
+      "sha256": "83ae74327c8e82b3c8a4b428b873029f98ba29e5296b95c325f229267d3ff983"
     },
     {
       "emoji": "✌🏽",
@@ -4325,8 +4325,8 @@
       "slug": "peace-tone3",
       "tone": 3,
       "file": "svg/peace-tone3.svg",
-      "bytes": 90808,
-      "sha256": "53321f2395abf04a4dee048996eda87a2d5fd00784e30f4df8c198c36bae553e"
+      "bytes": 3122,
+      "sha256": "3649639b5dd35a2171d558edbd04c68aa9381cb80dfcf2b24877f0724b561c28"
     },
     {
       "emoji": "👍🏾",
@@ -4334,8 +4334,8 @@
       "slug": "thumbs-up-tone4",
       "tone": 4,
       "file": "svg/thumbs-up-tone4.svg",
-      "bytes": 73209,
-      "sha256": "8d80d9abf7cb5652828c7605514c62a89aea9dc108763615d0a20430298849b2"
+      "bytes": 2954,
+      "sha256": "ef5903f2a06c2e4807b3ab97d1247942010514de231e53dac2d62f3feabe753e"
     },
     {
       "emoji": "👎🏾",
@@ -4343,8 +4343,8 @@
       "slug": "thumbs-down-tone4",
       "tone": 4,
       "file": "svg/thumbs-down-tone4.svg",
-      "bytes": 75864,
-      "sha256": "c4fe85cbab035138ffdbe0f25cbf57309cc70f84c4086b21d0a83caf14e351d6"
+      "bytes": 3009,
+      "sha256": "acb7b3b6def9615982c17a534f09a70a5999dac5fabc37786ad099f7c0362aa6"
     },
     {
       "emoji": "👋🏾",
@@ -4352,8 +4352,8 @@
       "slug": "wave-tone4",
       "tone": 4,
       "file": "svg/wave-tone4.svg",
-      "bytes": 105310,
-      "sha256": "f20d520c8c753acd42fe17371139f44f038dcb61e504ba539dc77bc4634e319d"
+      "bytes": 4509,
+      "sha256": "9a695b9d347d24729dbaa2b31e2bfdfceac8224b04875bec681c6ded99945c0d"
     },
     {
       "emoji": "👏🏾",
@@ -4361,8 +4361,8 @@
       "slug": "clap-tone4",
       "tone": 4,
       "file": "svg/clap-tone4.svg",
-      "bytes": 104032,
-      "sha256": "5deb86e6b79f907f4510ff759789a976f79d4e4c0c7d2cc3ea61659c51883b79"
+      "bytes": 4287,
+      "sha256": "32f51ebed584770e45bcf2c550b9ddc99223aa40381a8f3e91ce0da7b6f73174"
     },
     {
       "emoji": "🙏🏾",
@@ -4370,8 +4370,8 @@
       "slug": "thanks-tone4",
       "tone": 4,
       "file": "svg/thanks-tone4.svg",
-      "bytes": 103701,
-      "sha256": "6ea62fe85fe011d0528f5daccdb53fab8872134d43a3312b5e2a7f72c2452e34"
+      "bytes": 3858,
+      "sha256": "9e045c46c3f82d255dc7966cdf11b54d9e88431e13b092380d59fa1c16138cc9"
     },
     {
       "emoji": "✌🏾",
@@ -4379,8 +4379,8 @@
       "slug": "peace-tone4",
       "tone": 4,
       "file": "svg/peace-tone4.svg",
-      "bytes": 86493,
-      "sha256": "dab08661a4d14f44fba4ef3f765607a37c5c5311a9b5b121641afe03200cf358"
+      "bytes": 3122,
+      "sha256": "3cf88c7a42fbf101d19ad9aeefc344a64a5c479cb8cf404aea19a9f358c92a9a"
     },
     {
       "emoji": "👍🏿",
@@ -4388,8 +4388,8 @@
       "slug": "thumbs-up-tone5",
       "tone": 5,
       "file": "svg/thumbs-up-tone5.svg",
-      "bytes": 70437,
-      "sha256": "5c99fdf6bd2c5536b7966852d3a1d4f829dc14370c98014c563da6cc3cd610bf"
+      "bytes": 2954,
+      "sha256": "d83810ba44166c928e916095ec4055f792d6f40175ca0b7d02e987fe136b13b4"
     },
     {
       "emoji": "👎🏿",
@@ -4397,8 +4397,8 @@
       "slug": "thumbs-down-tone5",
       "tone": 5,
       "file": "svg/thumbs-down-tone5.svg",
-      "bytes": 72460,
-      "sha256": "6f4eaf9e6e0444302a0cb8cd4a552c28adacf38835103676c9775a4c78effcaf"
+      "bytes": 3009,
+      "sha256": "a0c76e7dac0eae70fd6c5af83888f7f84b4acbe5122eb85a7cdabd92210ab590"
     },
     {
       "emoji": "👋🏿",
@@ -4406,8 +4406,8 @@
       "slug": "wave-tone5",
       "tone": 5,
       "file": "svg/wave-tone5.svg",
-      "bytes": 102614,
-      "sha256": "643408a04d6cf00275ef98453ac0c1400cba209b7a4218ddcff0e773cbe8d063"
+      "bytes": 7147,
+      "sha256": "37fb42113f163277b5e890172b4015ecb257423f5b639f2541c6d6d1ab2f1800"
     },
     {
       "emoji": "👏🏿",
@@ -4415,8 +4415,8 @@
       "slug": "clap-tone5",
       "tone": 5,
       "file": "svg/clap-tone5.svg",
-      "bytes": 101524,
-      "sha256": "89b5f52811049b3a144bf5a2fc8db4e9a9434b40817489b5facf84134a063117"
+      "bytes": 4016,
+      "sha256": "154591ee5f51d75691c78ab783b2df0dd7e68a1566e22796a24b3088cdce0c17"
     },
     {
       "emoji": "🙏🏿",
@@ -4424,8 +4424,8 @@
       "slug": "thanks-tone5",
       "tone": 5,
       "file": "svg/thanks-tone5.svg",
-      "bytes": 99489,
-      "sha256": "c3e0d1c4bada6bc594805daad77f80f971b5fcfdedf8e8468df8023da84fbedb"
+      "bytes": 3858,
+      "sha256": "3f3d74d0174ebb6d2c3216051935080fdcc973f17f69a3abb06da51ac302404e"
     },
     {
       "emoji": "✌🏿",
@@ -4433,8 +4433,8 @@
       "slug": "peace-tone5",
       "tone": 5,
       "file": "svg/peace-tone5.svg",
-      "bytes": 82810,
-      "sha256": "0fd18758cd00703ff411c8e39499cd2cb9c3d59d0cf692eca4cb263d293ba9b1"
+      "bytes": 3122,
+      "sha256": "1b706ee01dd74942ed34cc2fc71971b3105682506efbd41d7d89190a96f6ca6c"
     },
     {
       "emoji": "🪨",
@@ -4451,8 +4451,8 @@
       "slug": "jumping-spider",
       "tone": 0,
       "file": "svg/jumping-spider.svg",
-      "bytes": 769634,
-      "sha256": "3af1f81158e86c1a1e68991fed4fcf3781c7749263d186b3c6d5d39dc2ef91b6"
+      "bytes": 77536,
+      "sha256": "139d6bf4afb2794f65f1d5544047a4f3b75a6fadfe632a499b2a158d5e9ae268"
     },
     {
       "emoji": "₿",
@@ -4469,8 +4469,8 @@
       "slug": "fs-forgesworn",
       "tone": 0,
       "file": "svg/fs-forgesworn.svg",
-      "bytes": 249987,
-      "sha256": "4a7cd1d7d14d8c79178302cd9475c2281833f527f8dcd1d9842e178901bd2972"
+      "bytes": 3968,
+      "sha256": "14acfbdd4458972b600b98c18f4dc01c08b35b11e2ee71c461d8a4889be26d88"
     },
     {
       "emoji": ":fs_kindred:",

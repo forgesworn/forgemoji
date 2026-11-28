@@ -17,19 +17,19 @@ from scipy.interpolate import splprep, splev
 from scipy.ndimage import distance_transform_edt, gaussian_filter
 
 ROOT = Path(__file__).resolve().parent.parent
-NATURE = {'tiger','lion','cow','chicken','monkey','duck','whale','octopus','turtle','bee','rose','star'}
-FOOD = {'banana','apple','strawberry','watermelon','lemon','avocado','burger','fries','popcorn','cake','doughnut','cookie','cheers','coffee','ice-cream','pizza'}
+NATURE = {'sunflower','tiger','lion','cow','chicken','monkey','duck','whale','octopus','turtle','bee','rose','star'}
+FOOD = {'beer','banana','apple','strawberry','watermelon','lemon','avocado','burger','fries','popcorn','cake','doughnut','cookie','cheers','coffee','ice-cream','pizza'}
 OBJECTS = {'key','camera','rocket','gamepad','football','trophy'}
 HANDS = {'thumbs-up','thumbs-down','wave','clap','thanks','peace'}
 PHOTO = {'sacred-stone','jumping-spider'}
-SLUGS = NATURE | FOOD | OBJECTS | PHOTO
+SLUGS = NATURE | FOOD | OBJECTS | PHOTO | {'fs-forgesworn'} | {'love','pleading','rolling-laughter','tears-of-joy'}
 STONE_URL = 'https://600.wtf/img/sacred-stone.webp'
 # Pin the consulted community photograph, without adding it to the package.
 STONE_SHA256 = '317add9f9e026abc66ffd42474956e8b14d109e930f879bf62522240f5276b06'
 
 
 def supports(slug):
-    return slug in SLUGS or slug.split('-tone')[0] in HANDS
+    return slug in {"crypto-donkey", "koala", "heart-eyes"} or slug in SLUGS or slug.split('-tone')[0] in HANDS
 
 
 def number(x):
@@ -159,6 +159,69 @@ def photo_source(slug):
 
 
 def rebuild(slug,title):
+    if slug == "heart-eyes":
+        from compact_heart_eyes_vectors import rebuild as rebuild_heart_eyes
+        return rebuild_heart_eyes(title)
+    if slug in {"strawberry", "koala"}:
+        from compact_strawberry_koala_vectors import rebuild as rebuild_compact_fruit_koala
+        return rebuild_compact_fruit_koala(slug, title)
+    if slug == "crypto-donkey":
+        from compact_donkey_vectors import rebuild as rebuild_compact_donkey
+        return rebuild_compact_donkey(title)
+    if slug == "jumping-spider":
+        from compact_spider_vectors import rebuild as rebuild_compact_spider
+        return rebuild_compact_spider(title)
+    if slug in {"rocket", "fs-forgesworn"}:
+        from compact_launch_vectors import rebuild as rebuild_compact_launch
+        return rebuild_compact_launch(slug, title)
+    if slug in {"octopus", "turtle", "whale"}:
+        from compact_sea_vectors import rebuild as rebuild_compact_sea
+        return rebuild_compact_sea(slug, title)
+    if slug in {"chicken", "cow", "duck"}:
+        from compact_farm_vectors import rebuild as rebuild_compact_farm
+        return rebuild_compact_farm(slug, title)
+    if slug in {"bee", "rose", "sunflower"}:
+        from compact_garden_vectors import rebuild as rebuild_compact_garden
+        return rebuild_compact_garden(slug, title)
+    if slug in {"love", "pleading", "rolling-laughter", "tears-of-joy"}:
+        from compact_emotion_vectors import rebuild as rebuild_compact_emotion
+        return rebuild_compact_emotion(slug, title)
+    if slug in {"camera", "trophy"}:
+        from compact_metal_vectors import rebuild as rebuild_compact_metal
+        return rebuild_compact_metal(slug, title)
+    if slug in {"popcorn", "pizza"}:
+        from compact_snack_vectors import rebuild as rebuild_compact_snack
+        return rebuild_compact_snack(slug, title)
+    if slug in {"beer", "cheers"}:
+        from compact_drink_vectors import rebuild as rebuild_compact_drink
+        return rebuild_compact_drink(slug, title)
+    if slug in {"banana", "strawberry"}:
+        from compact_fruit_vectors import rebuild as rebuild_compact_fruit
+        return rebuild_compact_fruit(slug, title)
+    if slug in {"burger", "fries", "ice-cream", "cake"}:
+        from compact_layered_food_vectors import rebuild as rebuild_layered_food
+        return rebuild_layered_food(slug, title)
+    if slug.split("-tone")[0] in HANDS:
+        from compact_hand_vectors import rebuild as rebuild_compact_hand
+        return rebuild_compact_hand(slug, title)
+    if slug in {"doughnut", "cookie", "football"}:
+        from compact_round_vectors import rebuild as rebuild_compact_round
+        return rebuild_compact_round(slug, title)
+    if slug in {"key", "gamepad"}:
+        from compact_object_vectors import rebuild as rebuild_compact_object
+        return rebuild_compact_object(slug, title)
+    if slug in {"star", "watermelon", "coffee"}:
+        from compact_food_vectors import rebuild as rebuild_compact
+        return rebuild_compact(slug, title)
+    if slug == "avocado":
+        from avocado_vectors import rebuild as rebuild_avocado
+        return rebuild_avocado(title)
+    if slug == "lemon":
+        from lemon_vectors import rebuild as rebuild_lemon
+        return rebuild_lemon(title)
+    if slug == 'apple':
+        from apple_vectors import rebuild as rebuild_apple
+        return rebuild_apple(title)
     if slug == 'monkey':
         from monkey_vectors import rebuild as rebuild_monkey
         return rebuild_monkey(title)

@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "fries",
+  "svgSha256": "d95a25b5028f82a2a1853e94f3f332e7edb755858465f9007def6cac50337be7",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 590,
+      "maximumChannelError": 6,
+      "meanChannelError": 0.00341796875
+    },
+    {
+      "size": 64,
+      "visible": 2274,
+      "maximumChannelError": 4,
+      "meanChannelError": 0.00146484375
+    },
+    {
+      "size": 192,
+      "visible": 19867,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00022379557291666666
+    },
+    {
+      "size": 512,
+      "visible": 139788,
+      "maximumChannelError": 3,
+      "meanChannelError": 0.00014209747314453125
+    },
+    {
+      "size": 1024,
+      "visible": 557155,
+      "maximumChannelError": 51,
+      "meanChannelError": 0.00021791458129882812
+    }
+  ],
+  "errors": []
+}

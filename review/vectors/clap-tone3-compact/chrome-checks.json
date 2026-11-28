@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "clap-tone3",
+  "svgSha256": "6b8abf37ba26ad36ded93811e2d8494d68ba1af36f88d645390411ff92a4ead1",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 527,
+      "maximumChannelError": 3,
+      "meanChannelError": 0.056396484375
+    },
+    {
+      "size": 64,
+      "visible": 2018,
+      "maximumChannelError": 5,
+      "meanChannelError": 0.03106689453125
+    },
+    {
+      "size": 192,
+      "visible": 17706,
+      "maximumChannelError": 14,
+      "meanChannelError": 0.008212619357638888
+    },
+    {
+      "size": 512,
+      "visible": 124840,
+      "maximumChannelError": 4,
+      "meanChannelError": 0.0022983551025390625
+    },
+    {
+      "size": 1024,
+      "visible": 497932,
+      "maximumChannelError": 7,
+      "meanChannelError": 0.0012235641479492188
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "pizza",
+  "svgSha256": "b75d7f668640714534d9e489f6c7a0c6b51e146f7631e2a97ebb3df2c3e15fb6",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 435,
+      "maximumChannelError": 85,
+      "meanChannelError": 0.02880859375
+    },
+    {
+      "size": 64,
+      "visible": 1691,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00006103515625
+    },
+    {
+      "size": 192,
+      "visible": 14902,
+      "maximumChannelError": 34,
+      "meanChannelError": 0.003289116753472222
+    },
+    {
+      "size": 512,
+      "visible": 105221,
+      "maximumChannelError": 127,
+      "meanChannelError": 0.0017299652099609375
+    },
+    {
+      "size": 1024,
+      "visible": 420021,
+      "maximumChannelError": 67,
+      "meanChannelError": 0.0016863346099853516
+    }
+  ],
+  "errors": []
+}

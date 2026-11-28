@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "football",
+  "svgSha256": "2a9f970719f78aba7b46808fbf99d61b41f54feaa0911da5e900abaa1b134f35",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 708,
+      "maximumChannelError": 33,
+      "meanChannelError": 0.321044921875
+    },
+    {
+      "size": 64,
+      "visible": 2748,
+      "maximumChannelError": 27,
+      "meanChannelError": 0.14697265625
+    },
+    {
+      "size": 192,
+      "visible": 24008,
+      "maximumChannelError": 29,
+      "meanChannelError": 0.050469292534722224
+    },
+    {
+      "size": 512,
+      "visible": 169872,
+      "maximumChannelError": 28,
+      "meanChannelError": 0.017434120178222656
+    },
+    {
+      "size": 1024,
+      "visible": 678332,
+      "maximumChannelError": 35,
+      "meanChannelError": 0.008716821670532227
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "clap",
+  "svgSha256": "499ee1852c9cff926a42bbee62f932c816bf4150b1061b26730f6d957ccd9619",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 505,
+      "maximumChannelError": 3,
+      "meanChannelError": 0.054443359375
+    },
+    {
+      "size": 64,
+      "visible": 1939,
+      "maximumChannelError": 6,
+      "meanChannelError": 0.0313720703125
+    },
+    {
+      "size": 192,
+      "visible": 17106,
+      "maximumChannelError": 15,
+      "meanChannelError": 0.007968478732638888
+    },
+    {
+      "size": 512,
+      "visible": 120640,
+      "maximumChannelError": 4,
+      "meanChannelError": 0.0022802352905273438
+    },
+    {
+      "size": 1024,
+      "visible": 481358,
+      "maximumChannelError": 8,
+      "meanChannelError": 0.0011434555053710938
+    }
+  ],
+  "errors": []
+}
