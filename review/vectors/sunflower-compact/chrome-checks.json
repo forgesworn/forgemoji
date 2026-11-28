@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "sunflower",
+  "svgSha256": "d117072059e64ff4dcafecf883ba556e1c15ca6fb249d11a109a1b23679dc210",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 496,
+      "maximumChannelError": 9,
+      "meanChannelError": 0.01171875
+    },
+    {
+      "size": 64,
+      "visible": 1917,
+      "maximumChannelError": 17,
+      "meanChannelError": 0.0042724609375
+    },
+    {
+      "size": 192,
+      "visible": 16317,
+      "maximumChannelError": 64,
+      "meanChannelError": 0.00408935546875
+    },
+    {
+      "size": 512,
+      "visible": 114093,
+      "maximumChannelError": 255,
+      "meanChannelError": 0.004248619079589844
+    },
+    {
+      "size": 1024,
+      "visible": 454249,
+      "maximumChannelError": 255,
+      "meanChannelError": 0.007558345794677734
+    }
+  ],
+  "errors": []
+}

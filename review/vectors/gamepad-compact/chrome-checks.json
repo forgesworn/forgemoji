@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "gamepad",
+  "svgSha256": "3e839b71221155175d0f31d89c15f963e5c4d60224bda2cf06b19d13305f0a65",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 442,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1698,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 14866,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 104936,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 1024,
+      "visible": 419005,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "jumping-spider",
+  "svgSha256": "139d6bf4afb2794f65f1d5544047a4f3b75a6fadfe632a499b2a158d5e9ae268",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 366,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1426,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 12526,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 89316,
+      "maximumChannelError": 20,
+      "meanChannelError": 0.00031757354736328125
+    },
+    {
+      "size": 1024,
+      "visible": 357326,
+      "maximumChannelError": 85,
+      "meanChannelError": 0.00024199485778808594
+    }
+  ],
+  "errors": []
+}

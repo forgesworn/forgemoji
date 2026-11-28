@@ -54,20 +54,26 @@ test('currency and brands are explicit symbols and known shortcodes', () => {
  for(const item of custom){assert.equal(item.category,'forgesworn');assert.equal(item.toneable,false);assert.equal(withSkinTone(item.emoji,5),item.emoji)}
  assert.equal(withSkinTone(':fs_unknown:',3),':fs_unknown:');assert.equal(withSkinTone('₿',4),'₿');
 });
-test('detailed familiar vectors stay within plain and compressed download budgets', async () => {
+test('the compact SVG pack stays within plain and compressed download budgets', async () => {
  const custom = new Set(definitions.filter(item=>item.kind==='custom').map(item=>item.slug));
- const rawLimits = {'monkey':16*1024,'tiger':16*1024,'lion':16*1024,'jumping-spider':768*1024,'sacred-stone':32*1024};
- const gzipLimits = {'monkey':4*1024,'tiger':4*1024,'lion':4*1024,'jumping-spider':192*1024,'sacred-stone':8*1024};
- const familiar=vectorArtwork.filter(item=>!custom.has(item.slug));
- let compressedTotal=0;
- for(const image of familiar) {
-  assert.ok(image.bytes<=(rawLimits[image.slug]??256*1024),`${image.file}: plain SVG exceeds its detail budget`);
-  const gzipBytes=gzipSync(await readFile(new URL('../'+image.file,import.meta.url)),{level:9}).length;
-  assert.ok(gzipBytes<=(gzipLimits[image.slug]??48*1024),`${image.file}: compressed SVG exceeds its download budget`);
-  compressedTotal+=gzipBytes;
+ const budgets = {
+  monkey: { plain: 16, gzip: 4 },
+  tiger: { plain: 16, gzip: 4 },
+  lion: { plain: 16, gzip: 4 },
+  'jumping-spider': { plain: 96, gzip: 32 },
+  'sacred-stone': { plain: 32, gzip: 8 },
+ };
+ let compressedTotal = 0;
+ for (const image of vectorArtwork) {
+  const gzipBytes = gzipSync(await readFile(new URL('../' + image.file, import.meta.url)), { level: 9 }).length;
+  compressedTotal += gzipBytes;
+  if (custom.has(image.slug)) continue;
+  const budget = budgets[image.slug] ?? { plain: 24, gzip: 6 };
+  assert.ok(image.bytes <= budget.plain * 1024, `${image.file}: plain SVG exceeds ${budget.plain} KiB`);
+  assert.ok(gzipBytes <= budget.gzip * 1024, `${image.file}: compressed SVG exceeds ${budget.gzip} KiB`);
  }
- assert.ok(familiar.reduce((sum,image)=>sum+image.bytes,0)<=10*1024*1024,'familiar SVG collection exceeds 10 MiB');
- assert.ok(compressedTotal<=1.8*1024*1024,'compressed familiar SVG collection exceeds 1.8 MiB');
+ assert.ok(vectorArtwork.reduce((sum, image) => sum + image.bytes, 0) <= 1280 * 1024, 'SVG pack exceeds 1.25 MiB');
+ assert.ok(compressedTotal <= 320 * 1024, 'compressed SVG pack exceeds 320 KiB');
 });
 test('the sacred stone uses interoperable rock Unicode and the exact community number', () => {
  const stone=definitions.find(item=>item.slug==='sacred-stone');

@@ -1,48 +1,48 @@
 {
-  "scope": "Owner feedback pass: reference-fitted animals, hands, food and objects, vegetarian pizza, DONKEY engraving, enlarged star eyes and photographic spider/stone. Compaction error compares the new masters before/after optimisation; the separate reference comparison measures design fidelity.",
-  "beforeBytes": 1838839,
-  "afterBytes": 9496566,
-  "reductionPercent": -416.44,
-  "medianBytes": 16934,
-  "gzipBytesSum": 1523581,
-  "changedVectors": 73,
+  "scope": "All SVGs originally larger than 20,000 bytes; component redraws with focused native and Chrome comparisons. Photographic limits and review status are recorded separately.",
+  "beforeBytes": 9398530,
+  "afterBytes": 1104343,
+  "reductionPercent": 88.25,
+  "medianBytes": 4512,
+  "gzipBytesSum": 273442,
+  "changedVectors": 77,
   "originalPngsPreserved": 163,
-  "brandVectorsPreserved": 9,
+  "brandVectorsPreserved": 8,
   "categories": {
     "Faces": {
       "count": 48,
-      "beforeBytes": 561060,
-      "afterBytes": 561074,
-      "medianBytes": 11339.5,
-      "maxBytes": 22562
+      "beforeBytes": 561074,
+      "afterBytes": 482009,
+      "medianBytes": 9354.0,
+      "maxBytes": 19756
     },
     "Food": {
       "count": 18,
-      "beforeBytes": 149926,
-      "afterBytes": 2417039,
-      "medianBytes": 130142.5,
-      "maxBytes": 234007
+      "beforeBytes": 2417039,
+      "afterBytes": 140995,
+      "medianBytes": 7064.5,
+      "maxBytes": 16934
     },
     "Hands": {
       "count": 36,
-      "beforeBytes": 137886,
-      "afterBytes": 3466049,
-      "medianBytes": 98731.5,
-      "maxBytes": 121302
+      "beforeBytes": 3466049,
+      "afterBytes": 132585,
+      "medianBytes": 3482.5,
+      "maxBytes": 7147
     },
     "Nature": {
       "count": 32,
-      "beforeBytes": 489262,
-      "afterBytes": 2043146,
-      "medianBytes": 6968.0,
-      "maxBytes": 769634
+      "beforeBytes": 1945110,
+      "afterBytes": 247091,
+      "medianBytes": 4730.0,
+      "maxBytes": 77536
     },
     "Objects": {
       "count": 13,
-      "beforeBytes": 221446,
-      "afterBytes": 729999,
-      "medianBytes": 10110,
-      "maxBytes": 128282
+      "beforeBytes": 729999,
+      "afterBytes": 68423,
+      "medianBytes": 4557,
+      "maxBytes": 10110
     },
     "Symbols": {
       "count": 7,
@@ -54,9 +54,9 @@
     "forgesworn": {
       "count": 9,
       "beforeBytes": 258447,
-      "afterBytes": 258447,
+      "afterBytes": 12428,
       "medianBytes": 965,
-      "maxBytes": 249987
+      "maxBytes": 3968
     }
   },
   "compactionRenderComparison192px": [
@@ -140,9 +140,9 @@
     },
     {
       "slug": "love",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0006,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 2.91
     },
     {
       "slug": "shocked",
@@ -212,15 +212,15 @@
     },
     {
       "slug": "wave",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0005,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.98
     },
     {
       "slug": "clap",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0003,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.0
     },
     {
       "slug": "thanks",
@@ -272,9 +272,9 @@
     },
     {
       "slug": "star-eyes",
-      "meanAbsoluteChannelError": 0.079,
-      "p99ChannelError": 1.0,
-      "maxChannelError": 2.247
+      "meanAbsoluteChannelError": 0.0,
+      "p99ChannelError": 0.0,
+      "maxChannelError": 0.0
     },
     {
       "slug": "delicious",
@@ -476,9 +476,9 @@
     },
     {
       "slug": "lion",
-      "meanAbsoluteChannelError": 0.0009,
+      "meanAbsoluteChannelError": 0.0,
       "p99ChannelError": 0.0,
-      "maxChannelError": 1.0
+      "maxChannelError": 0.0
     },
     {
       "slug": "cow",
@@ -544,7 +544,7 @@
       "slug": "turtle",
       "meanAbsoluteChannelError": 0.0,
       "p99ChannelError": 0.0,
-      "maxChannelError": 1.02
+      "maxChannelError": 0.0
     },
     {
       "slug": "octopus",
@@ -560,9 +560,9 @@
     },
     {
       "slug": "sunflower",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0041,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 5.969
     },
     {
       "slug": "rose",
@@ -608,15 +608,15 @@
     },
     {
       "slug": "strawberry",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0005,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 2.0
     },
     {
       "slug": "watermelon",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0005,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 2.0
     },
     {
       "slug": "lemon",
@@ -632,9 +632,9 @@
     },
     {
       "slug": "pizza",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.002,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 3.0
     },
     {
       "slug": "burger",
@@ -644,9 +644,9 @@
     },
     {
       "slug": "fries",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0006,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 3.0
     },
     {
       "slug": "taco",
@@ -656,9 +656,9 @@
     },
     {
       "slug": "popcorn",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0001,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.0
     },
     {
       "slug": "cake",
@@ -668,9 +668,9 @@
     },
     {
       "slug": "doughnut",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0005,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.0
     },
     {
       "slug": "cookie",
@@ -698,9 +698,9 @@
     },
     {
       "slug": "cheers",
-      "meanAbsoluteChannelError": 0.0002,
+      "meanAbsoluteChannelError": 0.0001,
       "p99ChannelError": 0.0,
-      "maxChannelError": 1.506
+      "maxChannelError": 1.0
     },
     {
       "slug": "gift",
@@ -758,9 +758,9 @@
     },
     {
       "slug": "football",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.004,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 7.0
     },
     {
       "slug": "trophy",
@@ -794,15 +794,15 @@
     },
     {
       "slug": "wave-tone1",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0006,
       "p99ChannelError": 0.0,
-      "maxChannelError": 1.024
+      "maxChannelError": 2.024
     },
     {
       "slug": "clap-tone1",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0006,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 2.0
     },
     {
       "slug": "thanks-tone1",
@@ -830,15 +830,15 @@
     },
     {
       "slug": "wave-tone2",
-      "meanAbsoluteChannelError": 0.0002,
+      "meanAbsoluteChannelError": 0.0006,
       "p99ChannelError": 0.0,
-      "maxChannelError": 4.039
+      "maxChannelError": 2.239
     },
     {
       "slug": "clap-tone2",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0005,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.0
     },
     {
       "slug": "thanks-tone2",
@@ -866,15 +866,15 @@
     },
     {
       "slug": "wave-tone3",
-      "meanAbsoluteChannelError": 0.0001,
+      "meanAbsoluteChannelError": 0.0005,
       "p99ChannelError": 0.0,
-      "maxChannelError": 1.486
+      "maxChannelError": 1.969
     },
     {
       "slug": "clap-tone3",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0005,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.0
     },
     {
       "slug": "thanks-tone3",
@@ -902,15 +902,15 @@
     },
     {
       "slug": "wave-tone4",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0004,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 2.035
     },
     {
       "slug": "clap-tone4",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0004,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.0
     },
     {
       "slug": "thanks-tone4",
@@ -920,9 +920,9 @@
     },
     {
       "slug": "peace-tone4",
-      "meanAbsoluteChannelError": 0.0001,
+      "meanAbsoluteChannelError": 0.0,
       "p99ChannelError": 0.0,
-      "maxChannelError": 1.043
+      "maxChannelError": 0.0
     },
     {
       "slug": "thumbs-up-tone5",
@@ -938,15 +938,15 @@
     },
     {
       "slug": "wave-tone5",
-      "meanAbsoluteChannelError": 0.0006,
+      "meanAbsoluteChannelError": 0.0004,
       "p99ChannelError": 0.0,
-      "maxChannelError": 4.039
+      "maxChannelError": 2.239
     },
     {
       "slug": "clap-tone5",
-      "meanAbsoluteChannelError": 0.0,
+      "meanAbsoluteChannelError": 0.0004,
       "p99ChannelError": 0.0,
-      "maxChannelError": 0.0
+      "maxChannelError": 1.0
     },
     {
       "slug": "thanks-tone5",
@@ -964,7 +964,7 @@
       "slug": "sacred-stone",
       "meanAbsoluteChannelError": 0.0,
       "p99ChannelError": 0.0,
-      "maxChannelError": 1.0
+      "maxChannelError": 0.0
     },
     {
       "slug": "jumping-spider",
@@ -974,6 +974,12 @@
     },
     {
       "slug": "bitcoin",
+      "meanAbsoluteChannelError": 0.0,
+      "p99ChannelError": 0.0,
+      "maxChannelError": 0.0
+    },
+    {
+      "slug": "fs-forgesworn",
       "meanAbsoluteChannelError": 0.0,
       "p99ChannelError": 0.0,
       "maxChannelError": 0.0
@@ -991,15 +997,15 @@
       "slug": "tears-of-joy",
       "category": "Faces",
       "beforeBytes": 22562,
-      "afterBytes": 22562,
-      "gzipBytes": 5392
+      "afterBytes": 4198,
+      "gzipBytes": 1163
     },
     {
       "slug": "heart-eyes",
       "category": "Faces",
       "beforeBytes": 13878,
-      "afterBytes": 13878,
-      "gzipBytes": 3316
+      "afterBytes": 6491,
+      "gzipBytes": 1336
     },
     {
       "slug": "cool",
@@ -1075,15 +1081,15 @@
       "slug": "rolling-laughter",
       "category": "Faces",
       "beforeBytes": 22207,
-      "afterBytes": 22207,
-      "gzipBytes": 5472
+      "afterBytes": 4006,
+      "gzipBytes": 1135
     },
     {
       "slug": "love",
       "category": "Faces",
       "beforeBytes": 20815,
-      "afterBytes": 20815,
-      "gzipBytes": 4993
+      "afterBytes": 4392,
+      "gzipBytes": 1091
     },
     {
       "slug": "shocked",
@@ -1151,44 +1157,44 @@
     {
       "slug": "thumbs-up",
       "category": "Hands",
-      "beforeBytes": 4216,
-      "afterBytes": 85622,
-      "gzipBytes": 12300
+      "beforeBytes": 85622,
+      "afterBytes": 2939,
+      "gzipBytes": 967
     },
     {
       "slug": "thumbs-down",
       "category": "Hands",
-      "beforeBytes": 4260,
-      "afterBytes": 83976,
-      "gzipBytes": 12561
+      "beforeBytes": 83976,
+      "afterBytes": 2994,
+      "gzipBytes": 974
     },
     {
       "slug": "wave",
       "category": "Hands",
-      "beforeBytes": 3307,
-      "afterBytes": 115227,
-      "gzipBytes": 17617
+      "beforeBytes": 115227,
+      "afterBytes": 4494,
+      "gzipBytes": 976
     },
     {
       "slug": "clap",
       "category": "Hands",
-      "beforeBytes": 3654,
-      "afterBytes": 114744,
-      "gzipBytes": 16511
+      "beforeBytes": 114744,
+      "afterBytes": 3979,
+      "gzipBytes": 1118
     },
     {
       "slug": "thanks",
       "category": "Hands",
-      "beforeBytes": 3873,
-      "afterBytes": 107973,
-      "gzipBytes": 14392
+      "beforeBytes": 107973,
+      "afterBytes": 3843,
+      "gzipBytes": 981
     },
     {
       "slug": "peace",
       "category": "Hands",
-      "beforeBytes": 3596,
-      "afterBytes": 97974,
-      "gzipBytes": 14946
+      "beforeBytes": 97974,
+      "afterBytes": 3107,
+      "gzipBytes": 920
     },
     {
       "slug": "grinning",
@@ -1235,7 +1241,7 @@
     {
       "slug": "star-eyes",
       "category": "Faces",
-      "beforeBytes": 11056,
+      "beforeBytes": 11070,
       "afterBytes": 11070,
       "gzipBytes": 2947
     },
@@ -1327,8 +1333,8 @@
       "slug": "pleading",
       "category": "Faces",
       "beforeBytes": 22102,
-      "afterBytes": 22102,
-      "gzipBytes": 5001
+      "afterBytes": 3412,
+      "gzipBytes": 977
     },
     {
       "slug": "huff",
@@ -1460,29 +1466,29 @@
       "slug": "koala",
       "category": "Nature",
       "beforeBytes": 4538,
-      "afterBytes": 4538,
-      "gzipBytes": 1005
+      "afterBytes": 5585,
+      "gzipBytes": 1465
     },
     {
       "slug": "tiger",
       "category": "Nature",
-      "beforeBytes": 7859,
+      "beforeBytes": 9398,
       "afterBytes": 9398,
       "gzipBytes": 2547
     },
     {
       "slug": "lion",
       "category": "Nature",
-      "beforeBytes": 6810,
+      "beforeBytes": 15948,
       "afterBytes": 15948,
       "gzipBytes": 3839
     },
     {
       "slug": "cow",
       "category": "Nature",
-      "beforeBytes": 5496,
-      "afterBytes": 100049,
-      "gzipBytes": 15621
+      "beforeBytes": 100049,
+      "afterBytes": 4263,
+      "gzipBytes": 1287
     },
     {
       "slug": "pig",
@@ -1501,16 +1507,16 @@
     {
       "slug": "monkey",
       "category": "Nature",
-      "beforeBytes": 4846,
-      "afterBytes": 104041,
-      "gzipBytes": 15633
+      "beforeBytes": 6005,
+      "afterBytes": 6005,
+      "gzipBytes": 1770
     },
     {
       "slug": "chicken",
       "category": "Nature",
-      "beforeBytes": 4748,
-      "afterBytes": 111260,
-      "gzipBytes": 16141
+      "beforeBytes": 111260,
+      "afterBytes": 3738,
+      "gzipBytes": 1092
     },
     {
       "slug": "penguin",
@@ -1522,9 +1528,9 @@
     {
       "slug": "duck",
       "category": "Nature",
-      "beforeBytes": 4357,
-      "afterBytes": 99236,
-      "gzipBytes": 15117
+      "beforeBytes": 99236,
+      "afterBytes": 4748,
+      "gzipBytes": 1310
     },
     {
       "slug": "owl",
@@ -1543,44 +1549,44 @@
     {
       "slug": "bee",
       "category": "Nature",
-      "beforeBytes": 5139,
-      "afterBytes": 123483,
-      "gzipBytes": 18994
+      "beforeBytes": 123483,
+      "afterBytes": 4340,
+      "gzipBytes": 1253
     },
     {
       "slug": "turtle",
       "category": "Nature",
-      "beforeBytes": 5871,
-      "afterBytes": 104862,
-      "gzipBytes": 15481
+      "beforeBytes": 104862,
+      "afterBytes": 4254,
+      "gzipBytes": 1291
     },
     {
       "slug": "octopus",
       "category": "Nature",
-      "beforeBytes": 5032,
-      "afterBytes": 111838,
-      "gzipBytes": 16407
+      "beforeBytes": 111838,
+      "afterBytes": 3414,
+      "gzipBytes": 1097
     },
     {
       "slug": "whale",
       "category": "Nature",
-      "beforeBytes": 3713,
-      "afterBytes": 102449,
-      "gzipBytes": 15034
+      "beforeBytes": 102449,
+      "afterBytes": 3772,
+      "gzipBytes": 1143
     },
     {
       "slug": "sunflower",
       "category": "Nature",
       "beforeBytes": 41806,
-      "afterBytes": 41806,
-      "gzipBytes": 3650
+      "afterBytes": 13560,
+      "gzipBytes": 2618
     },
     {
       "slug": "rose",
       "category": "Nature",
-      "beforeBytes": 4983,
-      "afterBytes": 179066,
-      "gzipBytes": 25408
+      "beforeBytes": 179066,
+      "afterBytes": 4035,
+      "gzipBytes": 1311
     },
     {
       "slug": "rainbow",
@@ -1606,72 +1612,72 @@
     {
       "slug": "star",
       "category": "Nature",
-      "beforeBytes": 3247,
-      "afterBytes": 81269,
-      "gzipBytes": 12193
+      "beforeBytes": 81269,
+      "afterBytes": 1792,
+      "gzipBytes": 757
     },
     {
       "slug": "apple",
       "category": "Food",
-      "beforeBytes": 3207,
-      "afterBytes": 88049,
-      "gzipBytes": 12609
+      "beforeBytes": 88049,
+      "afterBytes": 3835,
+      "gzipBytes": 1228
     },
     {
       "slug": "banana",
       "category": "Food",
-      "beforeBytes": 4021,
-      "afterBytes": 109891,
-      "gzipBytes": 16371
+      "beforeBytes": 109891,
+      "afterBytes": 2838,
+      "gzipBytes": 1017
     },
     {
       "slug": "strawberry",
       "category": "Food",
-      "beforeBytes": 9164,
-      "afterBytes": 200177,
-      "gzipBytes": 27310
+      "beforeBytes": 200177,
+      "afterBytes": 8650,
+      "gzipBytes": 1631
     },
     {
       "slug": "watermelon",
       "category": "Food",
-      "beforeBytes": 5255,
-      "afterBytes": 102515,
-      "gzipBytes": 14154
+      "beforeBytes": 102515,
+      "afterBytes": 4633,
+      "gzipBytes": 1539
     },
     {
       "slug": "lemon",
       "category": "Food",
-      "beforeBytes": 6464,
-      "afterBytes": 142802,
-      "gzipBytes": 18210
+      "beforeBytes": 142802,
+      "afterBytes": 4773,
+      "gzipBytes": 1352
     },
     {
       "slug": "avocado",
       "category": "Food",
-      "beforeBytes": 3744,
-      "afterBytes": 128251,
-      "gzipBytes": 16970
+      "beforeBytes": 128251,
+      "afterBytes": 3615,
+      "gzipBytes": 1222
     },
     {
       "slug": "pizza",
       "category": "Food",
-      "beforeBytes": 5362,
-      "afterBytes": 197456,
-      "gzipBytes": 26593
+      "beforeBytes": 197456,
+      "afterBytes": 11271,
+      "gzipBytes": 2480
     },
     {
       "slug": "burger",
       "category": "Food",
-      "beforeBytes": 8423,
-      "afterBytes": 132034,
-      "gzipBytes": 19886
+      "beforeBytes": 132034,
+      "afterBytes": 10491,
+      "gzipBytes": 2069
     },
     {
       "slug": "fries",
       "category": "Food",
-      "beforeBytes": 8005,
-      "afterBytes": 151058,
-      "gzipBytes": 19684
+      "beforeBytes": 151058,
+      "afterBytes": 5594,
+      "gzipBytes": 1423
     },
     {
       "slug": "taco",
@@ -1683,58 +1689,58 @@
     {
       "slug": "popcorn",
       "category": "Food",
-      "beforeBytes": 12799,
-      "afterBytes": 230784,
-      "gzipBytes": 30231
+      "beforeBytes": 230784,
+      "afterBytes": 6326,
+      "gzipBytes": 1248
     },
     {
       "slug": "cake",
       "category": "Food",
-      "beforeBytes": 12013,
-      "afterBytes": 188475,
-      "gzipBytes": 25102
+      "beforeBytes": 188475,
+      "afterBytes": 15163,
+      "gzipBytes": 2764
     },
     {
       "slug": "doughnut",
       "category": "Food",
-      "beforeBytes": 10105,
-      "afterBytes": 149612,
-      "gzipBytes": 22783
+      "beforeBytes": 149612,
+      "afterBytes": 8587,
+      "gzipBytes": 1447
     },
     {
       "slug": "cookie",
       "category": "Food",
-      "beforeBytes": 5386,
-      "afterBytes": 234007,
-      "gzipBytes": 32086
+      "beforeBytes": 234007,
+      "afterBytes": 11976,
+      "gzipBytes": 2138
     },
     {
       "slug": "ice-cream",
       "category": "Food",
-      "beforeBytes": 3524,
-      "afterBytes": 112716,
-      "gzipBytes": 15414
+      "beforeBytes": 112716,
+      "afterBytes": 6677,
+      "gzipBytes": 1305
     },
     {
       "slug": "coffee",
       "category": "Food",
-      "beforeBytes": 3865,
-      "afterBytes": 91303,
-      "gzipBytes": 14303
+      "beforeBytes": 91303,
+      "afterBytes": 3322,
+      "gzipBytes": 1122
     },
     {
       "slug": "beer",
       "category": "Food",
       "beforeBytes": 26312,
-      "afterBytes": 26312,
-      "gzipBytes": 3279
+      "afterBytes": 8858,
+      "gzipBytes": 1776
     },
     {
       "slug": "cheers",
       "category": "Food",
-      "beforeBytes": 5343,
-      "afterBytes": 114663,
-      "gzipBytes": 17283
+      "beforeBytes": 114663,
+      "afterBytes": 7452,
+      "gzipBytes": 1666
     },
     {
       "slug": "gift",
@@ -1753,9 +1759,9 @@
     {
       "slug": "key",
       "category": "Objects",
-      "beforeBytes": 2579,
-      "afterBytes": 97057,
-      "gzipBytes": 12872
+      "beforeBytes": 97057,
+      "afterBytes": 2763,
+      "gzipBytes": 996
     },
     {
       "slug": "lock",
@@ -1767,9 +1773,9 @@
     {
       "slug": "rocket",
       "category": "Objects",
-      "beforeBytes": 4958,
-      "afterBytes": 128282,
-      "gzipBytes": 19058
+      "beforeBytes": 128282,
+      "afterBytes": 5020,
+      "gzipBytes": 1300
     },
     {
       "slug": "laptop",
@@ -1788,30 +1794,30 @@
     {
       "slug": "camera",
       "category": "Objects",
-      "beforeBytes": 5450,
-      "afterBytes": 125757,
-      "gzipBytes": 16627
+      "beforeBytes": 125757,
+      "afterBytes": 4557,
+      "gzipBytes": 1332
     },
     {
       "slug": "gamepad",
       "category": "Objects",
-      "beforeBytes": 4854,
-      "afterBytes": 88930,
-      "gzipBytes": 13455
+      "beforeBytes": 88930,
+      "afterBytes": 4652,
+      "gzipBytes": 1251
     },
     {
       "slug": "football",
       "category": "Objects",
-      "beforeBytes": 3161,
-      "afterBytes": 124502,
-      "gzipBytes": 17889
+      "beforeBytes": 124502,
+      "afterBytes": 3857,
+      "gzipBytes": 936
     },
     {
       "slug": "trophy",
       "category": "Objects",
-      "beforeBytes": 5069,
-      "afterBytes": 122225,
-      "gzipBytes": 17118
+      "beforeBytes": 122225,
+      "afterBytes": 4328,
+      "gzipBytes": 1392
     },
     {
       "slug": "poop",
@@ -1824,232 +1830,233 @@
       "slug": "crypto-donkey",
       "category": "Nature",
       "beforeBytes": 7978,
-      "afterBytes": 7978,
-      "gzipBytes": 1419
+      "afterBytes": 8412,
+      "gzipBytes": 2311,
+      "followupReview": "review/vectors/crypto-donkey-compact/comparison.html"
     },
     {
       "slug": "thumbs-up-tone1",
       "category": "Hands",
-      "beforeBytes": 4231,
-      "afterBytes": 82232,
-      "gzipBytes": 11925
+      "beforeBytes": 82232,
+      "afterBytes": 2954,
+      "gzipBytes": 979
     },
     {
       "slug": "thumbs-down-tone1",
       "category": "Hands",
-      "beforeBytes": 4275,
-      "afterBytes": 83989,
-      "gzipBytes": 12258
+      "beforeBytes": 83989,
+      "afterBytes": 3009,
+      "gzipBytes": 988
     },
     {
       "slug": "wave-tone1",
       "category": "Hands",
-      "beforeBytes": 3322,
-      "afterBytes": 115757,
-      "gzipBytes": 16532
+      "beforeBytes": 115757,
+      "afterBytes": 4509,
+      "gzipBytes": 990
     },
     {
       "slug": "clap-tone1",
       "category": "Hands",
-      "beforeBytes": 3669,
-      "afterBytes": 121302,
-      "gzipBytes": 17927
+      "beforeBytes": 121302,
+      "afterBytes": 4526,
+      "gzipBytes": 1311
     },
     {
       "slug": "thanks-tone1",
       "category": "Hands",
-      "beforeBytes": 3888,
-      "afterBytes": 108571,
-      "gzipBytes": 14390
+      "beforeBytes": 108571,
+      "afterBytes": 3858,
+      "gzipBytes": 994
     },
     {
       "slug": "peace-tone1",
       "category": "Hands",
-      "beforeBytes": 3611,
-      "afterBytes": 97719,
-      "gzipBytes": 13671
+      "beforeBytes": 97719,
+      "afterBytes": 3122,
+      "gzipBytes": 936
     },
     {
       "slug": "thumbs-up-tone2",
       "category": "Hands",
-      "beforeBytes": 4231,
-      "afterBytes": 81329,
-      "gzipBytes": 11918
+      "beforeBytes": 81329,
+      "afterBytes": 2954,
+      "gzipBytes": 980
     },
     {
       "slug": "thumbs-down-tone2",
       "category": "Hands",
-      "beforeBytes": 4275,
-      "afterBytes": 82693,
-      "gzipBytes": 12259
+      "beforeBytes": 82693,
+      "afterBytes": 3009,
+      "gzipBytes": 987
     },
     {
       "slug": "wave-tone2",
       "category": "Hands",
-      "beforeBytes": 3322,
-      "afterBytes": 115444,
-      "gzipBytes": 16590
+      "beforeBytes": 115444,
+      "afterBytes": 4509,
+      "gzipBytes": 992
     },
     {
       "slug": "clap-tone2",
       "category": "Hands",
-      "beforeBytes": 3669,
-      "afterBytes": 112403,
-      "gzipBytes": 17025
+      "beforeBytes": 112403,
+      "afterBytes": 4242,
+      "gzipBytes": 1223
     },
     {
       "slug": "thanks-tone2",
       "category": "Hands",
-      "beforeBytes": 3888,
-      "afterBytes": 108892,
-      "gzipBytes": 15075
+      "beforeBytes": 108892,
+      "afterBytes": 3858,
+      "gzipBytes": 993
     },
     {
       "slug": "peace-tone2",
       "category": "Hands",
-      "beforeBytes": 3611,
-      "afterBytes": 93119,
-      "gzipBytes": 14574
+      "beforeBytes": 93119,
+      "afterBytes": 3122,
+      "gzipBytes": 936
     },
     {
       "slug": "thumbs-up-tone3",
       "category": "Hands",
-      "beforeBytes": 4231,
-      "afterBytes": 77325,
-      "gzipBytes": 11157
+      "beforeBytes": 77325,
+      "afterBytes": 2954,
+      "gzipBytes": 982
     },
     {
       "slug": "thumbs-down-tone3",
       "category": "Hands",
-      "beforeBytes": 4275,
-      "afterBytes": 79263,
-      "gzipBytes": 11713
+      "beforeBytes": 79263,
+      "afterBytes": 3009,
+      "gzipBytes": 987
     },
     {
       "slug": "wave-tone3",
       "category": "Hands",
-      "beforeBytes": 3322,
-      "afterBytes": 115864,
-      "gzipBytes": 16665
+      "beforeBytes": 115864,
+      "afterBytes": 4509,
+      "gzipBytes": 992
     },
     {
       "slug": "clap-tone3",
       "category": "Hands",
-      "beforeBytes": 3669,
-      "afterBytes": 107905,
-      "gzipBytes": 16456
+      "beforeBytes": 107905,
+      "afterBytes": 4260,
+      "gzipBytes": 1228
     },
     {
       "slug": "thanks-tone3",
       "category": "Hands",
-      "beforeBytes": 3888,
-      "afterBytes": 107975,
-      "gzipBytes": 14614
+      "beforeBytes": 107975,
+      "afterBytes": 3858,
+      "gzipBytes": 994
     },
     {
       "slug": "peace-tone3",
       "category": "Hands",
-      "beforeBytes": 3611,
-      "afterBytes": 90808,
-      "gzipBytes": 12780
+      "beforeBytes": 90808,
+      "afterBytes": 3122,
+      "gzipBytes": 935
     },
     {
       "slug": "thumbs-up-tone4",
       "category": "Hands",
-      "beforeBytes": 4231,
-      "afterBytes": 73209,
-      "gzipBytes": 10579
+      "beforeBytes": 73209,
+      "afterBytes": 2954,
+      "gzipBytes": 980
     },
     {
       "slug": "thumbs-down-tone4",
       "category": "Hands",
-      "beforeBytes": 4275,
-      "afterBytes": 75864,
-      "gzipBytes": 11256
+      "beforeBytes": 75864,
+      "afterBytes": 3009,
+      "gzipBytes": 989
     },
     {
       "slug": "wave-tone4",
       "category": "Hands",
-      "beforeBytes": 3322,
-      "afterBytes": 105310,
-      "gzipBytes": 16577
+      "beforeBytes": 105310,
+      "afterBytes": 4509,
+      "gzipBytes": 992
     },
     {
       "slug": "clap-tone4",
       "category": "Hands",
-      "beforeBytes": 3669,
-      "afterBytes": 104032,
-      "gzipBytes": 15862
+      "beforeBytes": 104032,
+      "afterBytes": 4287,
+      "gzipBytes": 1243
     },
     {
       "slug": "thanks-tone4",
       "category": "Hands",
-      "beforeBytes": 3888,
-      "afterBytes": 103701,
-      "gzipBytes": 13827
+      "beforeBytes": 103701,
+      "afterBytes": 3858,
+      "gzipBytes": 994
     },
     {
       "slug": "peace-tone4",
       "category": "Hands",
-      "beforeBytes": 3611,
-      "afterBytes": 86493,
-      "gzipBytes": 12213
+      "beforeBytes": 86493,
+      "afterBytes": 3122,
+      "gzipBytes": 936
     },
     {
       "slug": "thumbs-up-tone5",
       "category": "Hands",
-      "beforeBytes": 4231,
-      "afterBytes": 70437,
-      "gzipBytes": 10320
+      "beforeBytes": 70437,
+      "afterBytes": 2954,
+      "gzipBytes": 981
     },
     {
       "slug": "thumbs-down-tone5",
       "category": "Hands",
-      "beforeBytes": 4275,
-      "afterBytes": 72460,
-      "gzipBytes": 10712
+      "beforeBytes": 72460,
+      "afterBytes": 3009,
+      "gzipBytes": 987
     },
     {
       "slug": "wave-tone5",
       "category": "Hands",
-      "beforeBytes": 3322,
-      "afterBytes": 102614,
-      "gzipBytes": 14873
+      "beforeBytes": 102614,
+      "afterBytes": 7147,
+      "gzipBytes": 1209
     },
     {
       "slug": "clap-tone5",
       "category": "Hands",
-      "beforeBytes": 3669,
-      "afterBytes": 101524,
-      "gzipBytes": 15185
+      "beforeBytes": 101524,
+      "afterBytes": 4016,
+      "gzipBytes": 1140
     },
     {
       "slug": "thanks-tone5",
       "category": "Hands",
-      "beforeBytes": 3888,
-      "afterBytes": 99489,
-      "gzipBytes": 13248
+      "beforeBytes": 99489,
+      "afterBytes": 3858,
+      "gzipBytes": 992
     },
     {
       "slug": "peace-tone5",
       "category": "Hands",
-      "beforeBytes": 3611,
-      "afterBytes": 82810,
-      "gzipBytes": 13105
+      "beforeBytes": 82810,
+      "afterBytes": 3122,
+      "gzipBytes": 936
     },
     {
       "slug": "sacred-stone",
       "category": "Objects",
-      "beforeBytes": 162239,
+      "beforeBytes": 10110,
       "afterBytes": 10110,
       "gzipBytes": 4078
     },
     {
       "slug": "jumping-spider",
       "category": "Nature",
-      "beforeBytes": 296548,
-      "afterBytes": 769634,
-      "gzipBytes": 185370
+      "beforeBytes": 769634,
+      "afterBytes": 77536,
+      "gzipBytes": 25718
     },
     {
       "slug": "bitcoin",
@@ -2062,8 +2069,8 @@
       "slug": "fs-forgesworn",
       "category": "forgesworn",
       "beforeBytes": 249987,
-      "afterBytes": 249987,
-      "gzipBytes": 58193
+      "afterBytes": 3968,
+      "gzipBytes": 1100
     },
     {
       "slug": "fs-kindred",
@@ -2122,473 +2129,609 @@
       "gzipBytes": 453
     }
   ],
+  "selectedSlugs": [
+    "apple",
+    "avocado",
+    "banana",
+    "bee",
+    "beer",
+    "burger",
+    "cake",
+    "camera",
+    "cheers",
+    "chicken",
+    "clap",
+    "clap-tone1",
+    "clap-tone2",
+    "clap-tone3",
+    "clap-tone4",
+    "clap-tone5",
+    "coffee",
+    "cookie",
+    "cow",
+    "doughnut",
+    "duck",
+    "football",
+    "fries",
+    "fs-forgesworn",
+    "gamepad",
+    "ice-cream",
+    "jumping-spider",
+    "key",
+    "lemon",
+    "love",
+    "octopus",
+    "peace",
+    "peace-tone1",
+    "peace-tone2",
+    "peace-tone3",
+    "peace-tone4",
+    "peace-tone5",
+    "pizza",
+    "pleading",
+    "popcorn",
+    "rocket",
+    "rolling-laughter",
+    "rose",
+    "star",
+    "strawberry",
+    "sunflower",
+    "tears-of-joy",
+    "thanks",
+    "thanks-tone1",
+    "thanks-tone2",
+    "thanks-tone3",
+    "thanks-tone4",
+    "thanks-tone5",
+    "thumbs-down",
+    "thumbs-down-tone1",
+    "thumbs-down-tone2",
+    "thumbs-down-tone3",
+    "thumbs-down-tone4",
+    "thumbs-down-tone5",
+    "thumbs-up",
+    "thumbs-up-tone1",
+    "thumbs-up-tone2",
+    "thumbs-up-tone3",
+    "thumbs-up-tone4",
+    "thumbs-up-tone5",
+    "trophy",
+    "turtle",
+    "watermelon",
+    "wave",
+    "wave-tone1",
+    "wave-tone2",
+    "wave-tone3",
+    "wave-tone4",
+    "wave-tone5",
+    "whale"
+  ],
+  "reviewedRebuilds": 77,
+  "drafts": [],
+  "unrelatedVectorsPreserved": 86,
+  "unoptimisedEvidence": "Selected redraws use saved pre-SVGO masters; unchanged artwork uses its identical baseline distribution as the pre-pass control.",
   "referenceComparison192px": [
+    {
+      "slug": "tears-of-joy",
+      "reference": "png/tears-of-joy.png",
+      "beforeMeanAbsoluteChannelError": 8.5231,
+      "afterMeanAbsoluteChannelError": 17.6026
+    },
+    {
+      "slug": "rolling-laughter",
+      "reference": "png/rolling-laughter.png",
+      "beforeMeanAbsoluteChannelError": 8.5805,
+      "afterMeanAbsoluteChannelError": 15.5342
+    },
+    {
+      "slug": "love",
+      "reference": "png/love.png",
+      "beforeMeanAbsoluteChannelError": 8.4056,
+      "afterMeanAbsoluteChannelError": 14.8081
+    },
     {
       "slug": "thumbs-up",
       "reference": "png/thumbs-up.png",
-      "beforeMeanAbsoluteChannelError": 33.8521,
-      "afterMeanAbsoluteChannelError": 3.7349
+      "beforeMeanAbsoluteChannelError": 3.7349,
+      "afterMeanAbsoluteChannelError": 12.0499
     },
     {
       "slug": "thumbs-down",
       "reference": "png/thumbs-down.png",
-      "beforeMeanAbsoluteChannelError": 36.1534,
-      "afterMeanAbsoluteChannelError": 3.9662
+      "beforeMeanAbsoluteChannelError": 3.9662,
+      "afterMeanAbsoluteChannelError": 20.665
     },
     {
       "slug": "wave",
       "reference": "png/wave.png",
-      "beforeMeanAbsoluteChannelError": 58.8793,
-      "afterMeanAbsoluteChannelError": 4.5702
+      "beforeMeanAbsoluteChannelError": 4.5702,
+      "afterMeanAbsoluteChannelError": 21.5643
     },
     {
       "slug": "clap",
       "reference": "png/clap.png",
-      "beforeMeanAbsoluteChannelError": 36.078,
-      "afterMeanAbsoluteChannelError": 4.1508
+      "beforeMeanAbsoluteChannelError": 4.1508,
+      "afterMeanAbsoluteChannelError": 17.7154
     },
     {
       "slug": "thanks",
       "reference": "png/thanks.png",
-      "beforeMeanAbsoluteChannelError": 21.408,
-      "afterMeanAbsoluteChannelError": 3.474
+      "beforeMeanAbsoluteChannelError": 3.474,
+      "afterMeanAbsoluteChannelError": 16.5655
     },
     {
       "slug": "peace",
       "reference": "png/peace.png",
-      "beforeMeanAbsoluteChannelError": 40.747,
-      "afterMeanAbsoluteChannelError": 3.3144
+      "beforeMeanAbsoluteChannelError": 3.3144,
+      "afterMeanAbsoluteChannelError": 15.4702
+    },
+    {
+      "slug": "pleading",
+      "reference": "png/pleading.png",
+      "beforeMeanAbsoluteChannelError": 8.1227,
+      "afterMeanAbsoluteChannelError": 13.0016
     },
     {
       "slug": "tiger",
       "reference": "png/tiger.png",
-      "beforeMeanAbsoluteChannelError": 52.6942,
+      "beforeMeanAbsoluteChannelError": 10.9875,
       "afterMeanAbsoluteChannelError": 10.9875
     },
     {
       "slug": "lion",
       "reference": "png/lion.png",
-      "beforeMeanAbsoluteChannelError": 44.1053,
+      "beforeMeanAbsoluteChannelError": 7.7743,
       "afterMeanAbsoluteChannelError": 7.7743
     },
     {
       "slug": "cow",
       "reference": "png/cow.png",
-      "beforeMeanAbsoluteChannelError": 33.058,
-      "afterMeanAbsoluteChannelError": 5.0235
+      "beforeMeanAbsoluteChannelError": 5.0235,
+      "afterMeanAbsoluteChannelError": 12.8388
     },
     {
       "slug": "monkey",
       "reference": "png/monkey.png",
-      "beforeMeanAbsoluteChannelError": 38.2029,
-      "afterMeanAbsoluteChannelError": 4.4719
+      "beforeMeanAbsoluteChannelError": 7.611,
+      "afterMeanAbsoluteChannelError": 7.611
     },
     {
       "slug": "chicken",
       "reference": "png/chicken.png",
-      "beforeMeanAbsoluteChannelError": 20.1597,
-      "afterMeanAbsoluteChannelError": 4.6674
+      "beforeMeanAbsoluteChannelError": 4.6674,
+      "afterMeanAbsoluteChannelError": 13.0904
     },
     {
       "slug": "duck",
       "reference": "png/duck.png",
-      "beforeMeanAbsoluteChannelError": 43.0562,
-      "afterMeanAbsoluteChannelError": 4.6449
+      "beforeMeanAbsoluteChannelError": 4.6449,
+      "afterMeanAbsoluteChannelError": 12.9369
     },
     {
       "slug": "bee",
       "reference": "png/bee.png",
-      "beforeMeanAbsoluteChannelError": 45.7961,
-      "afterMeanAbsoluteChannelError": 5.6489
+      "beforeMeanAbsoluteChannelError": 5.6489,
+      "afterMeanAbsoluteChannelError": 17.5899
     },
     {
       "slug": "turtle",
       "reference": "png/turtle.png",
-      "beforeMeanAbsoluteChannelError": 41.4061,
-      "afterMeanAbsoluteChannelError": 4.4557
+      "beforeMeanAbsoluteChannelError": 4.4557,
+      "afterMeanAbsoluteChannelError": 17.3216
     },
     {
       "slug": "octopus",
       "reference": "png/octopus.png",
-      "beforeMeanAbsoluteChannelError": 38.3465,
-      "afterMeanAbsoluteChannelError": 5.0556
+      "beforeMeanAbsoluteChannelError": 5.0556,
+      "afterMeanAbsoluteChannelError": 16.1431
     },
     {
       "slug": "whale",
       "reference": "png/whale.png",
-      "beforeMeanAbsoluteChannelError": 45.5978,
-      "afterMeanAbsoluteChannelError": 4.6405
+      "beforeMeanAbsoluteChannelError": 4.6405,
+      "afterMeanAbsoluteChannelError": 12.1388
+    },
+    {
+      "slug": "sunflower",
+      "reference": "png/sunflower.png",
+      "beforeMeanAbsoluteChannelError": 52.0043,
+      "afterMeanAbsoluteChannelError": 31.0707
     },
     {
       "slug": "rose",
       "reference": "png/rose.png",
-      "beforeMeanAbsoluteChannelError": 46.4157,
-      "afterMeanAbsoluteChannelError": 4.3435
+      "beforeMeanAbsoluteChannelError": 4.3435,
+      "afterMeanAbsoluteChannelError": 19.2372
     },
     {
       "slug": "star",
       "reference": "png/star.png",
-      "beforeMeanAbsoluteChannelError": 40.9873,
-      "afterMeanAbsoluteChannelError": 3.6382
+      "beforeMeanAbsoluteChannelError": 3.6382,
+      "afterMeanAbsoluteChannelError": 11.0223
     },
     {
       "slug": "apple",
       "reference": "png/apple.png",
-      "beforeMeanAbsoluteChannelError": 35.6322,
-      "afterMeanAbsoluteChannelError": 3.8607
+      "beforeMeanAbsoluteChannelError": 3.8607,
+      "afterMeanAbsoluteChannelError": 14.8208
     },
     {
       "slug": "banana",
       "reference": "png/banana.png",
-      "beforeMeanAbsoluteChannelError": 41.2032,
-      "afterMeanAbsoluteChannelError": 3.8749
+      "beforeMeanAbsoluteChannelError": 3.8749,
+      "afterMeanAbsoluteChannelError": 29.1298
     },
     {
       "slug": "strawberry",
       "reference": "png/strawberry.png",
-      "beforeMeanAbsoluteChannelError": 42.3053,
-      "afterMeanAbsoluteChannelError": 4.412
+      "beforeMeanAbsoluteChannelError": 4.412,
+      "afterMeanAbsoluteChannelError": 32.5255
     },
     {
       "slug": "watermelon",
       "reference": "png/watermelon.png",
-      "beforeMeanAbsoluteChannelError": 33.951,
-      "afterMeanAbsoluteChannelError": 4.2685
+      "beforeMeanAbsoluteChannelError": 4.2685,
+      "afterMeanAbsoluteChannelError": 29.5672
     },
     {
       "slug": "lemon",
       "reference": "png/lemon.png",
-      "beforeMeanAbsoluteChannelError": 33.0054,
-      "afterMeanAbsoluteChannelError": 3.5279
+      "beforeMeanAbsoluteChannelError": 3.5279,
+      "afterMeanAbsoluteChannelError": 15.835
     },
     {
       "slug": "avocado",
       "reference": "png/avocado.png",
-      "beforeMeanAbsoluteChannelError": 45.0954,
-      "afterMeanAbsoluteChannelError": 4.619
+      "beforeMeanAbsoluteChannelError": 4.619,
+      "afterMeanAbsoluteChannelError": 18.3291
     },
     {
       "slug": "burger",
       "reference": "png/burger.png",
-      "beforeMeanAbsoluteChannelError": 47.646,
-      "afterMeanAbsoluteChannelError": 7.127
+      "beforeMeanAbsoluteChannelError": 7.127,
+      "afterMeanAbsoluteChannelError": 29.4702
     },
     {
       "slug": "fries",
       "reference": "png/fries.png",
-      "beforeMeanAbsoluteChannelError": 42.6493,
-      "afterMeanAbsoluteChannelError": 4.5263
+      "beforeMeanAbsoluteChannelError": 4.5263,
+      "afterMeanAbsoluteChannelError": 20.4107
     },
     {
       "slug": "popcorn",
       "reference": "png/popcorn.png",
-      "beforeMeanAbsoluteChannelError": 35.492,
-      "afterMeanAbsoluteChannelError": 5.1103
+      "beforeMeanAbsoluteChannelError": 5.1103,
+      "afterMeanAbsoluteChannelError": 17.9955
     },
     {
       "slug": "cake",
       "reference": "png/cake.png",
-      "beforeMeanAbsoluteChannelError": 43.4558,
-      "afterMeanAbsoluteChannelError": 5.1401
+      "beforeMeanAbsoluteChannelError": 5.1401,
+      "afterMeanAbsoluteChannelError": 31.2897
     },
     {
       "slug": "doughnut",
       "reference": "png/doughnut.png",
-      "beforeMeanAbsoluteChannelError": 44.9661,
-      "afterMeanAbsoluteChannelError": 6.3482
+      "beforeMeanAbsoluteChannelError": 6.3482,
+      "afterMeanAbsoluteChannelError": 21.708
     },
     {
       "slug": "cookie",
       "reference": "png/cookie.png",
-      "beforeMeanAbsoluteChannelError": 35.4452,
-      "afterMeanAbsoluteChannelError": 4.5892
+      "beforeMeanAbsoluteChannelError": 4.5892,
+      "afterMeanAbsoluteChannelError": 18.9376
     },
     {
       "slug": "ice-cream",
       "reference": "png/ice-cream.png",
-      "beforeMeanAbsoluteChannelError": 13.4896,
-      "afterMeanAbsoluteChannelError": 2.7306
+      "beforeMeanAbsoluteChannelError": 2.7306,
+      "afterMeanAbsoluteChannelError": 9.9455
     },
     {
       "slug": "coffee",
       "reference": "png/coffee.png",
-      "beforeMeanAbsoluteChannelError": 40.1939,
-      "afterMeanAbsoluteChannelError": 5.4156
+      "beforeMeanAbsoluteChannelError": 5.4156,
+      "afterMeanAbsoluteChannelError": 16.4114
+    },
+    {
+      "slug": "beer",
+      "reference": "png/beer.png",
+      "beforeMeanAbsoluteChannelError": 46.8183,
+      "afterMeanAbsoluteChannelError": 16.4171
     },
     {
       "slug": "cheers",
       "reference": "png/cheers.png",
-      "beforeMeanAbsoluteChannelError": 40.0563,
-      "afterMeanAbsoluteChannelError": 4.6722
+      "beforeMeanAbsoluteChannelError": 4.6722,
+      "afterMeanAbsoluteChannelError": 28.357
     },
     {
       "slug": "key",
       "reference": "png/key.png",
-      "beforeMeanAbsoluteChannelError": 31.4197,
-      "afterMeanAbsoluteChannelError": 3.5441
+      "beforeMeanAbsoluteChannelError": 3.5441,
+      "afterMeanAbsoluteChannelError": 12.531
     },
     {
       "slug": "rocket",
       "reference": "png/rocket.png",
-      "beforeMeanAbsoluteChannelError": 44.1765,
-      "afterMeanAbsoluteChannelError": 5.4294
+      "beforeMeanAbsoluteChannelError": 5.4294,
+      "afterMeanAbsoluteChannelError": 16.4011
     },
     {
       "slug": "camera",
       "reference": "png/camera.png",
-      "beforeMeanAbsoluteChannelError": 41.132,
-      "afterMeanAbsoluteChannelError": 8.2297
+      "beforeMeanAbsoluteChannelError": 8.2297,
+      "afterMeanAbsoluteChannelError": 19.2246
     },
     {
       "slug": "gamepad",
       "reference": "png/gamepad.png",
-      "beforeMeanAbsoluteChannelError": 29.0888,
-      "afterMeanAbsoluteChannelError": 4.779
+      "beforeMeanAbsoluteChannelError": 4.779,
+      "afterMeanAbsoluteChannelError": 13.5688
     },
     {
       "slug": "football",
       "reference": "png/football.png",
-      "beforeMeanAbsoluteChannelError": 37.0465,
-      "afterMeanAbsoluteChannelError": 6.9003
+      "beforeMeanAbsoluteChannelError": 6.9003,
+      "afterMeanAbsoluteChannelError": 21.94
     },
     {
       "slug": "thumbs-up-tone1",
       "reference": "png/thumbs-up-tone1.png",
-      "beforeMeanAbsoluteChannelError": 26.2918,
-      "afterMeanAbsoluteChannelError": 3.5285
+      "beforeMeanAbsoluteChannelError": 3.5285,
+      "afterMeanAbsoluteChannelError": 14.7176
     },
     {
       "slug": "thumbs-down-tone1",
       "reference": "png/thumbs-down-tone1.png",
-      "beforeMeanAbsoluteChannelError": 31.0619,
-      "afterMeanAbsoluteChannelError": 4.1347
+      "beforeMeanAbsoluteChannelError": 4.1347,
+      "afterMeanAbsoluteChannelError": 19.2536
     },
     {
       "slug": "wave-tone1",
       "reference": "png/wave-tone1.png",
-      "beforeMeanAbsoluteChannelError": 61.9778,
-      "afterMeanAbsoluteChannelError": 4.4135
+      "beforeMeanAbsoluteChannelError": 4.4135,
+      "afterMeanAbsoluteChannelError": 24.6784
     },
     {
       "slug": "clap-tone1",
       "reference": "png/clap-tone1.png",
-      "beforeMeanAbsoluteChannelError": 41.6839,
-      "afterMeanAbsoluteChannelError": 4.6587
+      "beforeMeanAbsoluteChannelError": 4.6587,
+      "afterMeanAbsoluteChannelError": 24.2842
     },
     {
       "slug": "thanks-tone1",
       "reference": "png/thanks-tone1.png",
-      "beforeMeanAbsoluteChannelError": 21.5432,
-      "afterMeanAbsoluteChannelError": 3.6007
+      "beforeMeanAbsoluteChannelError": 3.6007,
+      "afterMeanAbsoluteChannelError": 19.631
     },
     {
       "slug": "peace-tone1",
       "reference": "png/peace-tone1.png",
-      "beforeMeanAbsoluteChannelError": 36.8965,
-      "afterMeanAbsoluteChannelError": 3.2626
+      "beforeMeanAbsoluteChannelError": 3.2626,
+      "afterMeanAbsoluteChannelError": 14.729
     },
     {
       "slug": "thumbs-up-tone2",
       "reference": "png/thumbs-up-tone2.png",
-      "beforeMeanAbsoluteChannelError": 29.4231,
-      "afterMeanAbsoluteChannelError": 3.6714
+      "beforeMeanAbsoluteChannelError": 3.6714,
+      "afterMeanAbsoluteChannelError": 14.7134
     },
     {
       "slug": "thumbs-down-tone2",
       "reference": "png/thumbs-down-tone2.png",
-      "beforeMeanAbsoluteChannelError": 35.2966,
-      "afterMeanAbsoluteChannelError": 4.2249
+      "beforeMeanAbsoluteChannelError": 4.2249,
+      "afterMeanAbsoluteChannelError": 20.8139
     },
     {
       "slug": "wave-tone2",
       "reference": "png/wave-tone2.png",
-      "beforeMeanAbsoluteChannelError": 60.466,
-      "afterMeanAbsoluteChannelError": 4.6513
+      "beforeMeanAbsoluteChannelError": 4.6513,
+      "afterMeanAbsoluteChannelError": 25.7281
     },
     {
       "slug": "clap-tone2",
       "reference": "png/clap-tone2.png",
-      "beforeMeanAbsoluteChannelError": 38.5919,
-      "afterMeanAbsoluteChannelError": 4.341
+      "beforeMeanAbsoluteChannelError": 4.341,
+      "afterMeanAbsoluteChannelError": 22.0903
     },
     {
       "slug": "thanks-tone2",
       "reference": "png/thanks-tone2.png",
-      "beforeMeanAbsoluteChannelError": 21.7667,
-      "afterMeanAbsoluteChannelError": 3.5498
+      "beforeMeanAbsoluteChannelError": 3.5498,
+      "afterMeanAbsoluteChannelError": 19.3067
     },
     {
       "slug": "peace-tone2",
       "reference": "png/peace-tone2.png",
-      "beforeMeanAbsoluteChannelError": 35.399,
-      "afterMeanAbsoluteChannelError": 3.317
+      "beforeMeanAbsoluteChannelError": 3.317,
+      "afterMeanAbsoluteChannelError": 16.1053
     },
     {
       "slug": "thumbs-up-tone3",
       "reference": "png/thumbs-up-tone3.png",
-      "beforeMeanAbsoluteChannelError": 29.2669,
-      "afterMeanAbsoluteChannelError": 3.72
+      "beforeMeanAbsoluteChannelError": 3.72,
+      "afterMeanAbsoluteChannelError": 14.4996
     },
     {
       "slug": "thumbs-down-tone3",
       "reference": "png/thumbs-down-tone3.png",
-      "beforeMeanAbsoluteChannelError": 35.2057,
-      "afterMeanAbsoluteChannelError": 4.2604
+      "beforeMeanAbsoluteChannelError": 4.2604,
+      "afterMeanAbsoluteChannelError": 21.6895
     },
     {
       "slug": "wave-tone3",
       "reference": "png/wave-tone3.png",
-      "beforeMeanAbsoluteChannelError": 55.8607,
-      "afterMeanAbsoluteChannelError": 4.8421
+      "beforeMeanAbsoluteChannelError": 4.8421,
+      "afterMeanAbsoluteChannelError": 26.3525
     },
     {
       "slug": "clap-tone3",
       "reference": "png/clap-tone3.png",
-      "beforeMeanAbsoluteChannelError": 34.4679,
-      "afterMeanAbsoluteChannelError": 4.4269
+      "beforeMeanAbsoluteChannelError": 4.4269,
+      "afterMeanAbsoluteChannelError": 22.9279
     },
     {
       "slug": "thanks-tone3",
       "reference": "png/thanks-tone3.png",
-      "beforeMeanAbsoluteChannelError": 21.4337,
-      "afterMeanAbsoluteChannelError": 3.4235
+      "beforeMeanAbsoluteChannelError": 3.4235,
+      "afterMeanAbsoluteChannelError": 18.8277
     },
     {
       "slug": "peace-tone3",
       "reference": "png/peace-tone3.png",
-      "beforeMeanAbsoluteChannelError": 33.5446,
-      "afterMeanAbsoluteChannelError": 3.4509
+      "beforeMeanAbsoluteChannelError": 3.4509,
+      "afterMeanAbsoluteChannelError": 16.6464
     },
     {
       "slug": "thumbs-up-tone4",
       "reference": "png/thumbs-up-tone4.png",
-      "beforeMeanAbsoluteChannelError": 26.3774,
-      "afterMeanAbsoluteChannelError": 3.7911
+      "beforeMeanAbsoluteChannelError": 3.7911,
+      "afterMeanAbsoluteChannelError": 15.0275
     },
     {
       "slug": "thumbs-down-tone4",
       "reference": "png/thumbs-down-tone4.png",
-      "beforeMeanAbsoluteChannelError": 35.6625,
-      "afterMeanAbsoluteChannelError": 4.2489
+      "beforeMeanAbsoluteChannelError": 4.2489,
+      "afterMeanAbsoluteChannelError": 22.6201
     },
     {
       "slug": "wave-tone4",
       "reference": "png/wave-tone4.png",
-      "beforeMeanAbsoluteChannelError": 54.8951,
-      "afterMeanAbsoluteChannelError": 4.9997
+      "beforeMeanAbsoluteChannelError": 4.9997,
+      "afterMeanAbsoluteChannelError": 26.5134
     },
     {
       "slug": "clap-tone4",
       "reference": "png/clap-tone4.png",
-      "beforeMeanAbsoluteChannelError": 32.9835,
-      "afterMeanAbsoluteChannelError": 4.4
+      "beforeMeanAbsoluteChannelError": 4.4,
+      "afterMeanAbsoluteChannelError": 23.2101
     },
     {
       "slug": "thanks-tone4",
       "reference": "png/thanks-tone4.png",
-      "beforeMeanAbsoluteChannelError": 21.2208,
-      "afterMeanAbsoluteChannelError": 3.3067
+      "beforeMeanAbsoluteChannelError": 3.3067,
+      "afterMeanAbsoluteChannelError": 19.8018
     },
     {
       "slug": "peace-tone4",
       "reference": "png/peace-tone4.png",
-      "beforeMeanAbsoluteChannelError": 32.4425,
-      "afterMeanAbsoluteChannelError": 3.5926
+      "beforeMeanAbsoluteChannelError": 3.5926,
+      "afterMeanAbsoluteChannelError": 16.3782
     },
     {
       "slug": "thumbs-up-tone5",
       "reference": "png/thumbs-up-tone5.png",
-      "beforeMeanAbsoluteChannelError": 25.7879,
-      "afterMeanAbsoluteChannelError": 3.7756
+      "beforeMeanAbsoluteChannelError": 3.7756,
+      "afterMeanAbsoluteChannelError": 16.1533
     },
     {
       "slug": "thumbs-down-tone5",
       "reference": "png/thumbs-down-tone5.png",
-      "beforeMeanAbsoluteChannelError": 34.8147,
-      "afterMeanAbsoluteChannelError": 4.2049
+      "beforeMeanAbsoluteChannelError": 4.2049,
+      "afterMeanAbsoluteChannelError": 22.1108
     },
     {
       "slug": "wave-tone5",
       "reference": "png/wave-tone5.png",
-      "beforeMeanAbsoluteChannelError": 55.7051,
-      "afterMeanAbsoluteChannelError": 5.0411
+      "beforeMeanAbsoluteChannelError": 5.0411,
+      "afterMeanAbsoluteChannelError": 27.481
     },
     {
       "slug": "clap-tone5",
       "reference": "png/clap-tone5.png",
-      "beforeMeanAbsoluteChannelError": 30.6383,
-      "afterMeanAbsoluteChannelError": 4.7291
+      "beforeMeanAbsoluteChannelError": 4.7291,
+      "afterMeanAbsoluteChannelError": 17.9199
     },
     {
       "slug": "thanks-tone5",
       "reference": "png/thanks-tone5.png",
-      "beforeMeanAbsoluteChannelError": 21.1799,
-      "afterMeanAbsoluteChannelError": 3.5684
+      "beforeMeanAbsoluteChannelError": 3.5684,
+      "afterMeanAbsoluteChannelError": 20.3395
     },
     {
       "slug": "peace-tone5",
       "reference": "png/peace-tone5.png",
-      "beforeMeanAbsoluteChannelError": 33.3754,
-      "afterMeanAbsoluteChannelError": 3.6697
+      "beforeMeanAbsoluteChannelError": 3.6697,
+      "afterMeanAbsoluteChannelError": 16.8948
     },
     {
       "slug": "sacred-stone",
       "reference": "https://600.wtf/img/sacred-stone.webp",
-      "beforeMeanAbsoluteChannelError": 30.3157,
-      "afterMeanAbsoluteChannelError": 14.5059,
-      "note": "Compact procedural texture selected by the owner; photographic grains are not copied."
+      "beforeMeanAbsoluteChannelError": 14.5059,
+      "afterMeanAbsoluteChannelError": 14.5059
     },
     {
       "slug": "jumping-spider",
       "reference": "png/jumping-spider.png",
-      "beforeMeanAbsoluteChannelError": 41.4627,
-      "afterMeanAbsoluteChannelError": 5.9629
+      "beforeMeanAbsoluteChannelError": 5.9629,
+      "afterMeanAbsoluteChannelError": 13.9237
+    },
+    {
+      "slug": "fs-forgesworn",
+      "reference": "png/fs-forgesworn.png",
+      "beforeMeanAbsoluteChannelError": 12.5423,
+      "afterMeanAbsoluteChannelError": 11.0678
     }
   ],
   "referenceComparisonSummary": {
-    "count": 70,
-    "improved": 70,
-    "beforeMeanAbsoluteChannelError": 37.1633,
-    "afterMeanAbsoluteChannelError": 4.6992,
+    "count": 77,
+    "improved": 3,
+    "beforeMeanAbsoluteChannelError": 6.1958,
+    "afterMeanAbsoluteChannelError": 18.5779,
     "note": "Two background whole-image channel comparison at 192px; not a claim of aesthetic acceptance or unlimited source detail."
   },
   "svgArchive": {
     "file": "review/vectors/forgemoji-svg.zip",
-    "bytes": 1538245,
+    "bytes": 288106,
     "entries": 163,
-    "sha256": "4b768254246605b81441f80ef043378fef240616f07b1eca9b3107d03f602349"
+    "sha256": "9ff8dfdf6d338e20e363248eda9a372d91ed1893ffd7f007911be657aa3c856f"
   },
-  "compactComponentPasses": {
-    "lion": {
-      "previousBytes": 195919,
-      "bytes": 15948,
-      "gzipBytes": 3839,
-      "plainReductionPercent": 91.86,
-      "paths": 31,
-      "gradients": 27,
-      "stops": 118,
-      "sha256": "061f416358dee08f4d5ec9f25dfbf43fa1e24601908d5e662c4e9a950885d783",
-      "review": "review/vectors/lion-review.html",
-      "diagnosticReport": "review/vectors/lion/report.json",
-      "ownerAcceptance": {
-        "status": "approved",
-        "feedback": "this is great",
-        "svgSha256": "061f416358dee08f4d5ec9f25dfbf43fa1e24601908d5e662c4e9a950885d783"
-      }
+  "subsequentReviews": [
+    {
+      "slug": "crypto-donkey",
+      "review": "review/vectors/crypto-donkey-compact/report.json",
+      "chrome": "review/vectors/crypto-donkey-compact/chrome-checks.json",
+      "preservation": "review/vectors/crypto-donkey-compact/preservation.json",
+      "note": "Owner-requested follow-up beyond the original 75-asset scope; totals and archive refreshed. Original 75-asset comparison statistics remain that pass snapshot."
     },
-    "sacred-stone": {
-      "previousBytes": 413657,
-      "bytes": 10110,
-      "gzipBytes": 4078,
-      "plainReductionPercent": 97.56,
-      "paths": 10,
-      "gradients": 4,
-      "stops": 13,
-      "sha256": "bc8ee61ebd019950738914e47018501ff6f9ae9768a716f7c503d60bc8d0b7ad",
-      "review": "review/vectors/sacred-stone-review.html",
-      "diagnosticReport": "review/vectors/sacred-stone-quality.json",
-      "textureChoice": "Compact realistic texture using gradients and procedural grain",
-      "ownerAcceptance": "Awaiting owner feedback"
+    {
+      "slug": "strawberry",
+      "review": "review/vectors/strawberry-compact/report.json",
+      "chrome": "review/vectors/strawberry-compact/chrome-checks.json",
+      "preservation": "review/vectors/strawberry-compact/preservation.json",
+      "note": "Owner-requested component refinement; current totals and archive refreshed; owner visual acceptance pending."
+    },
+    {
+      "slug": "koala",
+      "review": "review/vectors/koala-compact/report.json",
+      "chrome": "review/vectors/koala-compact/chrome-checks.json",
+      "preservation": "review/vectors/koala-compact/preservation.json",
+      "note": "Owner-requested component refinement; current totals and archive refreshed; owner visual acceptance pending."
+    },
+    {
+      "slug": "heart-eyes",
+      "review": "review/vectors/heart-eyes-compact/report.json",
+      "chrome": "review/vectors/heart-eyes-compact/chrome-checks.json",
+      "preservation": "review/vectors/heart-eyes-compact/preservation.json",
+      "note": "Distinct heart lobes, clefts and tips; owner visual feedback pending."
+    },
+    {
+      "slug": "cake",
+      "review": "review/vectors/cake-refinement/report.json",
+      "chrome": "review/vectors/cake-refinement/chrome-checks.json",
+      "note": "Compared against the first compact candidate. The PNG pack and the other 161 SVGs were verified byte-for-byte."
+    },
+    {
+      "slug": "wave-tone5",
+      "review": "review/vectors/wave-tone5-refinement/report.json",
+      "chrome": "review/vectors/wave-tone5-refinement/chrome-checks.json",
+      "note": "Compared against the first compact candidate. The PNG pack and the other 161 SVGs were verified byte-for-byte."
     }
-  }
+  ],
+  "originalBatchPreservation": {
+    "changedVectors": 75,
+    "unrelatedVectorsPreserved": 88
+  },
+  "snapshotComparisonsNote": "The original batch statistics and sheets describe the first 75-asset pass. The distribution totals and ZIP include the later refinements linked here."
 }

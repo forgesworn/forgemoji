@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "strawberry",
+  "svgSha256": "0b0242651b1d2223fc263c84453d614a91193f49122a6fd3e443bd7c29ecfe4a",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 533,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 2085,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00018310546875
+    },
+    {
+      "size": 192,
+      "visible": 18209,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00018988715277777778
+    },
+    {
+      "size": 512,
+      "visible": 128592,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00011444091796875
+    },
+    {
+      "size": 1024,
+      "visible": 513371,
+      "maximumChannelError": 2,
+      "meanChannelError": 0.00013256072998046875
+    }
+  ],
+  "errors": []
+}

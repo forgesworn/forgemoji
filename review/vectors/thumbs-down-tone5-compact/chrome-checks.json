@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "thumbs-down-tone5",
+  "svgSha256": "a0c76e7dac0eae70fd6c5af83888f7f84b4acbe5122eb85a7cdabd92210ab590",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 491,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1897,
+      "maximumChannelError": 2,
+      "meanChannelError": 0.00701904296875
+    },
+    {
+      "size": 192,
+      "visible": 16560,
+      "maximumChannelError": 2,
+      "meanChannelError": 0.014289008246527778
+    },
+    {
+      "size": 512,
+      "visible": 116917,
+      "maximumChannelError": 3,
+      "meanChannelError": 0.014715194702148438
+    },
+    {
+      "size": 1024,
+      "visible": 466446,
+      "maximumChannelError": 57,
+      "meanChannelError": 0.008680582046508789
+    }
+  ],
+  "errors": []
+}

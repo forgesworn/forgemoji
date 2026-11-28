@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "cheers",
+  "svgSha256": "6b3ab92ce6dfaa970909b6626688bf8a33024b2f4cd7cc6708b89743ed429b05",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 342,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1178,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 192,
+      "visible": 9618,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 512,
+      "visible": 66279,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00000476837158203125
+    },
+    {
+      "size": 1024,
+      "visible": 262420,
+      "maximumChannelError": 127,
+      "meanChannelError": 0.0015048980712890625
+    }
+  ],
+  "errors": []
+}

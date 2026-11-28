@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "wave",
+  "svgSha256": "6585abc8827ff76be45eae6e8377932f1c5d1fdbbe81d88dc064e7b9f89f9b1e",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 541,
+      "maximumChannelError": 6,
+      "meanChannelError": 0.030029296875
+    },
+    {
+      "size": 64,
+      "visible": 2071,
+      "maximumChannelError": 255,
+      "meanChannelError": 0.0546875
+    },
+    {
+      "size": 192,
+      "visible": 18071,
+      "maximumChannelError": 212,
+      "meanChannelError": 0.033331976996527776
+    },
+    {
+      "size": 512,
+      "visible": 127150,
+      "maximumChannelError": 255,
+      "meanChannelError": 0.011850357055664062
+    },
+    {
+      "size": 1024,
+      "visible": 507026,
+      "maximumChannelError": 255,
+      "meanChannelError": 0.005871772766113281
+    }
+  ],
+  "errors": []
+}

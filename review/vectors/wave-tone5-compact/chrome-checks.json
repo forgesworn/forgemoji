@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "wave-tone5",
+  "svgSha256": "fc30b7973ee4ba849ebaffc7bd355cbaefa30adbda3e0f35335c02f2759a277c",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 541,
+      "maximumChannelError": 4,
+      "meanChannelError": 0.02294921875
+    },
+    {
+      "size": 64,
+      "visible": 2071,
+      "maximumChannelError": 26,
+      "meanChannelError": 0.02203369140625
+    },
+    {
+      "size": 192,
+      "visible": 18071,
+      "maximumChannelError": 64,
+      "meanChannelError": 0.013665093315972222
+    },
+    {
+      "size": 512,
+      "visible": 127150,
+      "maximumChannelError": 85,
+      "meanChannelError": 0.004559516906738281
+    },
+    {
+      "size": 1024,
+      "visible": 507026,
+      "maximumChannelError": 85,
+      "meanChannelError": 0.002609729766845703
+    }
+  ],
+  "errors": []
+}

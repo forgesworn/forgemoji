@@ -1,6 +1,8 @@
 import { chromium } from 'playwright';
 import { readFile, writeFile, mkdir, mkdtemp, rm } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
+import { once } from 'node:events';
+import { createServer } from 'node:http';
 import { inflateSync } from 'node:zlib';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -25,6 +27,48 @@ function rgbaPng(data) {
   }
   return {width,height,pixels};
 }
+
+async function verifyPickerDownloads(browser) {
+  const contentTypes = { html: 'text/html; charset=utf-8', png: 'image/png', svg: 'image/svg+xml' };
+  const server = createServer(async (request, response) => {
+    const path = new URL(request.url, 'http://127.0.0.1').pathname;
+    if (path !== '/index.html' && !/^\/(?:png|svg)\/[a-z0-9-]+\.(?:png|svg)$/.test(path)) {
+      response.writeHead(404).end();
+      return;
+    }
+    try {
+      const data = await readFile(new URL(path.slice(1), root));
+      response.writeHead(200, { 'Content-Type': contentTypes[path.split('.').at(-1)] }).end(data);
+    } catch {
+      response.writeHead(404).end();
+    }
+  });
+  const listening = once(server, 'listening');
+  server.listen(0, '127.0.0.1');
+  await listening;
+  try {
+    const page = await browser.newPage();
+    try {
+      await page.goto('http://127.0.0.1:' + server.address().port + '/index.html');
+      await page.locator('#search').fill('✌🏿');
+      for (const format of ['png', 'svg']) {
+        await page.selectOption('#format', format);
+        const [download] = await Promise.all([
+          page.waitForEvent('download'),
+          page.getByRole('link', { name: 'Download artwork' }).click(),
+        ]);
+        const filename = 'peace-tone5.' + format;
+        assert.equal(download.suggestedFilename(), filename);
+        assert.deepEqual(await readFile(await download.path()), await readFile(new URL(format + '/' + filename, root)));
+      }
+    } finally {
+      await page.close();
+    }
+  } finally {
+    await new Promise(resolve => server.close(resolve));
+  }
+}
+
 try {
   for (const art of manifest.vectorArtwork) {
     const output=join(temporary,`${art.slug}.png`);
@@ -114,6 +158,41 @@ try {
     assert.match(await page.locator('#selected').getAttribute('src'),/^svg\/thumbs-up-tone3\.svg\?v=[a-f0-9]{12}$/);
     await page.selectOption('#format','png');
     assert.match(await page.locator('#selected').getAttribute('src'),/^png\/thumbs-up-tone3\.png\?v=[a-f0-9]{12}$/);
+    const pasted = page.locator('#search');
+    await pasted.fill('  👍🏽  ');
+    assert.equal(await page.locator('.tile').count(), 1);
+    assert.equal(await page.locator('#tone').inputValue(), '3');
+    assert.equal(await page.locator('#unicode').textContent(), '👍🏽');
+    await pasted.fill('✌️🏿');
+    assert.equal(await page.locator('.tile').count(), 1);
+    assert.equal(await page.locator('#tone').inputValue(), '5');
+    assert.equal(await page.locator('#unicode').textContent(), '✌🏿');
+    const localArtwork = page.getByRole('link', { name: 'Open artwork' });
+    assert.match(await localArtwork.getAttribute('href'), /^png\/peace-tone5\.png\?v=/);
+    assert.equal(await localArtwork.getAttribute('target'), '_blank');
+    await verifyPickerDownloads(browser);
+    await page.evaluate(() => {
+      Object.defineProperty(navigator, 'clipboard', {
+        configurable: true,
+        value: { writeText: async value => { document.body.dataset.copied = value; } },
+      });
+    });
+    await page.getByRole('button', { name: 'Copy emoji' }).click();
+    assert.equal(await page.locator('body').getAttribute('data-copied'), '✌🏿');
+    await pasted.fill(':fs_kithmoot:');
+    await page.getByRole('button', { name: 'Copy shortcode' }).click();
+    assert.equal(await page.locator('body').getAttribute('data-copied'), ':fs_kithmoot:');
+    await page.evaluate(() => {
+      Object.defineProperty(navigator, 'clipboard', {
+        configurable: true,
+        value: { writeText: async () => { throw new Error('Clipboard unavailable'); } },
+      });
+    });
+    await page.getByRole('button', { name: 'Copy shortcode' }).click();
+    assert.equal(await page.evaluate(() => getSelection().toString()), ':fs_kithmoot:');
+    assert.match(await page.locator('#copy-status').textContent(), /Text selected/);
+    evidence.pickerActions = { pastedTone: 5, localOpen: true, downloads: ['png', 'svg'], copiedEmoji: '✌🏿', copiedShortcode: ':fs_kithmoot:', clipboardFallback: true };
+    await pasted.fill('');
     await page.selectOption('#format','svg');
     for(const width of [1440,390]) {
       await page.setViewportSize({width,height:844});

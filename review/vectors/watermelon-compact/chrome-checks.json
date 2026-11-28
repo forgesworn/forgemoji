@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "watermelon",
+  "svgSha256": "a7155c912bc0b4188a412f8592bce506a954dd4bc386ac72c278f3bcb7d9c6b2",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 489,
+      "maximumChannelError": 0,
+      "meanChannelError": 0
+    },
+    {
+      "size": 64,
+      "visible": 1909,
+      "maximumChannelError": 1,
+      "meanChannelError": 0.00006103515625
+    },
+    {
+      "size": 192,
+      "visible": 16791,
+      "maximumChannelError": 22,
+      "meanChannelError": 0.0011461046006944445
+    },
+    {
+      "size": 512,
+      "visible": 118734,
+      "maximumChannelError": 56,
+      "meanChannelError": 0.000408172607421875
+    },
+    {
+      "size": 1024,
+      "visible": 474160,
+      "maximumChannelError": 60,
+      "meanChannelError": 0.0004260540008544922
+    }
+  ],
+  "errors": []
+}

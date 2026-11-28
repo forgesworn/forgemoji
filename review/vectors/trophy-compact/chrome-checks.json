@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "trophy",
+  "svgSha256": "2bc544df5065d27805aa41476c15bbbd9de2ce14daf07af4d79540069107dd45",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 498,
+      "maximumChannelError": 30,
+      "meanChannelError": 0.0595703125
+    },
+    {
+      "size": 64,
+      "visible": 1909,
+      "maximumChannelError": 34,
+      "meanChannelError": 0.03900146484375
+    },
+    {
+      "size": 192,
+      "visible": 16514,
+      "maximumChannelError": 34,
+      "meanChannelError": 0.010796440972222222
+    },
+    {
+      "size": 512,
+      "visible": 116129,
+      "maximumChannelError": 33,
+      "meanChannelError": 0.0016069412231445312
+    },
+    {
+      "size": 1024,
+      "visible": 462802,
+      "maximumChannelError": 25,
+      "meanChannelError": 0.0005023479461669922
+    }
+  ],
+  "errors": []
+}

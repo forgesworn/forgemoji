@@ -1,0 +1,38 @@
+{
+  "browser": "Installed Google Chrome",
+  "slug": "heart-eyes",
+  "svgSha256": "716e880e186f7f65a855341fdbfe9a8618ff9b7bf6b58f00ad3e6d4f3e7a8d44",
+  "renders": [
+    {
+      "size": 32,
+      "visible": 657,
+      "maximumChannelError": 3,
+      "meanChannelError": 0.0517578125
+    },
+    {
+      "size": 64,
+      "visible": 2558,
+      "maximumChannelError": 4,
+      "meanChannelError": 0.05340576171875
+    },
+    {
+      "size": 192,
+      "visible": 22696,
+      "maximumChannelError": 4,
+      "meanChannelError": 0.06451416015625
+    },
+    {
+      "size": 512,
+      "visible": 160703,
+      "maximumChannelError": 35,
+      "meanChannelError": 0.06401920318603516
+    },
+    {
+      "size": 1024,
+      "visible": 641822,
+      "maximumChannelError": 4,
+      "meanChannelError": 0.062062740325927734
+    }
+  ],
+  "errors": []
+}

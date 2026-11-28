@@ -1,0 +1,21 @@
+{
+  "scope": [
+    "strawberry",
+    "koala"
+  ],
+  "changedArtwork": [
+    "svg/koala.svg",
+    "svg/strawberry.svg"
+  ],
+  "originalPngsPreserved": true,
+  "other161SvgPreserved": true,
+  "brandsPreserved": true,
+  "manifestPngAndDefinitionsPreserved": true,
+  "authoringReproduced": true,
+  "archive": {
+    "file": "review/vectors/forgemoji-svg.zip",
+    "bytes": 289311,
+    "entries": 163,
+    "sha256": "083f5493c3050b705a37105e7b70334f8ff6bf29994e48908e91a2cd510ee80c"
+  }
+}

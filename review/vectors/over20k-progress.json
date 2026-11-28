@@ -1,0 +1,1064 @@
+{
+  "thresholdBytes": 20000,
+  "baselineAssets": [
+    {
+      "slug": "apple",
+      "bytes": 88049
+    },
+    {
+      "slug": "avocado",
+      "bytes": 128251
+    },
+    {
+      "slug": "banana",
+      "bytes": 109891
+    },
+    {
+      "slug": "bee",
+      "bytes": 123483
+    },
+    {
+      "slug": "beer",
+      "bytes": 26312
+    },
+    {
+      "slug": "burger",
+      "bytes": 132034
+    },
+    {
+      "slug": "cake",
+      "bytes": 188475
+    },
+    {
+      "slug": "camera",
+      "bytes": 125757
+    },
+    {
+      "slug": "cheers",
+      "bytes": 114663
+    },
+    {
+      "slug": "chicken",
+      "bytes": 111260
+    },
+    {
+      "slug": "clap-tone1",
+      "bytes": 121302
+    },
+    {
+      "slug": "clap-tone2",
+      "bytes": 112403
+    },
+    {
+      "slug": "clap-tone3",
+      "bytes": 107905
+    },
+    {
+      "slug": "clap-tone4",
+      "bytes": 104032
+    },
+    {
+      "slug": "clap-tone5",
+      "bytes": 101524
+    },
+    {
+      "slug": "clap",
+      "bytes": 114744
+    },
+    {
+      "slug": "coffee",
+      "bytes": 91303
+    },
+    {
+      "slug": "cookie",
+      "bytes": 234007
+    },
+    {
+      "slug": "cow",
+      "bytes": 100049
+    },
+    {
+      "slug": "doughnut",
+      "bytes": 149612
+    },
+    {
+      "slug": "duck",
+      "bytes": 99236
+    },
+    {
+      "slug": "football",
+      "bytes": 124502
+    },
+    {
+      "slug": "fries",
+      "bytes": 151058
+    },
+    {
+      "slug": "fs-forgesworn",
+      "bytes": 249987
+    },
+    {
+      "slug": "gamepad",
+      "bytes": 88930
+    },
+    {
+      "slug": "ice-cream",
+      "bytes": 112716
+    },
+    {
+      "slug": "jumping-spider",
+      "bytes": 769634
+    },
+    {
+      "slug": "key",
+      "bytes": 97057
+    },
+    {
+      "slug": "lemon",
+      "bytes": 142802
+    },
+    {
+      "slug": "love",
+      "bytes": 20815
+    },
+    {
+      "slug": "octopus",
+      "bytes": 111838
+    },
+    {
+      "slug": "peace-tone1",
+      "bytes": 97719
+    },
+    {
+      "slug": "peace-tone2",
+      "bytes": 93119
+    },
+    {
+      "slug": "peace-tone3",
+      "bytes": 90808
+    },
+    {
+      "slug": "peace-tone4",
+      "bytes": 86493
+    },
+    {
+      "slug": "peace-tone5",
+      "bytes": 82810
+    },
+    {
+      "slug": "peace",
+      "bytes": 97974
+    },
+    {
+      "slug": "pizza",
+      "bytes": 197456
+    },
+    {
+      "slug": "pleading",
+      "bytes": 22102
+    },
+    {
+      "slug": "popcorn",
+      "bytes": 230784
+    },
+    {
+      "slug": "rocket",
+      "bytes": 128282
+    },
+    {
+      "slug": "rolling-laughter",
+      "bytes": 22207
+    },
+    {
+      "slug": "rose",
+      "bytes": 179066
+    },
+    {
+      "slug": "star",
+      "bytes": 81269
+    },
+    {
+      "slug": "strawberry",
+      "bytes": 200177
+    },
+    {
+      "slug": "sunflower",
+      "bytes": 41806
+    },
+    {
+      "slug": "tears-of-joy",
+      "bytes": 22562
+    },
+    {
+      "slug": "thanks-tone1",
+      "bytes": 108571
+    },
+    {
+      "slug": "thanks-tone2",
+      "bytes": 108892
+    },
+    {
+      "slug": "thanks-tone3",
+      "bytes": 107975
+    },
+    {
+      "slug": "thanks-tone4",
+      "bytes": 103701
+    },
+    {
+      "slug": "thanks-tone5",
+      "bytes": 99489
+    },
+    {
+      "slug": "thanks",
+      "bytes": 107973
+    },
+    {
+      "slug": "thumbs-down-tone1",
+      "bytes": 83989
+    },
+    {
+      "slug": "thumbs-down-tone2",
+      "bytes": 82693
+    },
+    {
+      "slug": "thumbs-down-tone3",
+      "bytes": 79263
+    },
+    {
+      "slug": "thumbs-down-tone4",
+      "bytes": 75864
+    },
+    {
+      "slug": "thumbs-down-tone5",
+      "bytes": 72460
+    },
+    {
+      "slug": "thumbs-down",
+      "bytes": 83976
+    },
+    {
+      "slug": "thumbs-up-tone1",
+      "bytes": 82232
+    },
+    {
+      "slug": "thumbs-up-tone2",
+      "bytes": 81329
+    },
+    {
+      "slug": "thumbs-up-tone3",
+      "bytes": 77325
+    },
+    {
+      "slug": "thumbs-up-tone4",
+      "bytes": 73209
+    },
+    {
+      "slug": "thumbs-up-tone5",
+      "bytes": 70437
+    },
+    {
+      "slug": "thumbs-up",
+      "bytes": 85622
+    },
+    {
+      "slug": "trophy",
+      "bytes": 122225
+    },
+    {
+      "slug": "turtle",
+      "bytes": 104862
+    },
+    {
+      "slug": "watermelon",
+      "bytes": 102515
+    },
+    {
+      "slug": "wave-tone1",
+      "bytes": 115757
+    },
+    {
+      "slug": "wave-tone2",
+      "bytes": 115444
+    },
+    {
+      "slug": "wave-tone3",
+      "bytes": 115864
+    },
+    {
+      "slug": "wave-tone4",
+      "bytes": 105310
+    },
+    {
+      "slug": "wave-tone5",
+      "bytes": 102614
+    },
+    {
+      "slug": "wave",
+      "bytes": 115227
+    },
+    {
+      "slug": "whale",
+      "bytes": 102449
+    }
+  ],
+  "rebuilt": [
+    {
+      "slug": "apple",
+      "beforeBytes": 88049,
+      "bytes": 3835,
+      "gzipBytes": 1228,
+      "svgSha256": "2ef3c974843f17e140865c61825a8607e6ec102dd52d8c32c274891de3fc9c18",
+      "review": "apple-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "avocado",
+      "beforeBytes": 128251,
+      "bytes": 3615,
+      "gzipBytes": 1222,
+      "svgSha256": "a927f695f49d4606f77d4320c2c6e42bf58d53c3fab2506354b084fcc81e41fe",
+      "review": "avocado-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "banana",
+      "beforeBytes": 109891,
+      "bytes": 2838,
+      "gzipBytes": 1017,
+      "svgSha256": "1fb274a381d611c5b9b7c2b20603e2ebe2089d21b104c375311be60b41a8a6b0",
+      "review": "banana-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "bee",
+      "beforeBytes": 123483,
+      "bytes": 4340,
+      "gzipBytes": 1253,
+      "svgSha256": "04aeab5c7eb205ef5ceb57a381642aa346c871d7d446d2b1ac59a86c2c30338b",
+      "review": "bee-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "beer",
+      "beforeBytes": 26312,
+      "bytes": 8858,
+      "gzipBytes": 1776,
+      "svgSha256": "66400d4f90585bfea70d19c4f5b6c6bf658f0977052171fe226ec2a232bd13ae",
+      "review": "beer-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "burger",
+      "beforeBytes": 132034,
+      "bytes": 10491,
+      "gzipBytes": 2069,
+      "svgSha256": "28465e35512ad013b389b65aba9f58a709d25d24ceff7a19042fd193bd70635f",
+      "review": "burger-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "cake",
+      "beforeBytes": 188475,
+      "bytes": 12468,
+      "gzipBytes": 2239,
+      "svgSha256": "6920a6616b864e68204ddd2ba4323ee5b7487e93d20a9925daeb206e0d6c5ef8",
+      "review": "cake-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "camera",
+      "beforeBytes": 125757,
+      "bytes": 4557,
+      "gzipBytes": 1332,
+      "svgSha256": "b3e7ae2b0b1d34643e4acded15305942f7a31b50ff222f2e2f476ac2981b8104",
+      "review": "camera-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "cheers",
+      "beforeBytes": 114663,
+      "bytes": 7452,
+      "gzipBytes": 1666,
+      "svgSha256": "6b3ab92ce6dfaa970909b6626688bf8a33024b2f4cd7cc6708b89743ed429b05",
+      "review": "cheers-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "chicken",
+      "beforeBytes": 111260,
+      "bytes": 3738,
+      "gzipBytes": 1092,
+      "svgSha256": "2c28c73138c6a8144c432228d7736b060da254ce1007c6234e0ffbf3acde011f",
+      "review": "chicken-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "clap",
+      "beforeBytes": 114744,
+      "bytes": 3979,
+      "gzipBytes": 1118,
+      "svgSha256": "499ee1852c9cff926a42bbee62f932c816bf4150b1061b26730f6d957ccd9619",
+      "review": "clap-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "clap-tone1",
+      "beforeBytes": 121302,
+      "bytes": 4526,
+      "gzipBytes": 1311,
+      "svgSha256": "07302199d7bcf3a9f870b6ed8ba98f84b04c298af190f1736a95a528b978d1cd",
+      "review": "clap-tone1-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "clap-tone2",
+      "beforeBytes": 112403,
+      "bytes": 4242,
+      "gzipBytes": 1223,
+      "svgSha256": "9ba02802cd0fd71dfa7b320bdba7bd29c5a2bf4cca433e3719a8ef39e0eb732f",
+      "review": "clap-tone2-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "clap-tone3",
+      "beforeBytes": 107905,
+      "bytes": 4260,
+      "gzipBytes": 1228,
+      "svgSha256": "6b8abf37ba26ad36ded93811e2d8494d68ba1af36f88d645390411ff92a4ead1",
+      "review": "clap-tone3-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "clap-tone4",
+      "beforeBytes": 104032,
+      "bytes": 4287,
+      "gzipBytes": 1243,
+      "svgSha256": "32f51ebed584770e45bcf2c550b9ddc99223aa40381a8f3e91ce0da7b6f73174",
+      "review": "clap-tone4-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "clap-tone5",
+      "beforeBytes": 101524,
+      "bytes": 4016,
+      "gzipBytes": 1140,
+      "svgSha256": "154591ee5f51d75691c78ab783b2df0dd7e68a1566e22796a24b3088cdce0c17",
+      "review": "clap-tone5-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "coffee",
+      "beforeBytes": 91303,
+      "bytes": 3322,
+      "gzipBytes": 1122,
+      "svgSha256": "d1a6b867cc3c04c9fc5a23e4b76c6be82ee570d068c7eec1564125c1a1ab5727",
+      "review": "coffee-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "cookie",
+      "beforeBytes": 234007,
+      "bytes": 11976,
+      "gzipBytes": 2138,
+      "svgSha256": "55c35ec8b118933f42c8407cff54654861919636c5c1338057356845ea0168c5",
+      "review": "cookie-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "cow",
+      "beforeBytes": 100049,
+      "bytes": 4263,
+      "gzipBytes": 1287,
+      "svgSha256": "f5277a8d43b1555d20e19b35658c5e564e9a453698c53549cf5b903765fe8559",
+      "review": "cow-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "doughnut",
+      "beforeBytes": 149612,
+      "bytes": 8587,
+      "gzipBytes": 1447,
+      "svgSha256": "aeb0074e2896f4292bb96025f1701a70252bb6d670f2673356fa4827472bc5cd",
+      "review": "doughnut-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "duck",
+      "beforeBytes": 99236,
+      "bytes": 4748,
+      "gzipBytes": 1310,
+      "svgSha256": "94b5af677a73ec418c1dd30a82b085a399933848363525ea7662fcea16a726de",
+      "review": "duck-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "football",
+      "beforeBytes": 124502,
+      "bytes": 3857,
+      "gzipBytes": 936,
+      "svgSha256": "2a9f970719f78aba7b46808fbf99d61b41f54feaa0911da5e900abaa1b134f35",
+      "review": "football-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "fries",
+      "beforeBytes": 151058,
+      "bytes": 5594,
+      "gzipBytes": 1423,
+      "svgSha256": "d95a25b5028f82a2a1853e94f3f332e7edb755858465f9007def6cac50337be7",
+      "review": "fries-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "fs-forgesworn",
+      "beforeBytes": 249987,
+      "bytes": 3968,
+      "gzipBytes": 1100,
+      "svgSha256": "14acfbdd4458972b600b98c18f4dc01c08b35b11e2ee71c461d8a4889be26d88",
+      "review": "fs-forgesworn-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "gamepad",
+      "beforeBytes": 88930,
+      "bytes": 4652,
+      "gzipBytes": 1251,
+      "svgSha256": "3e839b71221155175d0f31d89c15f963e5c4d60224bda2cf06b19d13305f0a65",
+      "review": "gamepad-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "ice-cream",
+      "beforeBytes": 112716,
+      "bytes": 6677,
+      "gzipBytes": 1305,
+      "svgSha256": "4c440f9245d4db909116355c86b2c084edf70aa95912fc313673e661f2612e8e",
+      "review": "ice-cream-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "jumping-spider",
+      "beforeBytes": 769634,
+      "bytes": 77536,
+      "gzipBytes": 25718,
+      "svgSha256": "139d6bf4afb2794f65f1d5544047a4f3b75a6fadfe632a499b2a158d5e9ae268",
+      "review": "jumping-spider-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "key",
+      "beforeBytes": 97057,
+      "bytes": 2763,
+      "gzipBytes": 996,
+      "svgSha256": "b4a3317db4b93f3f59a773c81fc57dbf57144f0f6e727118e63b809c2e169312",
+      "review": "key-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "lemon",
+      "beforeBytes": 142802,
+      "bytes": 4773,
+      "gzipBytes": 1352,
+      "svgSha256": "af2a75bc5c8fead32430179f741f9c66ae732913e42ac2a120e852b8a56497ee",
+      "review": "lemon-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "love",
+      "beforeBytes": 20815,
+      "bytes": 4392,
+      "gzipBytes": 1091,
+      "svgSha256": "e42713561dd172aa44b19d1f0ffd993800d3592b9ce02876ee210eeff78c509f",
+      "review": "love-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "octopus",
+      "beforeBytes": 111838,
+      "bytes": 3414,
+      "gzipBytes": 1097,
+      "svgSha256": "ec4a465b5b22df0f5b6491de1e78e96235e49a37ba0de310693dc228903f8435",
+      "review": "octopus-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "peace",
+      "beforeBytes": 97974,
+      "bytes": 3107,
+      "gzipBytes": 920,
+      "svgSha256": "bc34afbfc85399a28986a692a4ca5b03cce5755bbbcc67148f85c00ef3148426",
+      "review": "peace-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "peace-tone1",
+      "beforeBytes": 97719,
+      "bytes": 3122,
+      "gzipBytes": 936,
+      "svgSha256": "f7be54d78c449dd4f7de108d89ddf6f03556827fca90a42c6762993bbdbe426c",
+      "review": "peace-tone1-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "peace-tone2",
+      "beforeBytes": 93119,
+      "bytes": 3122,
+      "gzipBytes": 936,
+      "svgSha256": "ad139eafe7237cdbeadc58b9ce3fe5e9273f0fc5e2cd773234bd19d3df8302fe",
+      "review": "peace-tone2-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "peace-tone3",
+      "beforeBytes": 90808,
+      "bytes": 3122,
+      "gzipBytes": 935,
+      "svgSha256": "3649639b5dd35a2171d558edbd04c68aa9381cb80dfcf2b24877f0724b561c28",
+      "review": "peace-tone3-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "peace-tone4",
+      "beforeBytes": 86493,
+      "bytes": 3122,
+      "gzipBytes": 936,
+      "svgSha256": "3cf88c7a42fbf101d19ad9aeefc344a64a5c479cb8cf404aea19a9f358c92a9a",
+      "review": "peace-tone4-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "peace-tone5",
+      "beforeBytes": 82810,
+      "bytes": 3122,
+      "gzipBytes": 936,
+      "svgSha256": "1b706ee01dd74942ed34cc2fc71971b3105682506efbd41d7d89190a96f6ca6c",
+      "review": "peace-tone5-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "pizza",
+      "beforeBytes": 197456,
+      "bytes": 11271,
+      "gzipBytes": 2480,
+      "svgSha256": "b75d7f668640714534d9e489f6c7a0c6b51e146f7631e2a97ebb3df2c3e15fb6",
+      "review": "pizza-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "pleading",
+      "beforeBytes": 22102,
+      "bytes": 3412,
+      "gzipBytes": 977,
+      "svgSha256": "681edb293144e5e0753bfbdadfd34c28dbca1866a9bf047ea9d9c3e06f402a06",
+      "review": "pleading-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "popcorn",
+      "beforeBytes": 230784,
+      "bytes": 6326,
+      "gzipBytes": 1248,
+      "svgSha256": "224236e91885e2112f368738c6a97fac1e0a172ae0fe9603ca1d65ff8fd8f874",
+      "review": "popcorn-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "rocket",
+      "beforeBytes": 128282,
+      "bytes": 5020,
+      "gzipBytes": 1300,
+      "svgSha256": "ee98857470e525451bb506cb23e8ea87036c6917aed5053d0d99c7688d31c8a9",
+      "review": "rocket-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "rolling-laughter",
+      "beforeBytes": 22207,
+      "bytes": 4006,
+      "gzipBytes": 1135,
+      "svgSha256": "c776e5c3c4a9366459fc85ff76d8172b857bb6606715babc012774a3fe3152e7",
+      "review": "rolling-laughter-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "rose",
+      "beforeBytes": 179066,
+      "bytes": 4035,
+      "gzipBytes": 1311,
+      "svgSha256": "2a53a7db3809adb6f30dea3e79c4ddfc651faa04ddeee125adb71e711e170b0f",
+      "review": "rose-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "star",
+      "beforeBytes": 81269,
+      "bytes": 1792,
+      "gzipBytes": 757,
+      "svgSha256": "ffcc368b0cae5d8bbb1b0e8a96c502e738fd222f340577221b8d2b61f0175d6d",
+      "review": "star-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "strawberry",
+      "beforeBytes": 200177,
+      "bytes": 7834,
+      "gzipBytes": 1410,
+      "svgSha256": "7bc1dbc8dcd45dfea1b1e0110e9f5bf16b41ab987671e23a686e6cfa52fb8b0a",
+      "review": "strawberry-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "sunflower",
+      "beforeBytes": 41806,
+      "bytes": 13560,
+      "gzipBytes": 2618,
+      "svgSha256": "d117072059e64ff4dcafecf883ba556e1c15ca6fb249d11a109a1b23679dc210",
+      "review": "sunflower-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "tears-of-joy",
+      "beforeBytes": 22562,
+      "bytes": 4198,
+      "gzipBytes": 1163,
+      "svgSha256": "dc72d5715d389a7d13d85a5865ac3c9eb5c5d1be1e5ddc9d1d47f7379a214ba0",
+      "review": "tears-of-joy-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thanks",
+      "beforeBytes": 107973,
+      "bytes": 3843,
+      "gzipBytes": 981,
+      "svgSha256": "360955fffa37ed2527ce9b00b95b50ae8219271243bb02b4a8303cdf61d1be9d",
+      "review": "thanks-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thanks-tone1",
+      "beforeBytes": 108571,
+      "bytes": 3858,
+      "gzipBytes": 994,
+      "svgSha256": "632df22136e4be1ccc8863bcdd3303778d4b9c010c92f16e4d9ebcdebc7de012",
+      "review": "thanks-tone1-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thanks-tone2",
+      "beforeBytes": 108892,
+      "bytes": 3858,
+      "gzipBytes": 993,
+      "svgSha256": "f46796af94e15e727abc02c2d0b43d8dfd2207cd88d899818a326146eeff3b35",
+      "review": "thanks-tone2-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thanks-tone3",
+      "beforeBytes": 107975,
+      "bytes": 3858,
+      "gzipBytes": 994,
+      "svgSha256": "83ae74327c8e82b3c8a4b428b873029f98ba29e5296b95c325f229267d3ff983",
+      "review": "thanks-tone3-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thanks-tone4",
+      "beforeBytes": 103701,
+      "bytes": 3858,
+      "gzipBytes": 994,
+      "svgSha256": "9e045c46c3f82d255dc7966cdf11b54d9e88431e13b092380d59fa1c16138cc9",
+      "review": "thanks-tone4-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thanks-tone5",
+      "beforeBytes": 99489,
+      "bytes": 3858,
+      "gzipBytes": 992,
+      "svgSha256": "3f3d74d0174ebb6d2c3216051935080fdcc973f17f69a3abb06da51ac302404e",
+      "review": "thanks-tone5-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-down",
+      "beforeBytes": 83976,
+      "bytes": 2994,
+      "gzipBytes": 974,
+      "svgSha256": "c86c6c7620085736f5e7e08e5abe1b445cec24d8c96965445e19253fd646906e",
+      "review": "thumbs-down-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-down-tone1",
+      "beforeBytes": 83989,
+      "bytes": 3009,
+      "gzipBytes": 988,
+      "svgSha256": "5101a92aa695bf5602e60be2231d70ca88fa959c2b7f4b3c1e91f827f7714575",
+      "review": "thumbs-down-tone1-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-down-tone2",
+      "beforeBytes": 82693,
+      "bytes": 3009,
+      "gzipBytes": 987,
+      "svgSha256": "eb0546e1c6d6175108adaf81742ab71bc29d2e307ea4ee5697ac240a3a629323",
+      "review": "thumbs-down-tone2-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-down-tone3",
+      "beforeBytes": 79263,
+      "bytes": 3009,
+      "gzipBytes": 987,
+      "svgSha256": "e7f27217cdf4b8e7d1757b29a028033784fba4b1f87cf6981ccda19a29accef2",
+      "review": "thumbs-down-tone3-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-down-tone4",
+      "beforeBytes": 75864,
+      "bytes": 3009,
+      "gzipBytes": 989,
+      "svgSha256": "acb7b3b6def9615982c17a534f09a70a5999dac5fabc37786ad099f7c0362aa6",
+      "review": "thumbs-down-tone4-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-down-tone5",
+      "beforeBytes": 72460,
+      "bytes": 3009,
+      "gzipBytes": 987,
+      "svgSha256": "a0c76e7dac0eae70fd6c5af83888f7f84b4acbe5122eb85a7cdabd92210ab590",
+      "review": "thumbs-down-tone5-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-up",
+      "beforeBytes": 85622,
+      "bytes": 2939,
+      "gzipBytes": 967,
+      "svgSha256": "c920f4296bb0de2c71a98c4520007e9dd67d517af851d0eb50567f3fc13a04e8",
+      "review": "thumbs-up-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-up-tone1",
+      "beforeBytes": 82232,
+      "bytes": 2954,
+      "gzipBytes": 979,
+      "svgSha256": "d2d3ee3117b7dec41838415cad8ea8b1cea62fd0c0922542cdd6cd207288f544",
+      "review": "thumbs-up-tone1-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-up-tone2",
+      "beforeBytes": 81329,
+      "bytes": 2954,
+      "gzipBytes": 980,
+      "svgSha256": "bfedb7adb6a6da3786f25168da9f0a29cd1e7714f16a9c2d8f5e0886edc56608",
+      "review": "thumbs-up-tone2-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-up-tone3",
+      "beforeBytes": 77325,
+      "bytes": 2954,
+      "gzipBytes": 982,
+      "svgSha256": "05d2f98d2ff4346aee9c51e5130ab6a202c263cf7084fdb3ebd6a51d52685537",
+      "review": "thumbs-up-tone3-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-up-tone4",
+      "beforeBytes": 73209,
+      "bytes": 2954,
+      "gzipBytes": 980,
+      "svgSha256": "ef5903f2a06c2e4807b3ab97d1247942010514de231e53dac2d62f3feabe753e",
+      "review": "thumbs-up-tone4-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "thumbs-up-tone5",
+      "beforeBytes": 70437,
+      "bytes": 2954,
+      "gzipBytes": 981,
+      "svgSha256": "d83810ba44166c928e916095ec4055f792d6f40175ca0b7d02e987fe136b13b4",
+      "review": "thumbs-up-tone5-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "trophy",
+      "beforeBytes": 122225,
+      "bytes": 4328,
+      "gzipBytes": 1392,
+      "svgSha256": "2bc544df5065d27805aa41476c15bbbd9de2ce14daf07af4d79540069107dd45",
+      "review": "trophy-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "turtle",
+      "beforeBytes": 104862,
+      "bytes": 4254,
+      "gzipBytes": 1291,
+      "svgSha256": "64de22a995eae694648dc774febd874cc3ba5ba802f3f3ff9dbf5d5969b66d8f",
+      "review": "turtle-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "watermelon",
+      "beforeBytes": 102515,
+      "bytes": 4633,
+      "gzipBytes": 1539,
+      "svgSha256": "a7155c912bc0b4188a412f8592bce506a954dd4bc386ac72c278f3bcb7d9c6b2",
+      "review": "watermelon-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "wave",
+      "beforeBytes": 115227,
+      "bytes": 4494,
+      "gzipBytes": 976,
+      "svgSha256": "6585abc8827ff76be45eae6e8377932f1c5d1fdbbe81d88dc064e7b9f89f9b1e",
+      "review": "wave-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "wave-tone1",
+      "beforeBytes": 115757,
+      "bytes": 4509,
+      "gzipBytes": 990,
+      "svgSha256": "9166acf30e9646b42dd2ac4ca167a779b8393a1faf8f17f08f77ca8bab2d5614",
+      "review": "wave-tone1-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "wave-tone2",
+      "beforeBytes": 115444,
+      "bytes": 4509,
+      "gzipBytes": 992,
+      "svgSha256": "44e39233a3afb16dedecf336376aa6f9679ec29c089cb381c697df353b0e08c4",
+      "review": "wave-tone2-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "wave-tone3",
+      "beforeBytes": 115864,
+      "bytes": 4509,
+      "gzipBytes": 992,
+      "svgSha256": "0df72ed3cd2527384230d8cf27ae3b7e8848bf90b193afaffeefdf1c89e27066",
+      "review": "wave-tone3-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "wave-tone4",
+      "beforeBytes": 105310,
+      "bytes": 4509,
+      "gzipBytes": 992,
+      "svgSha256": "9a695b9d347d24729dbaa2b31e2bfdfceac8224b04875bec681c6ded99945c0d",
+      "review": "wave-tone4-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "wave-tone5",
+      "beforeBytes": 102614,
+      "bytes": 4509,
+      "gzipBytes": 992,
+      "svgSha256": "fc30b7973ee4ba849ebaffc7bd355cbaefa30adbda3e0f35335c02f2759a277c",
+      "review": "wave-tone5-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    },
+    {
+      "slug": "whale",
+      "beforeBytes": 102449,
+      "bytes": 3772,
+      "gzipBytes": 1143,
+      "svgSha256": "f52247b23576603bebfe1102413833d01168d0515c74a6ff955967a35b8df250",
+      "review": "whale-compact/comparison.html",
+      "checks": "Native margin and reference checks; Chrome 32/64/192/512/1024; light/dark inspection; package tests passed.",
+      "ownerApproved": false
+    }
+  ],
+  "remaining": [],
+  "preservation": "All original PNG and 88 unrelated SVG hashes match the saved baseline.",
+  "photographicException": {
+    "slug": "jumping-spider",
+    "bytes": 77536,
+    "note": "Native interpretation with bounded reference-fitted fur curves and material fields; fine fibres and eye-scene reflections remain approximate."
+  }
+}

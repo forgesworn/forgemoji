@@ -1,0 +1,575 @@
+{
+  "reference": {
+    "file": "reference.png",
+    "width": 192,
+    "height": 192,
+    "sha256": "30b3f3ce69cd7fa4f2ed3885f82125e0519b1aad6a87c648e5efb915e3d159b0"
+  },
+  "candidate": {
+    "bytes": 4509,
+    "gzipBytes": 990,
+    "sha256": "9166acf30e9646b42dd2ac4ca167a779b8393a1faf8f17f08f77ca8bab2d5614",
+    "viewBox": [
+      0.0,
+      0.0,
+      192.0,
+      192.0
+    ],
+    "paths": 17,
+    "pathCommands": 82,
+    "pathNumbers": 552,
+    "gradients": 3,
+    "stops": 8,
+    "filters": 2,
+    "uses": 0,
+    "shapeElements": 18,
+    "filterPrimitives": 6,
+    "clipPaths": 5,
+    "masks": 0,
+    "warnings": []
+  },
+  "previous": {
+    "bytes": 115757,
+    "gzipBytes": 16532,
+    "sha256": "6dd1eefab429669a59c7b0674559c30aa0189cd7bc72c49a68a17de69a41262d",
+    "viewBox": [
+      0.0,
+      0.0,
+      192.0,
+      192.0
+    ],
+    "paths": 178,
+    "pathCommands": 953,
+    "pathNumbers": 2979,
+    "gradients": 89,
+    "stops": 1926,
+    "filters": 0,
+    "uses": 0,
+    "shapeElements": 178,
+    "filterPrimitives": 0,
+    "clipPaths": 1,
+    "masks": 2,
+    "warnings": []
+  },
+  "unoptimised": {
+    "bytes": 6105,
+    "gzipBytes": 1182,
+    "sha256": "e3f76ff21a267095a79a36ec5d687311595c4f0247bbbb22cc76591bcda8c1bd",
+    "viewBox": [
+      0.0,
+      0.0,
+      192.0,
+      192.0
+    ],
+    "paths": 20,
+    "pathCommands": 148,
+    "pathNumbers": 552,
+    "gradients": 6,
+    "stops": 18,
+    "filters": 3,
+    "uses": 0,
+    "shapeElements": 21,
+    "filterPrimitives": 11,
+    "clipPaths": 5,
+    "masks": 0,
+    "warnings": []
+  },
+  "renders": [
+    {
+      "longEdge": 24,
+      "width": 24,
+      "height": 24,
+      "visiblePixels": 327,
+      "alphaBounds": [
+        1,
+        1,
+        23,
+        23
+      ],
+      "referenceAlphaBounds": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "referenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 19.441,
+          "white": 13.3154
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 19.441,
+        "foregroundPixels": 347,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 31.8079,
+          "white": 21.7147
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 31.8079,
+        "maxAbsoluteChannelError": 255,
+        "alphaMeanAbsoluteError": 20.9497,
+        "alphaMaxAbsoluteError": 255,
+        "silhouetteIoUAtAlpha128": 0.87
+      },
+      "transparentPaddingWholePixelsChecked": [
+        1,
+        1
+      ],
+      "previousReferenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 3.1227,
+          "white": 3.4549
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 3.4549,
+        "foregroundPixels": 323,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 5.1176,
+          "white": 5.6244
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 5.6244,
+        "maxAbsoluteChannelError": 33,
+        "alphaMeanAbsoluteError": 2.6667,
+        "alphaMaxAbsoluteError": 24,
+        "silhouetteIoUAtAlpha128": 0.996403
+      },
+      "compactionComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 0.0017,
+          "white": 0.0017
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 0.0017,
+        "foregroundPixels": 327,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 0.0031,
+          "white": 0.0031
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 0.0031,
+        "maxAbsoluteChannelError": 1,
+        "alphaMeanAbsoluteError": 0.0,
+        "alphaMaxAbsoluteError": 0,
+        "silhouetteIoUAtAlpha128": 1.0
+      }
+    },
+    {
+      "longEdge": 32,
+      "width": 32,
+      "height": 32,
+      "visiblePixels": 552,
+      "alphaBounds": [
+        1,
+        2,
+        30,
+        31
+      ],
+      "referenceAlphaBounds": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "referenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 20.096,
+          "white": 13.6934
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 20.096,
+        "foregroundPixels": 591,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 34.3277,
+          "white": 23.2555
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 34.3277,
+        "maxAbsoluteChannelError": 255,
+        "alphaMeanAbsoluteError": 21.4033,
+        "alphaMaxAbsoluteError": 255,
+        "silhouetteIoUAtAlpha128": 0.828729
+      },
+      "transparentPaddingWholePixelsChecked": [
+        1,
+        1
+      ],
+      "previousReferenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 2.486,
+          "white": 2.6758
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 2.6758,
+        "foregroundPixels": 557,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 4.1209,
+          "white": 4.4393
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 4.4393,
+        "maxAbsoluteChannelError": 36,
+        "alphaMeanAbsoluteError": 2.7842,
+        "alphaMaxAbsoluteError": 36,
+        "silhouetteIoUAtAlpha128": 0.989775
+      },
+      "compactionComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 0.001,
+          "white": 0.0029
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 0.0029,
+        "foregroundPixels": 552,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 0.0018,
+          "white": 0.0054
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 0.0054,
+        "maxAbsoluteChannelError": 2,
+        "alphaMeanAbsoluteError": 0.002,
+        "alphaMaxAbsoluteError": 1,
+        "silhouetteIoUAtAlpha128": 1.0
+      }
+    },
+    {
+      "longEdge": 64,
+      "width": 64,
+      "height": 64,
+      "visiblePixels": 2092,
+      "alphaBounds": [
+        2,
+        4,
+        60,
+        61
+      ],
+      "referenceAlphaBounds": [
+        1,
+        2,
+        63,
+        62
+      ],
+      "referenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 20.7497,
+          "white": 14.8879
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 20.7497,
+        "foregroundPixels": 2255,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 37.3967,
+          "white": 26.7987
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 37.3967,
+        "maxAbsoluteChannelError": 255,
+        "alphaMeanAbsoluteError": 22.304,
+        "alphaMaxAbsoluteError": 255,
+        "silhouetteIoUAtAlpha128": 0.830005
+      },
+      "transparentPaddingWholePixelsChecked": [
+        2,
+        2
+      ],
+      "previousReferenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 2.2612,
+          "white": 2.6994
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 2.6994,
+        "foregroundPixels": 2106,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 4.0725,
+          "white": 4.9441
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 4.9441,
+        "maxAbsoluteChannelError": 69,
+        "alphaMeanAbsoluteError": 3.4028,
+        "alphaMaxAbsoluteError": 61,
+        "silhouetteIoUAtAlpha128": 0.988253
+      },
+      "compactionComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 0.0011,
+          "white": 0.0017
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 0.0017,
+        "foregroundPixels": 2092,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 0.0022,
+          "white": 0.0033
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 0.0033,
+        "maxAbsoluteChannelError": 2,
+        "alphaMeanAbsoluteError": 0.0007,
+        "alphaMaxAbsoluteError": 1,
+        "silhouetteIoUAtAlpha128": 1.0
+      }
+    },
+    {
+      "longEdge": 192,
+      "width": 192,
+      "height": 192,
+      "visiblePixels": 18104,
+      "alphaBounds": [
+        8,
+        12,
+        180,
+        181
+      ],
+      "referenceAlphaBounds": [
+        8,
+        11,
+        184,
+        181
+      ],
+      "referenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 21.0764,
+          "white": 15.76
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 21.0764,
+        "foregroundPixels": 19705,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 39.2388,
+          "white": 29.3619
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 39.2388,
+        "maxAbsoluteChannelError": 255,
+        "alphaMeanAbsoluteError": 22.7711,
+        "alphaMaxAbsoluteError": 255,
+        "silhouetteIoUAtAlpha128": 0.831914
+      },
+      "transparentPaddingWholePixelsChecked": [
+        8,
+        8
+      ],
+      "previousReferenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 3.1472,
+          "white": 3.4682
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 3.4682,
+        "foregroundPixels": 18206,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 6.0374,
+          "white": 6.8163
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 6.8163,
+        "maxAbsoluteChannelError": 141,
+        "alphaMeanAbsoluteError": 4.1177,
+        "alphaMaxAbsoluteError": 139,
+        "silhouetteIoUAtAlpha128": 0.975134
+      },
+      "compactionComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 0.0004,
+          "white": 0.0005
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 0.0005,
+        "foregroundPixels": 18104,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 0.0007,
+          "white": 0.0007
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 0.0007,
+        "maxAbsoluteChannelError": 2,
+        "alphaMeanAbsoluteError": 0.0002,
+        "alphaMaxAbsoluteError": 2,
+        "silhouetteIoUAtAlpha128": 1.0
+      }
+    },
+    {
+      "longEdge": 512,
+      "width": 512,
+      "height": 512,
+      "visiblePixels": 127246,
+      "alphaBounds": [
+        22,
+        33,
+        479,
+        482
+      ],
+      "referenceAlphaBounds": [
+        20,
+        28,
+        492,
+        484
+      ],
+      "referenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 21.3538,
+          "white": 15.756
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 21.3538,
+        "foregroundPixels": 139483,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 39.9358,
+          "white": 29.491
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 39.9358,
+        "maxAbsoluteChannelError": 255,
+        "alphaMeanAbsoluteError": 22.9146,
+        "alphaMaxAbsoluteError": 255,
+        "silhouetteIoUAtAlpha128": 0.831562
+      },
+      "transparentPaddingWholePixelsChecked": [
+        21,
+        21
+      ],
+      "previousReferenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 3.2729,
+          "white": 3.2727
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 3.2729,
+        "foregroundPixels": 129679,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 6.2398,
+          "white": 6.3837
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 6.3837,
+        "maxAbsoluteChannelError": 162,
+        "alphaMeanAbsoluteError": 4.2504,
+        "alphaMaxAbsoluteError": 187,
+        "silhouetteIoUAtAlpha128": 0.969607
+      },
+      "compactionComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 0.0002,
+          "white": 0.0003
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 0.0003,
+        "foregroundPixels": 127246,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 0.0003,
+          "white": 0.0004
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 0.0004,
+        "maxAbsoluteChannelError": 2,
+        "alphaMeanAbsoluteError": 0.0001,
+        "alphaMaxAbsoluteError": 1,
+        "silhouetteIoUAtAlpha128": 1.0
+      }
+    },
+    {
+      "longEdge": 1024,
+      "width": 1024,
+      "height": 1024,
+      "visiblePixels": 507206,
+      "alphaBounds": [
+        45,
+        66,
+        957,
+        963
+      ],
+      "referenceAlphaBounds": [
+        40,
+        56,
+        983,
+        968
+      ],
+      "referenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 21.4233,
+          "white": 15.7556
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 21.4233,
+        "foregroundPixels": 557147,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 40.1271,
+          "white": 29.5354
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 40.1271,
+        "maxAbsoluteChannelError": 255,
+        "alphaMeanAbsoluteError": 22.9673,
+        "alphaMaxAbsoluteError": 255,
+        "silhouetteIoUAtAlpha128": 0.831595
+      },
+      "transparentPaddingWholePixelsChecked": [
+        42,
+        42
+      ],
+      "previousReferenceComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 3.3548,
+          "white": 3.2987
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 3.3548,
+        "foregroundPixels": 518704,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 6.405,
+          "white": 6.4362
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 6.4362,
+        "maxAbsoluteChannelError": 175,
+        "alphaMeanAbsoluteError": 4.3066,
+        "alphaMaxAbsoluteError": 210,
+        "silhouetteIoUAtAlpha128": 0.967406
+      },
+      "compactionComparison": {
+        "meanAbsoluteChannelErrorByBackground": {
+          "black": 0.0001,
+          "white": 0.0001
+        },
+        "maxBackgroundMeanAbsoluteChannelError": 0.0001,
+        "foregroundPixels": 507208,
+        "foregroundMeanAbsoluteChannelErrorByBackground": {
+          "black": 0.0001,
+          "white": 0.0001
+        },
+        "maxBackgroundForegroundMeanAbsoluteChannelError": 0.0001,
+        "maxAbsoluteChannelError": 2,
+        "alphaMeanAbsoluteError": 0.0001,
+        "alphaMaxAbsoluteError": 1,
+        "silhouetteIoUAtAlpha128": 1.0
+      }
+    }
+  ],
+  "renderer": "rsvg-convert version 2.62.3\n\nlibraries used:\n  cairo 1.18.4\n  pango 1.58.2\n  harfbuzz 14.3.1\n  fontconfig 2.18.3",
+  "browserVerification": "Not recorded by this static helper",
+  "ownerAcceptance": "Not recorded by this helper",
+  "note": "Channel errors use 0\u2013255 units. Foreground is the union of alpha >32; silhouette IoU uses alpha >=128. Metrics are diagnostic, not visual acceptance thresholds. Enlarged PNGs add no detail. Inspect actual Chrome separately.",
+  "plainReductionPercent": 96.1,
+  "transparentPaddingChecked": 8,
+  "referenceComparisonNative": {
+    "meanAbsoluteChannelErrorByBackground": {
+      "black": 21.0764,
+      "white": 15.76
+    },
+    "maxBackgroundMeanAbsoluteChannelError": 21.0764,
+    "foregroundPixels": 19705,
+    "foregroundMeanAbsoluteChannelErrorByBackground": {
+      "black": 39.2388,
+      "white": 29.3619
+    },
+    "maxBackgroundForegroundMeanAbsoluteChannelError": 39.2388,
+    "maxAbsoluteChannelError": 255,
+    "alphaMeanAbsoluteError": 22.7711,
+    "alphaMaxAbsoluteError": 255,
+    "silhouetteIoUAtAlpha128": 0.831914
+  },
+  "previousReferenceComparisonNative": {
+    "meanAbsoluteChannelErrorByBackground": {
+      "black": 3.1472,
+      "white": 3.4682
+    },
+    "maxBackgroundMeanAbsoluteChannelError": 3.4682,
+    "foregroundPixels": 18206,
+    "foregroundMeanAbsoluteChannelErrorByBackground": {
+      "black": 6.0374,
+      "white": 6.8163
+    },
+    "maxBackgroundForegroundMeanAbsoluteChannelError": 6.8163,
+    "maxAbsoluteChannelError": 141,
+    "alphaMeanAbsoluteError": 4.1177,
+    "alphaMaxAbsoluteError": 139,
+    "silhouetteIoUAtAlpha128": 0.975134
+  },
+  "compactionComparisonNative": {
+    "meanAbsoluteChannelErrorByBackground": {
+      "black": 0.0004,
+      "white": 0.0005
+    },
+    "maxBackgroundMeanAbsoluteChannelError": 0.0005,
+    "foregroundPixels": 18104,
+    "foregroundMeanAbsoluteChannelErrorByBackground": {
+      "black": 0.0007,
+      "white": 0.0007
+    },
+    "maxBackgroundForegroundMeanAbsoluteChannelError": 0.0007,
+    "maxAbsoluteChannelError": 2,
+    "alphaMeanAbsoluteError": 0.0002,
+    "alphaMaxAbsoluteError": 2,
+    "silhouetteIoUAtAlpha128": 1.0
+  },
+  "optimisationPlainReductionPercent": 26.14
+}
