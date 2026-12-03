@@ -2,6 +2,8 @@
 
 **Familiar emoji. Our own artwork.** Created by **TheCryptoDonkey** for **ForgeSworn**.
 
+**Needs:** A browser or Node.js to read static SVG and PNG files. No network, no account, no money, no Nostr, no Lightning.
+
 An original set of everyday emoji illustrations: recognisable faces, human hands, hearts, animals, food and useful objects. Each image maps to ordinary Unicode, so a thumbs-up message is still `👍`, or `👍🏽` with a chosen human skin tone. No private shortcode protocol is needed.
 
 The first collection contains **124 Unicode emoji or currency symbols (including our orange Donkey, a cute black LittleLeap jumping spider, Bitcoin and the 600 sacred stone), nine ForgeSworn brand shortcodes, and 30 human skin-tone variants**: **163 scalable SVGs and 163 transparent 192×192 PNGs**. All six hand gestures have a yellow default plus five human tones. This is a deliberate everyday selection; it does not cover the entire Unicode emoji standard. Flags and character sticker packs are outside this collection. The ForgeSworn collection contains the existing ForgeSworn, Kindred, KithMoot, MySignet, Vitark, Den, Train, Still and Record marks. Eight retain their existing SVG masters; the ForgeSworn anvil has a vector reconstruction from its PNG master.

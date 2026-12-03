@@ -2,6 +2,8 @@
 
 > Original Unicode emoji artwork for local bundling, with PNG and SVG assets and JavaScript lookup.
 
+Needs: A browser or Node.js to read static SVG and PNG files. No network, no account, no money, no Nostr, no Lightning.
+
 ## Documentation
 
 - [Asset integration](https://github.com/forgesworn/forgemoji/blob/main/README.md): Use the manifest and local assets, and check artwork terms.
