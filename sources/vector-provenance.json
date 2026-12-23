@@ -1639,6 +1639,492 @@
       "strategy": "preserved-owned-vector-master",
       "bytes": 793,
       "materialPaths": 2
+    },
+    {
+      "slug": "facepalm",
+      "emoji": "🤦",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1173,
+      "materialPaths": 9
+    },
+    {
+      "slug": "facepalm-tone1",
+      "emoji": "🤦🏻",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1173,
+      "materialPaths": 9
+    },
+    {
+      "slug": "facepalm-tone2",
+      "emoji": "🤦🏼",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1173,
+      "materialPaths": 9
+    },
+    {
+      "slug": "facepalm-tone3",
+      "emoji": "🤦🏽",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1173,
+      "materialPaths": 9
+    },
+    {
+      "slug": "facepalm-tone4",
+      "emoji": "🤦🏾",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1173,
+      "materialPaths": 9
+    },
+    {
+      "slug": "facepalm-tone5",
+      "emoji": "🤦🏿",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1173,
+      "materialPaths": 9
+    },
+    {
+      "slug": "eyes",
+      "emoji": "👀",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 984,
+      "materialPaths": 12
+    },
+    {
+      "slug": "hundred",
+      "emoji": "💯",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 596,
+      "materialPaths": 2
+    },
+    {
+      "slug": "melting",
+      "emoji": "🫠",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 976,
+      "materialPaths": 9
+    },
+    {
+      "slug": "salute",
+      "emoji": "🫡",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1222,
+      "materialPaths": 13
+    },
+    {
+      "slug": "holding-tears",
+      "emoji": "🥹",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1298,
+      "materialPaths": 14
+    },
+    {
+      "slug": "heart-hands",
+      "emoji": "🫶",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 786,
+      "materialPaths": 4
+    },
+    {
+      "slug": "heart-hands-tone1",
+      "emoji": "🫶🏻",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 786,
+      "materialPaths": 4
+    },
+    {
+      "slug": "heart-hands-tone2",
+      "emoji": "🫶🏼",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 786,
+      "materialPaths": 4
+    },
+    {
+      "slug": "heart-hands-tone3",
+      "emoji": "🫶🏽",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 786,
+      "materialPaths": 4
+    },
+    {
+      "slug": "heart-hands-tone4",
+      "emoji": "🫶🏾",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 786,
+      "materialPaths": 4
+    },
+    {
+      "slug": "heart-hands-tone5",
+      "emoji": "🫶🏿",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 786,
+      "materialPaths": 4
+    },
+    {
+      "slug": "hug",
+      "emoji": "🫂",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 779,
+      "materialPaths": 6
+    },
+    {
+      "slug": "mending-heart",
+      "emoji": "❤️‍🩹",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 747,
+      "materialPaths": 4
+    },
+    {
+      "slug": "exhale",
+      "emoji": "😮‍💨",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1007,
+      "materialPaths": 6
+    },
+    {
+      "slug": "tired",
+      "emoji": "🫩",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1235,
+      "materialPaths": 14
+    },
+    {
+      "slug": "shaking",
+      "emoji": "🫨",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 887,
+      "materialPaths": 6
+    },
+    {
+      "slug": "crossed-fingers",
+      "emoji": "🤞",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 697,
+      "materialPaths": 3
+    },
+    {
+      "slug": "crossed-fingers-tone1",
+      "emoji": "🤞🏻",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 697,
+      "materialPaths": 3
+    },
+    {
+      "slug": "crossed-fingers-tone2",
+      "emoji": "🤞🏼",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 697,
+      "materialPaths": 3
+    },
+    {
+      "slug": "crossed-fingers-tone3",
+      "emoji": "🤞🏽",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 697,
+      "materialPaths": 3
+    },
+    {
+      "slug": "crossed-fingers-tone4",
+      "emoji": "🤞🏾",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 697,
+      "materialPaths": 3
+    },
+    {
+      "slug": "crossed-fingers-tone5",
+      "emoji": "🤞🏿",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 697,
+      "materialPaths": 3
+    },
+    {
+      "slug": "handshake",
+      "emoji": "🤝",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 990,
+      "materialPaths": 7
+    },
+    {
+      "slug": "handshake-tone1",
+      "emoji": "🤝🏻",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 990,
+      "materialPaths": 7
+    },
+    {
+      "slug": "handshake-tone2",
+      "emoji": "🤝🏼",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 990,
+      "materialPaths": 7
+    },
+    {
+      "slug": "handshake-tone3",
+      "emoji": "🤝🏽",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 990,
+      "materialPaths": 7
+    },
+    {
+      "slug": "handshake-tone4",
+      "emoji": "🤝🏾",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 990,
+      "materialPaths": 7
+    },
+    {
+      "slug": "handshake-tone5",
+      "emoji": "🤝🏿",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 990,
+      "materialPaths": 7
+    },
+    {
+      "slug": "raised-hands",
+      "emoji": "🙌",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1029,
+      "materialPaths": 5
+    },
+    {
+      "slug": "raised-hands-tone1",
+      "emoji": "🙌🏻",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1029,
+      "materialPaths": 5
+    },
+    {
+      "slug": "raised-hands-tone2",
+      "emoji": "🙌🏼",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1029,
+      "materialPaths": 5
+    },
+    {
+      "slug": "raised-hands-tone3",
+      "emoji": "🙌🏽",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1029,
+      "materialPaths": 5
+    },
+    {
+      "slug": "raised-hands-tone4",
+      "emoji": "🙌🏾",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1029,
+      "materialPaths": 5
+    },
+    {
+      "slug": "raised-hands-tone5",
+      "emoji": "🙌🏿",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 1029,
+      "materialPaths": 5
+    },
+    {
+      "slug": "cracking",
+      "emoji": "🫫",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 986,
+      "materialPaths": 10
+    },
+    {
+      "slug": "distorted",
+      "emoji": "🫪",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 993,
+      "materialPaths": 11
+    },
+    {
+      "slug": "left-thumb",
+      "emoji": "🫹",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 609,
+      "materialPaths": 2
+    },
+    {
+      "slug": "left-thumb-tone1",
+      "emoji": "🫹🏻",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 609,
+      "materialPaths": 2
+    },
+    {
+      "slug": "left-thumb-tone2",
+      "emoji": "🫹🏼",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 609,
+      "materialPaths": 2
+    },
+    {
+      "slug": "left-thumb-tone3",
+      "emoji": "🫹🏽",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 609,
+      "materialPaths": 2
+    },
+    {
+      "slug": "left-thumb-tone4",
+      "emoji": "🫹🏾",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 609,
+      "materialPaths": 2
+    },
+    {
+      "slug": "left-thumb-tone5",
+      "emoji": "🫹🏿",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 609,
+      "materialPaths": 2
+    },
+    {
+      "slug": "right-thumb",
+      "emoji": "🫺",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 655,
+      "materialPaths": 2
+    },
+    {
+      "slug": "right-thumb-tone1",
+      "emoji": "🫺🏻",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 655,
+      "materialPaths": 2
+    },
+    {
+      "slug": "right-thumb-tone2",
+      "emoji": "🫺🏼",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 655,
+      "materialPaths": 2
+    },
+    {
+      "slug": "right-thumb-tone3",
+      "emoji": "🫺🏽",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 655,
+      "materialPaths": 2
+    },
+    {
+      "slug": "right-thumb-tone4",
+      "emoji": "🫺🏾",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 655,
+      "materialPaths": 2
+    },
+    {
+      "slug": "right-thumb-tone5",
+      "emoji": "🫺🏿",
+      "source": "scripts/chat_vectors.py",
+      "sourceSha256": "e281211e0fbc1b34ef2b1d4b54338ac9384888878e689399cbabdc000e44acba",
+      "strategy": "original-chat-components",
+      "bytes": 655,
+      "materialPaths": 2
     }
   ]
 }

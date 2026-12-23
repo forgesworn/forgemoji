@@ -1,3 +1,4 @@
+import chat from '../sources/chat.json' with { type: 'json' };
 const group = (category, rows) => rows.map(([emoji, slug, title, words = '']) => ({ emoji, slug, title, keywords: [...new Set([title.toLowerCase(), ...words.split(' ').filter(Boolean)])], category, toneable: category === 'Hands' }));
 export const core = [
  ...group('Faces', [
@@ -40,4 +41,4 @@ export const brands=[
 ].map(([name,title,extension])=>({file:`brands/fs-${name.replaceAll('_','-')}.${extension}`,cols:1,rows:1,preserve:true,entries:[{emoji:`:fs_${name}:`,slug:`fs-${name.replaceAll('_','-')}`,title,keywords:[title.toLowerCase(),'forgesworn','brand','logo',...name.split('_')],category:'forgesworn',toneable:false,kind:'custom'}]}));
 // Sunburst's expression rows drifted upward; these measured gutters preserve complete silhouettes.
 export const sheets = [{file:'core.png',cols:6,rows:6,entries:core},{file:'expressions.png',cols:6,rows:5,rowEdges:[0,266,506,742,983,1280],entries:expressions},{file:'nature.png',cols:6,rows:5,entries:nature},{file:'everyday.png',cols:6,rows:5,entries:everyday},{file:'crypto-donkey.png',cols:1,rows:1,entries:mascot},{file:'sacred-stone.png',cols:1,rows:1,entries:sacredStone},{file:'jumping-spider.png',cols:1,rows:1,entries:jumpingSpider},{file:'bitcoin.png',cols:1,rows:1,entries:bitcoin},...brands];
-export const definitions = sheets.flatMap(sheet => sheet.entries);
+export const definitions = [...sheets.flatMap(sheet => sheet.entries), ...chat];

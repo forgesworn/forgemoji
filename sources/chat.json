@@ -1,0 +1,252 @@
+[
+  {
+    "emoji": "🤦",
+    "slug": "facepalm",
+    "title": "Facepalm",
+    "keywords": [
+      "oops",
+      "embarrassed",
+      "face",
+      "palm"
+    ],
+    "category": "Faces",
+    "toneable": true,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "👀",
+    "slug": "eyes",
+    "title": "Eyes",
+    "keywords": [
+      "looking",
+      "watching",
+      "seen"
+    ],
+    "category": "Symbols",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "💯",
+    "slug": "hundred",
+    "title": "Hundred",
+    "keywords": [
+      "100",
+      "perfect",
+      "points",
+      "agree"
+    ],
+    "category": "Symbols",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫠",
+    "slug": "melting",
+    "title": "Melting face",
+    "keywords": [
+      "embarrassed",
+      "awkward",
+      "melt",
+      "hot"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫡",
+    "slug": "salute",
+    "title": "Saluting face",
+    "keywords": [
+      "salute",
+      "respect",
+      "understood"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🥹",
+    "slug": "holding-tears",
+    "title": "Holding back tears",
+    "keywords": [
+      "moved",
+      "emotional",
+      "grateful"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫶",
+    "slug": "heart-hands",
+    "title": "Heart hands",
+    "keywords": [
+      "support",
+      "love",
+      "care"
+    ],
+    "category": "Hands",
+    "toneable": true,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫂",
+    "slug": "hug",
+    "title": "People hugging",
+    "keywords": [
+      "hug",
+      "cuddle",
+      "comfort"
+    ],
+    "category": "Symbols",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "❤️‍🩹",
+    "slug": "mending-heart",
+    "title": "Mending heart",
+    "keywords": [
+      "healing",
+      "care",
+      "recover"
+    ],
+    "category": "Symbols",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "😮‍💨",
+    "slug": "exhale",
+    "title": "Face exhaling",
+    "keywords": [
+      "sigh",
+      "relief",
+      "exhale"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫩",
+    "slug": "tired",
+    "title": "Face with bags under eyes",
+    "keywords": [
+      "exhausted",
+      "tired",
+      "weary"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫨",
+    "slug": "shaking",
+    "title": "Shaking face",
+    "keywords": [
+      "shocked",
+      "vibration"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🤞",
+    "slug": "crossed-fingers",
+    "title": "Crossed fingers",
+    "keywords": [
+      "good",
+      "luck",
+      "hope",
+      "fingers",
+      "crossed"
+    ],
+    "category": "Hands",
+    "toneable": true,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🤝",
+    "slug": "handshake",
+    "title": "Handshake",
+    "keywords": [
+      "deal",
+      "agreement"
+    ],
+    "category": "Hands",
+    "toneable": true,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🙌",
+    "slug": "raised-hands",
+    "title": "Raising hands",
+    "keywords": [
+      "hooray",
+      "celebrate",
+      "praise"
+    ],
+    "category": "Hands",
+    "toneable": true,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫫",
+    "slug": "cracking",
+    "title": "Cracking face",
+    "keywords": [
+      "crumbling",
+      "stress",
+      "cracking"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫪",
+    "slug": "distorted",
+    "title": "Distorted face",
+    "keywords": [
+      "anxious",
+      "panic",
+      "distorted"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫹",
+    "slug": "left-thumb",
+    "title": "Leftwards thumb sign",
+    "keywords": [
+      "left",
+      "point",
+      "this"
+    ],
+    "category": "Hands",
+    "toneable": true,
+    "source": "chat-vectors"
+  },
+  {
+    "emoji": "🫺",
+    "slug": "right-thumb",
+    "title": "Rightwards thumb sign",
+    "keywords": [
+      "right",
+      "point",
+      "that"
+    ],
+    "category": "Hands",
+    "toneable": true,
+    "source": "chat-vectors"
+  }
+]
