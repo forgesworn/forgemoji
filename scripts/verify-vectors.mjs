@@ -118,7 +118,7 @@ try {
     page.on('request',r=>{if(/^https?:/.test(r.url()))evidence.externalRequests.push(r.url())});
     const decode=()=>page.evaluate(()=>Promise.all([...document.querySelectorAll('main img')].map(img=>{img.loading='eager';return img.decode()})));
     await page.goto(new URL('vector-review.html',root).href);
-    assert.equal(await page.locator('.tile').count(),163);
+    assert.equal(await page.locator('.tile').count(),manifest.artwork.length);
     await decode();
     await page.locator('#view').click();
     for(const category of [...new Set(manifest.definitions.map(d=>d.category))]) {
@@ -130,7 +130,7 @@ try {
     await page.selectOption('#category','Hands');
     for(let tone=0;tone<=5;tone++) {
       await page.selectOption('#tone',String(tone));await decode();
-      assert.equal(await page.locator('.tile').count(),6);
+      assert.equal(await page.locator('.tile').count(),manifest.definitions.filter(d => d.category === "Hands").length);
       evidence.handTones.push(tone);
     }
     await page.selectOption('#category','');await page.selectOption('#tone','0');
@@ -152,7 +152,7 @@ try {
     await page.screenshot({path:fileURLToPath(new URL('nature-light.png',review)),fullPage:true});
     await page.goto(new URL('index.html',root).href);
     assert.equal(await page.locator('#format').inputValue(),'svg');
-    assert.equal(await page.locator('.tile').count(),133);
+    assert.equal(await page.locator('.tile').count(),manifest.definitions.length);
     await page.selectOption('#tone','3');await page.getByRole('button',{name:'Thumbs up',exact:true}).click();
     assert.equal(await page.locator('#unicode').textContent(),'👍🏽');
     assert.match(await page.locator('#selected').getAttribute('src'),/^svg\/thumbs-up-tone3\.svg\?v=[a-f0-9]{12}$/);

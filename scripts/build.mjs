@@ -7,9 +7,9 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const { version } = JSON.parse(await readFile(`${root}package.json`, 'utf8'));
 const onlyIndex=process.argv.indexOf('--only');
 const onlySource=onlyIndex<0?null:process.argv[onlyIndex+1]?.split(',');
-if(onlyIndex>=0 && (!onlySource || onlySource.some(source=>!sheets.some(sheet=>sheet.file===source))))throw new Error('--only requires recorded source sheet filenames, separated by commas');
+if(onlyIndex>=0 && (!onlySource || onlySource.some(source=>source!=='chat.json' && !sheets.some(sheet=>sheet.file===source))))throw new Error('--only requires recorded source sheet filenames, separated by commas');
 const changedBases=new Set(onlySource?sheets.filter(sheet=>onlySource.includes(sheet.file)).flatMap(sheet=>sheet.entries.map(item=>item.emoji)):[]);
-const artwork = onlySource ? JSON.parse(await readFile(`${root}manifest.json`)).artwork.filter(item=>!changedBases.has(item.baseEmoji)) : [];
+const artwork = onlySource ? JSON.parse(await readFile(`${root}manifest.json`)).artwork.filter(item=>!changedBases.has(item.baseEmoji) && !definitions.some(d=>d.source==='chat-vectors' && d.emoji===item.baseEmoji)) : [];
 const sourceDimensions = new Map();
 await mkdir(`${root}png`, { recursive: true });
 // Isolate the central icon from disconnected fragments of neighbouring grid cells.
@@ -77,8 +77,19 @@ for (const sheet of sheets) {
  if(sheet.preserve)await renderBrand(sheet);
  else for (const [index, definition] of sheet.entries.entries()) await crop(`${root}sources/${sheet.file}`,sheet.cols,sheet.rows,index,definition,0,sheet.rowEdges);
 }
-const hands = definitions.filter(definition => definition.toneable);
+const hands = definitions.filter(definition => definition.toneable && !definition.source);
 if(!onlySource)for (let tone = 1; tone <= 5; tone++) for (let index = 0; index < hands.length; index++) await crop(`${root}sources/human-hands.png`,6,5,(tone-1)*6+index,hands[index],tone);
-const manifest = { version, creator:'TheCryptoDonkey', model:'gpt-image-2.5-sunburst', license:'MIT', definitions:[...hands,...definitions.filter(definition => !definition.toneable)], artwork };
+// Chat drawings are authored directly as vectors. Never crop them from a sprite sheet.
+for (const definition of definitions.filter(item => item.source === 'chat-vectors')) {
+ for (let tone=0;tone<=(definition.toneable ? 5 : 0);tone++) {
+  const slug=definition.slug+(tone ? `-tone${tone}` : '');
+  const file=`png/${slug}.png`;
+  const bytes=execFileSync('rsvg-convert',[`${root}sources/vectors/${slug}.svg`]);
+  await writeFile(root+file,bytes);
+  const emoji=definition.emoji+(tone ? String.fromCodePoint(0x1F3FA+tone) : '');
+  artwork.push({emoji,baseEmoji:definition.emoji,slug,tone,file,bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')});
+ }
+}
+const manifest = { version, creator:'TheCryptoDonkey', model:'gpt-image-2.5-sunburst', license:'MIT', definitions:[...hands,...definitions.filter(definition => !hands.includes(definition))], artwork };
 await writeFile(`${root}manifest.json`,JSON.stringify(manifest,null,2)+'\n');
 console.log(`Built ${artwork.length} PNGs; ${definitions.length} base definitions.`);

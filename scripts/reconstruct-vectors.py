@@ -203,7 +203,13 @@ for art in pack['artwork']:
     if selected and slug not in selected: continue
     definition=definitions[art['baseEmoji']]
     title=definition['title'] + (f" · skin tone {art['tone']}" if art['tone'] else '')
-    if slug=='happy':
+    if definition.get('source') == 'chat-vectors':
+        from chat_vectors import svg as draw_chat
+        source=ROOT/'scripts/chat_vectors.py'
+        svg=draw_chat(definition['slug'], art['tone'])
+        strategy='original-chat-components'
+        path_count=svg.count('<path')+svg.count('<ellipse')
+    elif slug=='happy':
         svg=accepted_happy.read_text()
         source=accepted_happy
         strategy='approved-reference-reconstruction'

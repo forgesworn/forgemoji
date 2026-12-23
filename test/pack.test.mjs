@@ -21,10 +21,10 @@ function decodeRgba(data) {
 }
 test('manifest has a unique canonical everyday collection', async () => {
  assert.equal(version,JSON.parse(await readFile(new URL('../package.json',import.meta.url),'utf8')).version);
- assert.equal(definitions.length,133); assert.equal(artwork.length,163);
- assert.equal(new Set(definitions.map(item=>item.emoji)).size,133);
- assert.equal(new Set(artwork.map(item=>item.file)).size,163);
- assert.equal(new Set(artwork.map(item=>item.emoji)).size,163);
+ assert.equal(definitions.length,152); assert.equal(artwork.length,217);
+ assert.equal(new Set(definitions.map(item=>item.emoji)).size,152);
+ assert.equal(new Set(artwork.map(item=>item.file)).size,217);
+ assert.equal(new Set(artwork.map(item=>item.emoji)).size,217);
  assert.ok(definitions.every(item=>!item.title.toLowerCase().includes('flag')));
 });
 test('every PNG entry has a scalable vector with the same Unicode and tone', async () => {
@@ -82,8 +82,8 @@ test('the sacred stone uses interoperable rock Unicode and the exact community n
  assert.equal(withSkinTone('🪨',5),'🪨');
  assert.equal(artwork.find(item=>item.slug==='sacred-stone').file,'png/sacred-stone.png');
 });
-test('all six hand gestures have five human tones and a yellow default', () => {
- const hands = definitions.filter(item=>item.toneable); assert.equal(hands.length,6);
+test('all toneable gestures have five human tones and a yellow default', () => {
+ const hands = definitions.filter(item=>item.toneable); assert.equal(hands.length,13);
  for (const hand of hands) for(let tone=0;tone<=5;tone++) {
   const image=artwork.find(item=>item.baseEmoji===hand.emoji&&item.tone===tone);
   assert.ok(image,`${hand.emoji} tone ${tone}`);
