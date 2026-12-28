@@ -1855,6 +1855,20 @@
       "category": "Hands",
       "toneable": true,
       "source": "chat-vectors"
+    },
+    {
+      "emoji": "😕",
+      "slug": "confused",
+      "title": "Confused",
+      "keywords": [
+        "unsure",
+        "puzzled",
+        "doubt",
+        "hmm"
+      ],
+      "category": "Faces",
+      "toneable": false,
+      "source": "chat-vectors"
     }
   ],
   "artwork": [
@@ -3810,6 +3824,15 @@
       "file": "png/right-thumb-tone5.png",
       "bytes": 10666,
       "sha256": "acf459d865900cbbc74f889ec432c99360cbdd75a08db47e4b8a497843c09577"
+    },
+    {
+      "emoji": "😕",
+      "baseEmoji": "😕",
+      "slug": "confused",
+      "tone": 0,
+      "file": "png/confused.png",
+      "bytes": 23889,
+      "sha256": "4863c9c3d5f0d7197c00dfb279a7da86b34a1c5539566461e2bc1a86eefd50e9"
     }
   ],
   "vectorArtwork": [
@@ -5765,6 +5788,15 @@
       "file": "svg/right-thumb-tone5.svg",
       "bytes": 655,
       "sha256": "47a26ec659e2b588867a051f49793692d38773a19538adc50323d3c2563ff93d"
+    },
+    {
+      "emoji": "😕",
+      "baseEmoji": "😕",
+      "slug": "confused",
+      "tone": 0,
+      "file": "svg/confused.svg",
+      "bytes": 7338,
+      "sha256": "044a8387d3c3ca86ac596e208515cab9dc95cacb967c3d59787fe3a18edc7e34"
     }
   ]
 }
