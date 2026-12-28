@@ -11,6 +11,8 @@ TONES = [
     ('996349', '633829', '3b201b', '261411'),
 ]
 INK = '#452421'
+# Drawn straight into sources/vectors, so there is nothing here to write them from.
+OWN_MASTER = {'confused'}
 GOLD = 'url(#g)'
 SKIN = 'url(#s)'
 
@@ -107,6 +109,8 @@ if __name__ == '__main__':
     import json
     root = Path(__file__).resolve().parents[1]
     for entry in json.loads((root/'sources/chat.json').read_text()):
+        if entry['slug'] in OWN_MASTER:
+            continue
         for tone in range(6 if entry['toneable'] else 1):
             name = entry['slug']
             suffix = f'-tone{tone}' if tone else ''

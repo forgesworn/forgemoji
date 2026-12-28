@@ -248,5 +248,19 @@
     "category": "Hands",
     "toneable": true,
     "source": "chat-vectors"
+  },
+  {
+    "emoji": "😕",
+    "slug": "confused",
+    "title": "Confused",
+    "keywords": [
+      "unsure",
+      "puzzled",
+      "doubt",
+      "hmm"
+    ],
+    "category": "Faces",
+    "toneable": false,
+    "source": "chat-vectors"
   }
 ]
